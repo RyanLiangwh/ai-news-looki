@@ -1,0 +1,68 @@
+# Substack RSS 源列表（AI 相关）
+# 格式：RSS_URL # 名称
+# 以 # 开头的行会被忽略
+
+# ======== AI 核心/前沿 ========
+https://www.4ir.news/feed # 4IR - Daily AI News
+https://ajsai.substack.com/feed # AG+ (AI Daily News)
+https://magazine.sebastianraschka.com/feed # Ahead of AI
+https://www.aiandgames.com/feed # AI and Games
+https://theaicorner.substack.com/feed # The AI Corner
+https://aimusings.substack.com/feed # AI Musings by Mu
+https://ainatives.substack.com/feed # AI Natives
+https://aiproem.substack.com/feed # AI Proem
+https://www.ai-supremacy.com/feed # AI Supremacy
+https://www.aitidbits.ai/feed # AI Tidbits
+https://www.growth-letter.com/feed # AI x Growth
+https://michaelparekh.substack.com/feed # AI: Reset to Zero
+https://agenticaihype.substack.com/feed # Agentic AI : The Hype
+https://artificialignorance.substack.com/feed # Artificial Ignorance
+https://www.artificialintelligencemadesimple.com/feed # Artificial Intelligence Made Simple
+https://aspiringforintelligence.substack.com/feed # Aspiring for Intelligence
+https://thecreatorsai.com/feed # Creators' AI
+https://epochai.substack.com/feed # Epoch AI
+https://fundaai.substack.com/feed # FundaAI
+https://importai.substack.com/feed # Import AI
+https://www.interconnects.ai/feed # Interconnects AI
+https://www.intoai.pub/feed # Into AI
+https://lastweekin.ai/feed # Last Week in AI
+https://www.llmwatch.com/feed # LLM Watch
+https://lifearchitect.substack.com/feed # The Memo by LifeArchitect.ai
+https://remunerationlabs.substack.com/feed # Neural News Network
+https://www.oneusefulthing.org/feed # One Useful Thing
+https://recodechinaai.substack.com/feed # Recode China AI
+https://www.newsletter.swirlai.com/feed # SwirlAI Newsletter
+https://www.understandingai.org/feed # Understanding AI
+https://heatherbcooper.substack.com/feed # Visually AI
+https://weekinvoiceai.substack.com/feed # Voice AI Newsletter
+https://www.ycoproductions.com/feed # Yaro on AI and Tech Trends
+
+# ======== AI + 科技/VC ========
+https://www.a16z.news/feed # a16z
+https://andrewchen.substack.com/feed # @andrewchen
+https://press.airstreet.com/feed # Air Street Press
+https://contrary.substack.com/feed # Contrary Research
+https://www.digitalnative.tech/feed # Digital Native
+https://blog.eladgil.com/feed # Elad Blog
+https://www.exponentialview.co/feed # Exponential View
+https://www.fabricatedknowledge.com/feed # Fabricated Knowledge
+https://inference.substack.com/feed # Inference by Sequoia Capital
+https://www.lennysnewsletter.com/feed # Lenny's Newsletter
+https://pmarca.substack.com/feed # Marc Andreessen
+https://newsletter.pragmaticengineer.com/feed # The Pragmatic Engineer
+https://newsletter.semianalysis.com/feed # SemiAnalysis
+https://nathanbenaich.substack.com/feed # State of AI newsletter
+
+# ======== 中国 AI/科技 ========
+https://www.asiatechreview.com/feed # Asia Tech Review
+https://www.baiguan.news/feed # Baiguan - China Insights
+https://www.breakingbeijing.com/feed # Breaking Beijing
+https://www.deeptech.asia/feed # DeepTech Asia
+https://fomo.substack.com/feed # FOMO研究院
+https://hubris.substack.com/feed # Hubris: The China Cycle
+https://nextbigteng.substack.com/feed # Next Big Teng
+https://year2049.substack.com/feed # Year 2049
+
+# ======== Looki 补充：硬件 / 空间计算 / 消费科技 ========
+https://www.therectangle.co/feed # The Rectangle (Callum Booth 消费硬件深度评析)
+https://www.cafetech.fr/feed # Cafétech (欧洲科技与 AI 硬件策略观察)

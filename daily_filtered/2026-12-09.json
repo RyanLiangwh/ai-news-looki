@@ -1,0 +1,2592 @@
+[
+  {
+    "url": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards/",
+    "title": "iOS 27 makes a great change to Apple Pay on iPhone",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/",
+    "title": "Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more [U]",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/daily-december-8-2026/",
+    "title": "9to5Mac Daily: December 8, 2026 – iOS 27.3 RC, HomeView update",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming/",
+    "title": "Apple TV lands 32 Emmy nominations for its kids and family programming",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apples-experimental-ai-model-lets-users-interact-with-video-as-it-is-generated/",
+    "title": "Apple’s experimental AI model lets users interact with video as it is generated",
+    "tag": "个人记忆与Proactive AI",
+    "content_type": "新闻",
+    "summary": "【核心事实】苹果研究团队推出实验性 AI 视频生成模型家族 FastFrames，支持在视频生成过程中实时与用户交互。\n【值得关注的点】端侧/实时交互式视频生成技术开始突破离线等待限制。\n【Looki 关联】长期可赋能 Looki 自动 Vlog 与互动式人生回看体验。",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 23:39:04 +0000",
+    "images": [
+      "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fastframes-mac.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "Apple researchers have developed a new family of AI video generation models called FastFrames, designed to allow real-time interaction with AI-generated video. Here are the details. more…"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
+    "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up",
+    "tag": "个人记忆与Proactive AI",
+    "content_type": "新闻",
+    "summary": "【核心事实】OpenAI 为 ChatGPT Dots 推出专属邮箱 Dotmail，用户无需绑定主邮箱即可通过抄送或转发邮件让 AI 助手承接上下文并执行任务。\n【值得关注的点】以极低隐私侵入成本为个人 Agent 注入外部生活与工作上下文。\n【Looki 关联】值得借鉴的轻量级“多源上下文接入”产品设计思路。",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 22:15:06 +0000",
+    "images": [
+      "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/chatgpt-app-icon-dark-openai.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "OpenAI has announced Dotmail, giving ChatGPT Dots their own email addresses. The feature lets you send your assistant a task, forward a thread or attachment, or CC it on a conversation without connecting your inbox to ChatGPT. more…"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/nasa-roman-wallpapers-iphone-ipad-mac/",
+    "title": "Download NASA’s beautiful new Roman telescope wallpapers for your Apple devices",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/",
+    "title": "Firefox expands its free built-in VPN to iOS, no account required",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list/",
+    "title": "Apple Intelligence has 20+ brand new features in iOS 27, here’s the full list",
+    "tag": "个人记忆与Proactive AI",
+    "content_type": "新闻",
+    "summary": "【核心事实】9to5Mac 汇总 iOS 27 中下一代 Apple Intelligence 的 20 余项全新系统级 AI 能力，同时 iOS 27.3 进一步升级 Siri。\n【值得关注的点】苹果持续将个人上下文理解深度整合进操作系统底层。\n【Looki 关联】OS 级个人 AI 能力增强，独立穿戴硬件必须在第一视角真实世界感知与主动体验上保持代差。",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 21:42:07 +0000",
+    "images": [
+      "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-intelligence.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "iOS 27 includes many new features powered by the next generation of Apple Intelligence. Here are 20+ new Apple Intelligence features in iOS 27. more…"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/macos-27-3-rc-makes-more-changes-to-the-new-privacy-live-activity/",
+    "title": "macOS 27.3 RC makes more changes to the new privacy Live Activity",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
+    "title": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch",
+    "tag": "Always-On与AI硬件",
+    "content_type": "新闻",
+    "summary": "【核心事实】彭博社与 9to5Mac 报道，苹果正在推进带可动机械臂与旋转底座的 9 英寸桌面 AI 机器人 HomeView，目标 2027 年底发布、有望明年 WWDC 预览。\n【值得关注的点】苹果通过机械动作赋予家庭 AI 助手“拟人友好感”，将 Always-On 入口从随身延伸至家庭桌面。\n【Looki 关联】验证了情感化/拟人化交互设计在消费级 AI 硬件中的高溢价空间。",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 21:01:48 +0000",
+    "images": [
+      "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-three-lyrics.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "Bloomberg reports that Apple is aiming to launch the robotic version of the HomeView smart display by the end of next year, with a potential preview at WWDC in June. Here are the details. more…"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/lgs-new-apple-home-indoor-camera-does-something-clever-to-protect-your-privacy/",
+    "title": "LG’s new Apple Home indoor camera does something clever to protect your privacy",
+    "tag": "硬件生态与商业化",
+    "content_type": "新闻",
+    "summary": "【核心事实】LG 联合苹果推出 Apple Home 系列室内安防摄像头，内置专门针对用户在家时的物理/智能隐私保护机制。\n【值得关注的点】带摄像头的常驻智能硬件正把“可见的物理隐私感”作为核心卖点而非事后补丁。\n【Looki 关联】为 Looki L1 相机类 Always-On 硬件提供隐私信任交互设计参考。",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 20:26:07 +0000",
+    "images": [
+      "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/lg-indoor-camera.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "As part of the recently released Apple Home Collection lineup of smart home accessories, Apple and LG developed an indoor security camera with a clever feature that protects your privacy when you’re home. Here are the details. more…"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/samsungs-dynamic-island-clone-gets-a-hands-on-leak-video/",
+    "title": "Samsung’s Dynamic Island clone gets a hands-on leak [Video]",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/ipados-27-3-adds-powerful-new-reason-to-use-an-apple-pencil/",
+    "title": "iPadOS 27.3 adds powerful new reason to use an Apple Pencil",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-2026-holiday-deals-now-live/",
+    "title": "Apple 2026 holiday deals: The best prices still live on AirPods, MacBook Air, Apple Watch, much more",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/mophie-charging-stand-fixes-my-biggest-frustration-airpods-max-2/",
+    "title": "Mophie’s imperfect charging stand fixes my biggest frustration with AirPods Max 2",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/three-new-ipads-will-launch-early-next-year-heres-whats-coming/",
+    "title": "Three new iPads will launch early next year, here’s what’s coming",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-music-new-features-ive-been-enjoying-lately/",
+    "title": "Apple Music: New features I’ve been enjoying lately",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/lumafusion-makers-afterparty-turns-finished-videos-into-youtube-tiktok-instagram-versions/",
+    "title": "LumaFusion maker’s AfterParty turns finished videos into YouTube, TikTok, and Instagram versions",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-tv-4k-got-better-in-2026-with-these-new-apps/",
+    "title": "Apple TV 4K got better in 2026 with these new apps",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+    "title": "Canva introduces Cora, its next-generation AI design agent",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+    "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor",
+    "tag": "AI底座与巨头动向",
+    "content_type": "新闻",
+    "summary": "【核心事实】Google 推出 Nano Banana 3 图像生成模型与新版 Gemini 图片编辑器，大幅提升控制精度与多轮编辑一致性。\n【值得关注的点】强化单物体精细编辑、自定义风格与图层化输出能力。\n【Looki 关联】可直接提升 Looki 漫画/日记/高光封面生成的一致性与美学上限。",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 17:03:15 +0000",
+    "images": [
+      "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-Nano-Banana-3-cover.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "After launching frontier and audio models in recent weeks, Google is now rolling out Gemini Nano Banana 3. This image generation model focuses on boosting precision and providing more user control. more…"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/",
+    "title": "Muse Ember 1.1 improves coding and AI agents, free through December 15",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/ios-27-3-gives-apples-calendar-app-convenient-new-advantage/",
+    "title": "iOS 27.3 gives Apple’s Calendar app convenient new advantage",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/deals-m5-macbook-air-airpods-apple-watch-series-12/",
+    "title": "Deals: M5 MacBook Air $400 off, AirPods from $89, Apple Watch Series 12 $100 off, more",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/",
+    "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-tvs-award-winning-medical-drama-is-coming-back-soon/",
+    "title": "Apple TV’s award-winning medical drama is coming back soon",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apples-sneaky-sasquatch-is-getting-a-new-way-to-play/",
+    "title": "Apple’s Sneaky Sasquatch is getting a new way to play",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/ios-27-3-makes-siri-better-in-three-ways-heres-whats-new/",
+    "title": "iOS 27.3 makes Siri better in three ways, here’s what’s new",
+    "tag": "个人记忆与Proactive AI",
+    "content_type": "新闻",
+    "summary": "【核心事实】iOS 27.3 对新版 Siri 带来三项关键增强，加快系统级个人助手迭代。\n【值得关注的点】手机原生语音助手体验补短板，倒逼独立 AI 硬件强化多模态上下文与无感触发。\n【Looki 关联】持续追踪系统级助手的边界扩张。",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 14:53:18 +0000",
+    "images": [
+      "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/siri-ai-app-ios-27-new.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "Siri AI launched this fall in iOS 27, but Apple has been working to rapidly improve the assistant and expand it to more users. Here are three ways Siri will get better in iOS 27.3. more…"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-watchs-latest-app-is-designed-for-kids-who-dont-have-an-iphone/",
+    "title": "Apple Watch’s latest app is designed for kids who don’t have an iPhone",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/reddit-expands-teen-protections-and-recommends-apples-age-verification/",
+    "title": "Reddit expands teen protections and recommends Apple’s age verification",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/hands-on-iphone-duo-cases-are-finally-getting-good-video/",
+    "title": "Hands-on: iPhone Duo cases are finally getting good [Video]",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-wins-interim-victory-in-powermat-patent-claim-for-qi-wireless-charging/",
+    "title": "Apple wins interim victory in Powermat patent claim for Qi wireless charging",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/whatsapp-adds-scam-alerts-instagram-teen-sextortion-warnings/",
+    "title": "WhatsApp adds scam alerts, Instagram teen sextortion warnings",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-opens-first-european-developer-center-with-research-facility-to-follow/",
+    "title": "Apple opens first European Developer Center, with research facility to follow",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-tv-new-screensavers-tvos-27-3/",
+    "title": "Apple TV finally adds screensavers that were first teased more than two years ago",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/08/apple-work-podcast-hexnodes-apu-pavithran-on-trusting-ai-agents-to-run-it/",
+    "title": "Apple @ Work Podcast: Hexnode’s Apu Pavithran on trusting AI agents to run IT",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins/",
+    "title": "WhatsApp testing new analytics tools for channel admins",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation/",
+    "title": "Former Apple executive named CEO of Laurene Powell Jobs’s climate foundation",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/xbox-announces-apple-account-support-for-new-account-sign-ups/",
+    "title": "Xbox announces Apple Account support for new account sign-ups",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/",
+    "title": "Vibe coding platform Anything is shutting down, hosted apps to go offline soon",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/daily-december-7-2026/",
+    "title": "9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
+    "title": "iOS 27.3 has four exciting new features for iPhone Duo",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/the-new-york-times-is-buying-letterboxd-for-330-million/",
+    "title": "The New York Times is buying Letterboxd for $330 million",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/",
+    "title": "New Hampshire reviews Apple Watch AI features over recording consent concerns",
+    "tag": "硬件生态与商业化",
+    "content_type": "新闻",
+    "summary": "【核心事实】据 404 Media 与 9to5Mac 报道，美国新罕布什尔州司法部正审查 Apple Watch 新增的常驻监听（always-listening）AI 功能，并已就州法下的录音知情同意（recording consent）问题联系苹果。\n【值得关注的点】这是美国州级司法机构首次直接针对头部消费电子“常驻监听 AI”发起录音同意合规审查。\n【Looki 关联】Always-On 硬件出海美国市场的头号合规风向标，Looki L1 必须持续打磨物理提示灯、双端同意机制与隐私话术。",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware",
+    "published": "Mon, 07 Dec 2026 22:01:50 +0000",
+    "images": [
+      "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-live-rewind-demo.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "404 Media reports that the New Hampshire Department of Justice is reviewing the Apple Watch’s new always-listening AI features and has contacted Apple about their potential implications under state law. Here are the details. more…"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/",
+    "title": "CarPlay’s growing AI app lineup now includes Muse",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/",
+    "title": "Raycast can now automate tasks across websites and your Mac",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/",
+    "title": "Apple reportedly looking into touchscreen MacBook Pro eye discomfort complaints",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/magsafe-monday-esr-teams-up-with-craig-karl-on-artist-designed-magsafe-cases-and-wallets/",
+    "title": "MagSafe Monday: ESR teams up with Craig & Karl on artist-designed MagSafe cases and wallets",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app/",
+    "title": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Mac",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+    "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The Verge",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The Verge",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+    "title": "Apple’s robot HomeView may launch next year",
+    "tag": "Always-On与AI硬件",
+    "content_type": "新闻",
+    "summary": "【核心事实】The Verge 补充披露苹果机器人版 HomeView 配备 9 英寸矩形屏、可动机械臂与旋转底座，强调拟人化运动交互。\n【值得关注的点】延续苹果 2025 年台灯机器人原型思路，将情感陪伴与家居 AI 助手结合。\n【Looki 关联】同属家庭与个人情感化 AI 硬件演进方向。",
+    "source": "The Verge",
+    "source_category": "looki_hardware",
+    "published": "2026-12-08T16:25:51-05:00",
+    "images": [
+      "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    ],
+    "content": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports . The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The robotic HomeView will apparently be able to serve as an AI assistant, with Apple aiming to give it \"friendly\" characteristics through its movements and design. In 2025, Apple published a video showing off an expressive, lamp-like tabletop robot , and I hope Apple brings some of the energy of that charmin … Read the full story at The Verge."
+  },
+  {
+    "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+    "title": "Brand-new PS5 games can ship on disc in 2028",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The Verge",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+    "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The Verge",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The Verge",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+    "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The Verge",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+    "title": "A data center trade group set new standards for companies",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The Verge",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The Verge",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+    "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The Verge",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hugging Face - Blog",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "title": "Post-quantum SSH on the Hub",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hugging Face - Blog",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/pixel-11-pro-xl-lowest-price/",
+    "title": "Pixel 11 Pro XL’s lowest price ever now includes the 1TB model, too",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/batman-arkham-shadows-developer-returns-plus-20-more-announcements-from-the-vr-games-showcase/",
+    "title": "Batman Arkham Shadow’s developer returns, plus 20 more announcements from the VR Games Showcase",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/galaxy-s26-ultra-gets-leather-cases-from-nomad-and-theres-more-to-come/",
+    "title": "Galaxy S26 Ultra gets leather cases from Nomad, and there’s more to come",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5toys.com/2026/12/08/today-google-play-deals-grand-theft-auto-vice/",
+    "title": "Today’s Android app deals and freebies: Grand Theft Auto Vice City, Drinking Game, more",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/samsung-galaxy-watch-8-44mm-is-down-to-207-in-this-electronics-liquidation-sale/",
+    "title": "Samsung Galaxy Watch 8 44mm is down to $207 in this electronics liquidation sale",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/",
+    "title": "Gemini Notebook for Android gets Neural Expressive redesign & ‘Comics’ generation",
+    "tag": "个人记忆与Proactive AI",
+    "content_type": "新闻",
+    "summary": "【核心事实】Google 更新安卓版 Gemini Notebook，换装 Neural Expressive 设计并借助 Nano Banana 3 上线“漫画生成（Comics）”功能。\n【值得关注的点】巨头开始将笔记/记忆内容直接转化为漫画等高情绪价值视觉载体。\n【Looki 关联】直接重叠 Looki L1 的“Life in Comics”核心记忆回放体验，需紧盯 Google 在视觉叙事一致性上的迭代。",
+    "source": "9to5Google",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 18:55:49 +0000",
+    "images": [
+      "https://9to5google.com/wp-content/uploads/sites/4/2026/07/gemini-notebook-fold-8-5.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "Gemini Notebook on Android has been redesigned with Neural Expressive to match the Gemini app, while Nano Banana 3 today brings a comics generator. more…"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/android-auto-widgets-wont-work-for-many-drivers-requires-android-17-or-higher/",
+    "title": "Android Auto widgets won’t work for many drivers, requires Android 17 or higher",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/android-airdrop-expansion-list-of-devices/",
+    "title": "Google expands AirDrop support on Android, now available on these 70+ devices",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/deals-galaxy-fold-8-amazon-android-alexa-tablets-anke/",
+    "title": "Deals: Galaxy Z Fold 8 up to $612 off, Amazon Android Alexa Tablet back at $130 all-time low, Pixel, Anker, more",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/motorola-razr-flex-gets-leaked-again-with-fast-charging-and-a-stylus-support/",
+    "title": "Motorola Razr Flex gets leaked again with fast charging and stylus support",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/",
+    "title": "Nothing Ear (note) and Essential pair high-quality earbuds with an AI pin-like device, starts at $199",
+    "tag": "Always-On与AI硬件",
+    "content_type": "新闻",
+    "summary": "【核心事实】Nothing 发布 Ear (note) 及 Essential，将高品质无线耳机与类 AI Pin 随身笔记硬件结合，起售价 199 美元。\n【值得关注的点】针对 Plaud/Pocket 等独立卡片硬件需要额外携带的痛点，尝试用高频刚需的耳机载体撬动 AI 录音记忆市场。\n【Looki 关联】直接验证 Always-On 随身记录的形态分化，需重点对比其佩戴无感化与多模态能力边界。",
+    "source": "9to5Google",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+    "images": [
+      "https://9to5google.com/wp-content/uploads/sites/4/2026/12/nothing-ear-note-render-lifestyle-01.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "Nothing is launching its first productivity-focused hardware to rejuvenate the AI recorder market with something flashier. more…"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/demeo-dd-battlemarked-just-got-an-editor-that-lets-you-make-your-own-dd-campaigns/",
+    "title": "Demeo D&D: Battlemarked just got an editor that lets you make your own D&D campaigns",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/pixel-watch-2-heart-rate-detection-bug/",
+    "title": "Pixel Watch 2 heart rate sensing is breaking for some, right as software support ends",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/samsung-galaxy-2027-plans-report/",
+    "title": "Samsung’s smartphone plans for 2027 include wide Galaxy Z Fold 9 focus, ‘aggressive’ targets",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
+    "title": "If you’ve ever used DoorDash before, your personal info probably got stolen using AI",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/aawireless-nexus-nano-android-auto-carplay-adapters/",
+    "title": "AAWireless’ new Android Auto & CarPlay adapters are tiny, now available for $69.99",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/08/the-muse-charm-doesnt-need-to-replace-your-phone-to-be-a-win-for-meta/",
+    "title": "The Muse Charm doesn’t need to replace your phone to be a win for Meta",
+    "tag": "Always-On与AI硬件",
+    "content_type": "观点",
+    "summary": "【核心事实】9to5Google 评论 Meta 可穿戴饰品形态 AI 硬件 Muse Charm，认为它无需取代手机也能成为 Meta 的成功产品。\n【值得关注的点】行业对随身 AI 硬件的评价框架正从“手机替代者”回归到“轻量化常伴辅助入口”。\n【Looki 关联】与 Looki L1 轻量化胸针/挂件定位高度同源，说明海外媒体对饰品级 AI 穿戴的接受度正在提升。",
+    "source": "9to5Google",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+    "images": [
+      "https://9to5google.com/wp-content/uploads/sites/4/2026/12/meta-muse-charm-01.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "Good morning. Today I’m getting a dose of nostalgia with Thief: The Dark Project Remastered and Rayman Legends Retold , watching supercuts of Jensen Huang stammering through his congressional testimony last week, and reading everything I can about You Can See Everything after finally watching it over the weekend. more…"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/",
+    "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/07/december-2026-google-system-updates/",
+    "title": "What’s new in Android’s December 2026 Google System Updates",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/07/xreal-auras-included-travel-case-is-a-perfect-cherry-on-top-for-the-android-xr-glasses/",
+    "title": "Xreal Aura’s included travel case is a perfect cherry on top for the Android XR glasses",
+    "tag": "Always-On与AI硬件",
+    "content_type": "新闻",
+    "summary": "【核心事实】9to5Google 评测 Xreal Aura Android XR 眼镜随附便携收纳盒，认为细节设计精准服务于随身出行场景。\n【值得关注的点】Android XR 生态硬件进入实机体验打磨期，便携盒与续航体验成为日常高频使用的关键。\n【Looki 关联】可穿戴配件（充电盒/收纳形态）直接决定用户的日均佩戴时长。",
+    "source": "9to5Google",
+    "source_category": "looki_hardware",
+    "published": "Mon, 07 Dec 2026 22:13:24 +0000",
+    "images": [
+      "https://9to5google.com/wp-content/uploads/sites/4/2026/12/xreal-aura-travel-case-01.jpg?quality=82&#038;strip=all&#038;w=1600"
+    ],
+    "content": "One handy travel case is included with every pair of Xreal Aura glasses, and it sells the purpose of the device absurdly well. more…"
+  },
+  {
+    "url": "https://9to5toys.com/2026/12/07/todays-android-app-deals-freebies/",
+    "title": "Monday’s Android app deals and freebies: Rogue Gambit, Three Kingdoms World Conquest, more",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://9to5google.com/2026/12/07/google-voice-continues-to-build-out-rcs-support-in-latest-updates/",
+    "title": "Google Voice continues to build out RCS support in latest updates",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "9to5Google",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/neewers-40-rr01-led-light-rolls-up-like-a-tape-measure/",
+    "title": "Neewer’s $40 RR01 LED Light Rolls Up Like a Tape Measure",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/meike-announces-450-mix-35mm-f-1-2-aps-c-lens/",
+    "title": "Meike Announces $450 Mix 35mm f/1.2 APS-C Lens",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/valois-motorized-advancer-scans-a-roll-of-35mm-film-in-under-a-minute/",
+    "title": "Valoi’s Motorized Advancer Scans a Roll of 35mm Film in Under a Minute",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/owcs-new-thunderbay-dual-and-usb4-dock-are-catered-to-creatives/",
+    "title": "OWC’s New ThunderBay Dual and USB4 Dock Are Catered to Creatives",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/ttartisans-new-full-frame-24mm-f-5-6-tilt-shift-lens-costs-just-330/",
+    "title": "TTArtisan’s New Full-Frame 24mm f/5.6 Tilt-Shift Lens Costs Just $330",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/polarpros-colorful-slate-cases-keep-your-memory-cards-organized/",
+    "title": "PolarPro’s Colorful Slate Cases Keep Your Memory Cards Organized",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/chinese-space-probe-films-itself-landing-on-asteroid-interstellar-style/",
+    "title": "Chinese Space Probe Films Itself Landing on Asteroid, ‘Interstellar’ Style",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/18-perfect-winners-from-international-wedding-photographer-of-the-year-2026/",
+    "title": "18 Perfect Winners From International Wedding Photographer of the Year 2026",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/obsbots-new-tail-air-2-ptzr-camera-automatically-frames-your-subject/",
+    "title": "Obsbot’s New Tail Air 2 PTZR Camera Automatically Frames Your Subject",
+    "tag": "Always-On与AI硬件",
+    "content_type": "新闻",
+    "summary": "【核心事实】Obsbot（寻影）发布 4K AI 云台相机 Tail Air 2（PTZR），主打 AI 自动构图与灵活视频创作。\n【值得关注的点】第一视角/免手持视频采集硬件持续通过端侧 AI 跟踪降低拍摄门槛。\n【Looki 关联】同属免手持 AI 影像记录相邻赛道，关注其自动构图与主体识别算法演进。",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 14:59:01 +0000",
+    "images": [
+      "https://petapixel.com/assets/uploads/2026/12/1.-KV_OBSBOT-Tail-Air-2.jpg"
+    ],
+    "content": "Alongside the 4K Tail 2 ADV PTZR camera, Obsbot has also released the Tail Air 2. It's a 4K, AI-powered PTZR camera designed for flexible video production. [ Read More ]"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/rode-nth-50-wireless-headphones-aim-to-do-it-all-for-250/",
+    "title": "RØDE NTH-50 Wireless Headphones Aim to Do It All for $250",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/long-awaited-om-system-pen-has-record-breaking-debut/",
+    "title": "Long-Awaited OM System PEN Has Record-Breaking Debut",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/photographer-snaps-spectacular-photo-of-kestrel-and-rainbow/",
+    "title": "Photographer Snaps Spectacular Photo of Kestrel and Rainbow",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/veteran-war-photographer-expalins-why-he-wouldnt-go-to-ukraine/",
+    "title": "Veteran War Photographer Explains Why He Wouldn’t Go To Ukraine",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/08/the-insta360-snap-inspo-is-an-all-in-one-screen-light-and-stand-for-your-smartphone/",
+    "title": "The Insta360 Snap Inspo Is an All-in-One Screen, Light, and Stand for Your Smartphone",
+    "tag": "Always-On与AI硬件",
+    "content_type": "新闻",
+    "summary": "【核心事实】Insta360（影石）发布 Snap Inspo 配件套装，集成副屏、补光灯与支架于一体，帮助创作者直接调用手机后置主摄自拍。\n【值得关注的点】影石在轻量化消费级 Vlog 生态中持续通过高频小配件拓展创作者场景。\n【Looki 关联】观察影像硬件头部玩家如何降低日常 Vlog 拍摄心理门槛。",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 12:00:56 +0000",
+    "images": [
+      "https://petapixel.com/assets/uploads/2026/12/The-Insta360-Snap-Inspo-Is-an-All-in-One-Screen-Light-and-Stand-for-Your-Smartphone.jpg"
+    ],
+    "content": "Insta360 has announced the Snap Inspo Remote Bundle that functions as a screen, light, and stand for a smartphone and lets content creators use the best-quality cameras and actually see themselves, too. [ Read More ]"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/07/gta-vi-is-bringing-birdwatching-and-wildlife-photography-to-a-new-audience/",
+    "title": "GTA VI Is Bringing Birdwatching and Wildlife Photography To a New Audience",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/07/the-stellar-winners-of-the-2026-northern-lights-photographer-of-the-year/",
+    "title": "The Stellar Winners of the 2026 Northern Lights Photographer of the Year",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/07/the-kids-are-filming-concerts-on-google-chromebooks/",
+    "title": "The Kids Are Filming Concerts on Google Chromebooks",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/07/the-300-megapixel-roman-space-telescopes-first-seven-photos/",
+    "title": "The 300-Megapixel Roman Space Telescope’s First Seven Photos",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/07/a-new-flagship-om-1x-needs-a-sensor-overhaul-heres-how-it-could-get-it/",
+    "title": "A New Flagship OM-1X Needs a Sensor Overhaul: Here’s How It Could Get It",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://petapixel.com/2026/12/07/ultra-rare-nikon-6mm-f-2-8-fisheye-appears-on-ebay-for-36000/",
+    "title": "Ultra-Rare Nikon 6mm f/2.8 Fisheye Appears on eBay for $36,000",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "PetaPixel",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/",
+    "title": "Improve your iPad experience by doing these simple things",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2335611/how-to-manage-dual-sim-card-android/",
+    "title": "How to manage dual SIM cards on your Android phone",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2335608/iphone-flashing-notification-light-how-to-enable/",
+    "title": "Your iPhone has a flashing notification light — here's how to enable it",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2335606/roku-device-wifi-disconnecting-5ghz-fixes/",
+    "title": "Why your Roku device keeps losing its Wi-Fi connection",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/",
+    "title": "Crypto casino Stake may end US operations after legal troubles",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/",
+    "title": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2335604/which-android-smartwatch-equivalent-to-apple-watch-series-12/",
+    "title": "Which Android smart watch is the closest counterpart to the Apple Watch Series 12?",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+    "title": "Anthropic bans using Claude to break widely used cryptography",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2340266/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died/",
+    "title": "The photographer of the Windows XP Bliss wallpaper has died",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2340207/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality/",
+    "title": "The Ghost of Tsushima anime's first trailer delivers brief brutality",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2340165/magic-the-gathering-is-getting-a-star-wars-collab-in-2027/",
+    "title": "Magic: The Gathering is getting a Star Wars collab in 2027",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2331622/old-desktop-pc-usefulness-explained/",
+    "title": "Your old desktop PC is more useful than you might think",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2340010/comic-book-legend-frank-miller-has-died/",
+    "title": "Comic book legend Frank Miller has died",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/",
+    "title": "Rode just launched its first-ever wireless headphones",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2331618/how-easy-to-build-speakers/",
+    "title": "How easy is it to build your own speakers?",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/",
+    "title": "DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/",
+    "title": "UK to implement under-16 social media ban in May 2027",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2335592/how-to-legally-download-free-ebooks-ipad/",
+    "title": "How to download free ebooks on your iPad",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2335587/what-do-fitbit-wont-sync/",
+    "title": "Here's what you can do when your Fitbit won't sync",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
+    "title": "NYT sues SpaceX over copyright infringement",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Engadget - Technology News & Expert Reviews",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+    "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+    "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+    "title": "US government loosens block on wind power approvals",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+    "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+    "title": "A tale of two production designs: Ramayana and Whalefall",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+    "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+    "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+    "tag": "AI底座与巨头动向",
+    "content_type": "新闻",
+    "summary": "【核心事实】Ars Technica 详解 Google Nano Banana 3 支持透明背景、分层输出（layers）及更强的多轮一致性编辑。\n【值得关注的点】AI 生图正从“抽卡式整图输出”迈向“可局部修改的非破坏式图层编辑”。\n【Looki 关联】适用于 Looki Relive 内容二次创作与个性化模板生成。",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 17:14:00 +0000",
+    "images": [
+      "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+      "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-500x500-1796747844.png"
+    ],
+    "content": "Google's summer AI drought is well and truly over. After releasing a spate of text and audio models , the company is now returning to images following its early 2026 Nano Banana 2 release. Nano Banana 3 is rolling out today , and Google says it incorporates much of the feedback it has gotten on image generation over the past year. The new model promises better accuracy thanks to Gemini's real-world knowledge, plus better multi-turn editing and support for transparency and layers. The new model is just called Nano Banana 3—Google is dropping the more specific Gemini lineage naming, for example, Gemini 3.1 Flash Image for Nano Banana 2.1. The company won't even confirm if this model is part of the Gemini 4 family, saying only that it's \"built on Gemini's core intelligence.\" Multi-turn editing consistency Multi-turn editing consistency Consistency is a big focus of Nano Banana 3. Whether you're uploading a reference image or making multiple edits to a piece of content, the model's outputs should be more accurate. So if you're giving it an image of a person, the results should look more like them and less like typical AI slop. Likewise, Nano Banana 3 preserves details across multiple editing steps, allowing you to refine an image without the slippage common in earlier image models. Read full article Comments"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+    "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+    "title": "The EV market isn't getting a fair shake in America",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
+    "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+    "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+    "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+    "title": "Recovered files expose years of bar exam tampering in Arkansas",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+    "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+    "title": "California orders wireless carriers to publish accurate signal strength maps",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Ars Technica",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://roadtovr.com/everything-announced-vrgs-dec-2026-quest-steamvr-psvr-2/",
+    "title": "Everything Announced at the December 2026 VR Games Showcase",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Road to VR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://roadtovr.com/camouflaj-metas-vr-retreat-ceo-ryan-payton/",
+    "title": "Camouflaj Returns to Independence After Meta’s VR Retreat, Multiple VR Titles in the Works",
+    "tag": "硬件生态与商业化",
+    "content_type": "新闻",
+    "summary": "【核心事实】Road to VR 报道，随着 Meta 战略收缩内部 VR 工作室，曾打造《蝙蝠侠：阿卡姆之影》的 Camouflaj 工作室恢复独立运营。\n【值得关注的点】Meta 硬件资源明显从重度 VR 头显撤出，全面向轻量级 AI 眼镜与可穿戴（如 Ray-Ban / Muse Charm）倾斜。\n【Looki 关联】验证了轻量日常穿戴比封闭式头显更具大众化入口潜力。",
+    "source": "Road to VR",
+    "source_category": "looki_hardware",
+    "published": "Tue, 08 Dec 2026 19:30:00 +0000",
+    "images": [
+      "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/imgi_4_default1.jpg?resize=1920%2C1105&amp;quality=89&amp;ssl=1",
+      "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/ryan-payton.jpg?resize=696%2C522&#038;quality=89&#038;ssl=1",
+      "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/marvel-iron-man-vr-1-edited.jpg?resize=696%2C464&#038;quality=89&#038;ssl=1",
+      "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/batman-arkham-shadow-edited.jpg?resize=696%2C464&#038;quality=89&#038;ssl=1"
+    ],
+    "content": "When Meta pulled the plug on a number of internal VR studios and projects earlier this year, veteran VR studio Camouflaj was one of the few that was technically spared. It was, however, nearly entirely dismantled and reduced to a studio in name only, leaving little hope the minds behind Marvel&#8217;s Iron Man VR (2020) and Batman: Arkham Shadow (2024) could continue in the medium. Now, founder and CEO Ryan Payton is bringing the studio back as an independent entity, and they&#8217;re still working on VR games too. Founded by Payton in 2011, Camouflaj has been a massive part of VR&#8217;s growth and legitimacy as a medium. As an indie, the studio released stealth-action game République (2015) and its VR adaptation, and super hero adventure Marvel&#8217;s Iron Man VR . Following Meta&#8217;s acquisition of Camouflaj in 2022, the studio released Batman: Arkham Shadow , providing yet again one of the best examples of what VR gaming can offer. Speaking to Road to VR , Payton now reveals he&#8217;s managed to bring the studio back as an independent operation. What&#8217;s more, he says Camouflaj is remaining committed to VR, noting they have &#8220;multiple VR titles in the works.&#8221; Camouflaj CEO Ryan Payton | Courtesy Camouflaj Payton is, as you&#8217;d imagine, also confident in VR&#8217;s future, although he warns that Camouflaj needs to stay agile now that the massive budgets of yesteryear are essentially out of the question. The short of it (you can read the full interview below) is the long-term outlook also depends on the medium&#8217;s ability to attract higher-quality games, more cost-effective development and, of course, ever evolving hardware. Payton seems to think it will. Road to VR : You’ve been working in VR for longer than most, from République to Iron Man VR and Batman: Arkham Shadow. What do you make of today&#8217;s VR games industry in comparison to the early days? Has your outlook on its long-term potential changed? Payton : If there’s one const"
+  },
+  {
+    "url": "https://roadtovr.com/vr-games-showcase-dec-26-watch-live/",
+    "title": "Watch The VR Games Showcase Right Here at 11AM PT",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Road to VR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://thexrbeat.com/ptc-sells-vuforia-to-frontline-io/?utm_source=rss&utm_medium=rss&utm_campaign=ptc-sells-vuforia-to-frontline-io",
+    "title": "PTC Sells Vuforia to Frontline.io",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The XR Beat",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://superspl.at/scene/5a0f9818",
+    "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Show HN",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://github.com/riseandignite/minimail",
+    "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Show HN",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://postbirdapp.com/",
+    "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Show HN",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://getfrostbyte.dev/?via=hn",
+    "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Show HN",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://github.com/google/anneal",
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+    "title": "GameStop exits its entire Bitcoin position at below purchase price",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+    "title": "After the Lead Detonation in Iowa",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "title": "Vega",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "title": "I am curious about the anti-AI motivations",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "title": "Copilot Fusion",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+    "title": "Frank Miller has died",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "title": "Nano Banana 3",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "title": "State of AI, 2026",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+    "title": "The EU is sneaking Chat Control through the backdoor",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+    "title": "The Singularity",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+    "title": "Record number of downloads and donations for LibreOffice",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+    "title": "Plasma physics progress towards fusion energy",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+    "title": "Anthropic makes first payment in record £1.1B settlement",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+    "title": "Australia Post hacked, data of 5M customers accessed",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Hacker News: Newest",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+    "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "NVIDIA Technical Blog",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+    "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "NVIDIA Technical Blog",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+    "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "NVIDIA Technical Blog",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+    "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "NVIDIA Technical Blog",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "title": "Canva’s new AI agent can design across its entire platform",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI | The Verge",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+    "tag": "AI底座与巨头动向",
+    "content_type": "新闻",
+    "summary": "【核心事实】The Verge 报道 Google 联合创作者为 Nano Banana 3 打造可复用“自定义风格”，支持按色号修改单个物体及指定字体。\n【值得关注的点】用户可固定个人专属视觉画风，解决多次生成风格漂移问题。\n【Looki 关联】对 Looki 每日漫画固定主角形象与画风一致性有直接技术借鉴。",
+    "source": "AI | The Verge",
+    "source_category": "tech_media",
+    "published": "2026-12-08T12:00:00-05:00",
+    "images": [
+      "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    ],
+    "content": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app . As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One big change with Nano Banana 3 is that the new model lets you edit single objects, and you can change an object's color with a hex code or update text to be a specific font. You can make backgrounds transparent and make your images work for different aspect ratios. Google also says that Nano Banana 3 has improved multi-turn consistenc … Read the full story at The Verge."
+  },
+  {
+    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+    "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+    "tag": "Always-On与AI硬件",
+    "content_type": "新闻",
+    "summary": "【核心事实】The Verge 报道 Nothing Ear Note 将会议录音与生活记录能力集成进 199 美元无线耳机与充电盒中，直接对标 Plaud、Pocket、Notta、HiDock。\n【值得关注的点】报道指出录音记事是目前唯一已跑通的消费级 AI 硬件品类，但卡片形态不够优雅，耳机+盒双主体是更自然的载体。\n【Looki 关联】音频录音赛道竞争加速向成熟穿戴品类收敛，Looki L1 需持续放大第一视角视觉+音频多模态记忆的差异化壁垒。",
+    "source": "AI | The Verge",
+    "source_category": "tech_media",
+    "published": "2026-12-08T11:00:00-05:00",
+    "images": [
+      "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    ],
+    "content": "The Ear Note’s headphones and case are equally important. | Image: Nothing The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest idea about AI hardware, but so far it's about the only one that works. Most of these recorders are dedicated, credit card-shaped devices designed to either sit on the table in front of you or stick to the back of your phone (the better to hear your calls). Nothing's new product, called the Ear Note, is something much more elegant. It's a $199 pair of headphones … Read the full story at The Verge."
+  },
+  {
+    "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "title": "The Verge’s 2026 in review",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI | The Verge",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "title": "New York Times sues SpaceX over Grok copyright infringement",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI | The Verge",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "OpenAI News",
+    "source_category": "ai_lab"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "OpenAI News",
+    "source_category": "ai_lab"
+  },
+  {
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "OpenAI News",
+    "source_category": "ai_lab"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+    "tag": "硬件生态与商业化",
+    "content_type": "新闻",
+    "summary": "【核心事实】机器人数据初创公司 Mecka 距上一轮仅 2 个月再融资 1.26 亿美元，估值飙升至 14 亿美元，主营向 AI 实验室出售机器人训练数据。\n【值得关注的点】真实物理世界第一视角/交互数据正成为具身智能与多模态模型最稀缺的高估值资产。\n【Looki 关联】Looki 积累的第一视角真实世界多模态场景理解能力具有长期数据飞轮价值。",
+    "source": "TechCrunch",
+    "source_category": "tech_media",
+    "published": "Tue, 08 Dec 2026 22:54:27 +0000",
+    "images": [],
+    "content": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear."
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+    "title": "Vevo is shutting down in 2027",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+    "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+    "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "tag": "Always-On与AI硬件",
+    "content_type": "新闻",
+    "summary": "【核心事实】TechCrunch 报道 Nothing 推出 199 美元笔记耳机，称选择耳机形态是因为用户本来就会随身携带。\n【值得关注的点】这是 Nothing 首次押注 AI 生产力硬件，降低独立 AI 硬件的“忘记带/懒得戴”流失率。\n【Looki 关联】直击 Always-On 硬件留存的核心命题——携带摩擦成本。",
+    "source": "TechCrunch",
+    "source_category": "tech_media",
+    "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+    "images": [],
+    "content": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "tag": "个人记忆与Proactive AI",
+    "content_type": "新闻",
+    "summary": "【核心事实】Nori 推出面向家庭日常生活的 AI Agent 产品 SuperNori，支持规划膳食、采买生鲜、拨打电话与整理家庭文档。\n【值得关注的点】消费级个人/家庭生活 Agent 开始从聊天走向真实事务托管。\n【Looki 关联】与 Looki 个人生活助手及 Proactive AI 场景高度邻接。",
+    "source": "TechCrunch",
+    "source_category": "tech_media",
+    "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+    "images": [],
+    "content": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "title": "Roblox brings its AI game-creation tool Build to the US",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+    "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "TechCrunch",
+    "source_category": "tech_media"
+  },
+  {
+    "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+    "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The latest research from Google",
+    "source_category": "ai_lab"
+  },
+  {
+    "url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+    "title": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Crunchbase News",
+    "source_category": "funding"
+  },
+  {
+    "url": "https://news.crunchbase.com/ma/ai-startup-acquisition-predictions-outlook-2027-companies-agentic-genai/",
+    "title": "Crunchbase Predicts: What Startup Buyers Will Look For In 2027",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Crunchbase News",
+    "source_category": "funding"
+  },
+  {
+    "url": "https://www.uploadvr.com/vr-games-showcase-recap-december-2026/",
+    "title": "VR Games Showcase Recap - December 2026",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/vr-mmo-eldramoor-haven-in-the-mist-is-coming-to-quest-3-pc-vr-in-march-2027/",
+    "title": "VR MMO Eldramoor: Haven In The Mist Is Coming To Quest 3 &amp; PC VR In March 2027",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/ghosts-of-tabor-fury-is-a-standalone-pvp-spin-off-coming-to-quest-next-week/",
+    "title": "Ghosts Of Tabor: Fury Is A Standalone PvP Spin-Off Coming To Quest Next Week",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/hellsplit-labyrinth-looks-very-promising-in-its-first-official-trailer/",
+    "title": "Hellsplit: Labyrinth Looks Very Promising In Its First Official Trailer",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/vr-wave-shooter-stuffed-two-foot-hero-introduces-new-frosty-foes-in-todays-winter-update/",
+    "title": "VR Wave Shooter Stuffed: Two Foot Hero Introduces New Frosty Foes In Today&#x27;s Winter Update",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/arcade-racer-flatout-4-total-insanity-vr-speeds-onto-playstation-vr2-next-week/",
+    "title": "Arcade Racer FlatOut 4: Total Insanity VR Speeds Onto PlayStation VR2 Next Week",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/parkour-roguelite-the-rifted-skies-launches-open-playtest-ahead-of-march-2027-launch/",
+    "title": "Parkour Roguelite The Rifted  Skies Launches Open Playtest Ahead Of March 2027 Launch",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/on-rails-turret-shooter-astral-echelons-is-available-now-on-quest-3-pc-vr/",
+    "title": "On-Rails Turret Shooter Astral Echelons Is Available Now On Quest 3 &amp; PC VR",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/guardians-planetfall-gets-a-release-date-new-trailer/",
+    "title": "Guardians Planetfall Gets A Release Date &amp; New Trailer",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/lumines-arise-is-being-ported-to-quest-3-by-newly-independent-studio-camouflaj/",
+    "title": "Lumines Arise Is Being Ported To Quest 3 By Newly Independent Studio Camouflaj",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/dark-comedy-sandbox-game-hide-the-corpse-is-out-for-pc-vr/",
+    "title": "Dark Comedy Sandbox Game Hide The Corpse Is Out For PC VR",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/demeo-x-dungeons-dragons-battlemarked-gets-a-campaign-editor-on-steam/",
+    "title": "Demeo x Dungeons &amp; Dragons: Battlemarked Gets A Campaign Editor On Steam",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/green-hell-vr-gets-4-player-co-op-more-on-pc-vr/",
+    "title": "Green Hell VR Gets 4-Player Co-Op &amp; More On PC VR",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/billie-eilish-james-cameron-delivered-a-3d-concert-spectacle/",
+    "title": "Billie Eilish &amp; James Cameron Delivered A 3D Concert Spectacle",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://www.uploadvr.com/steamvr-boosts-streamed-visual-quality-adds-passthrough-chroma-key-support/",
+    "title": "SteamVR Boosts Streamed Visual Quality &amp; Adds Passthrough Chroma Key Support",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "UploadVR",
+    "source_category": "looki_hardware"
+  },
+  {
+    "url": "https://aifundingtracker.com/rayneo-funding/",
+    "title": "RayNeo Funding: Several Hundred Million Yuan Series C for AI and AR Smart Glasses",
+    "tag": "Always-On与AI硬件",
+    "content_type": "新闻",
+    "summary": "【核心事实】深圳 AI/AR 智能眼镜厂商雷鸟创新（RayNeo）宣布完成数亿元人民币 C 轮融资，跻身独角兽阵营，意大利眼镜巨头 De Rigo、广发信德、VisionHarbor 及老股东 TCL、联通创新基金参投。\n【值得关注的点】传统国际眼镜巨头 De Rigo 入局说明 AI 眼镜已进入渠道、时尚外观与全球供应链深度整合阶段。\n【Looki 关联】头部 AI 眼镜融资加速，资本对第一视角 AI 穿戴赛道的信心与门槛同步抬升。",
+    "source": "AI Funding Tracker",
+    "source_category": "funding",
+    "published": "Wed, 09 Dec 2026 06:30:00 +0000",
+    "images": [],
+    "content": "RayNeo, a Shenzhen-based maker of AI and AR smart glasses, has completed a Series C round worth several hundred million yuan. The company announced the deal on December 8, 2026, through PR Newswire, as reported by TechStartups . It did not give an exact figure. At current exchange rates, &#8220;several hundred million yuan&#8221; means at least about $28 million. TechStartups described RayNeo as a unicorn, which implies a valuation of $1 billion or more. RayNeo Series C funding details Detail Value Company RayNeo (Thunderbird Innovation) Headquarters Shenzhen, China Round Series C Amount Several hundred million yuan (not disclosed) Valuation Unicorn status (exact figure not disclosed) Investors De Rigo, GF Xinde Investment, VisionHarbor Capital, existing shareholders Announced December 8, 2026 Existing shareholders include TCL and China Unicom&#8217;s innovation fund. De Rigo is an Italian eyewear group, which gives RayNeo a partner in frames and retail. What RayNeo makes RayNeo was incubated by TCL Electronics and spun off in 2021. It sells several glasses lines: the X Series AI and AR glasses, the Air Series for watching video, the V Series with AI cameras, the GT Series for cinema-style viewing and the iO smart glasses launched in August 2026. The company passed one million cumulative smart glasses shipments in the third quarter of 2026, according to research firm Omdia. That puts it alongside Meta as one of the few glasses makers to reach that mark. RayNeo smart glasses market share RayNeo led global AR smart glasses shipments in the first half of 2026. IDC put its share at 24.8%, and Counterpoint Research put it at 23.9%. In the first quarter alone, Counterpoint measured 23.7%. RayNeo funding history In January 2026, RayNeo raised more than 1 billion yuan (about $143 million) from funds linked to China Mobile and China Unicom, along with CITIC Goldstone, according to Caixin. The new Series C brings in a European industry partner and more domestic financial inve"
+  },
+  {
+    "url": "https://aifundingtracker.com/adswynk-com/",
+    "title": "Adswynk com: A Paid Link Shortener With a Five-Second Ad Wait",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI Funding Tracker",
+    "source_category": "funding"
+  },
+  {
+    "url": "https://aifundingtracker.com/inco-ai-funding/",
+    "title": "Inco AI Funding: $45M Seed Led by B Capital, E14 and Tectonic",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI Funding Tracker",
+    "source_category": "funding"
+  },
+  {
+    "url": "https://aifundingtracker.com/white-circle-funding/",
+    "title": "White Circle Funding: $60M Series A Led by DST Global Partners at a $500M Valuation",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI Funding Tracker",
+    "source_category": "funding"
+  },
+  {
+    "url": "https://aifundingtracker.com/chainalysis-gen-labs-acquisition/",
+    "title": "Chainalysis Gen Labs Acquisition: About $100M All-Stock Deal for AI Agent Payments",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI Funding Tracker",
+    "source_category": "funding"
+  },
+  {
+    "url": "https://aifundingtracker.com/trackk-funding/",
+    "title": "Trackk Funding: $8M Series A Led by Z47",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI Funding Tracker",
+    "source_category": "funding"
+  },
+  {
+    "url": "https://aifundingtracker.com/how-small-business-owners-can-prepare-a-stronger-loan-application-before-approaching-a-bank/",
+    "title": "How Small Business Owners Can Prepare a Stronger Loan Application Before Approaching a Bank",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI Funding Tracker",
+    "source_category": "funding"
+  },
+  {
+    "url": "https://aifundingtracker.com/best-ai-agent-for-pc-in-2026/",
+    "title": "Best AI Agent for PC in 2026: Run Local LLMs Without Monthly Token Limits",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI Funding Tracker",
+    "source_category": "funding"
+  },
+  {
+    "url": "https://aifundingtracker.com/kora-security-funding/",
+    "title": "Kora Security Funding: $20M Seed Co-Led by Team8 and Striker Venture Partners",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI Funding Tracker",
+    "source_category": "funding"
+  },
+  {
+    "url": "https://aifundingtracker.com/namma-yatri-funding/",
+    "title": "Namma Yatri Funding: ₹27.25 Crore Pre-Series A Led by the Dell Foundation",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI Funding Tracker",
+    "source_category": "funding"
+  },
+  {
+    "url": "https://michaelparekh.substack.com/p/ai-the-ai-fear-arbitrage-hits-the",
+    "title": "AI: The ‘AI Fear Arbitrage’ Hits the Markets. AI-RTZ #1295 (Part 2)",
+    "tag": "AI底座与巨头动向",
+    "content_type": "观点",
+    "summary": "【核心事实】AI: Reset to Zero 分析近期美股 AI 板块抛售潮（Nvidia 连续大跌、存储与光模块普跌），指出市场正对 AI 叙事恐慌与资本开支回报进行重新定价。\n【值得关注的点】二级市场泡沫挤出期，资本更加看重有真实消费级销量与现金流的 AI 产品。\n【Looki 关联】硬件销量、复购与订阅留存将成为 AI 硬件下一轮融资的核心硬指标。",
+    "source": "AI: Reset to Zero",
+    "source_category": "substack",
+    "published": "Wed, 09 Dec 2026 06:02:28 GMT",
+    "images": [
+      "https://substackcdn.com/image/fetch/$s_!m2j7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa0b6ba9-030a-416a-bdb8-3204cd5e7aea_960x540.gif",
+      "https://substackcdn.com/image/fetch/$s_!NbVR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F948b5ae9-c1d1-4e3b-91b7-0f95c5e7d550_2400x2008.png",
+      "https://substackcdn.com/image/fetch/$s_!fNl9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbc41730-653a-41d2-b28e-10637f0c3c5e_2400x1956.png",
+      "https://substackcdn.com/image/fetch/$s_!egmZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b24ae03-d33e-403d-a8a8-573898863d3f_2400x1640.png",
+      "https://substackcdn.com/image/fetch/$s_!_-n3!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67f0d326-22b4-4c05-9c8c-6965117affe9_2400x2132.png"
+    ],
+    "content": "On Monday, the Nasdaq 100 fell another 1.6%, and Nvidia another 5.7%. The selling hit almost everything with AI in its story: Anthropic, Micron and Sandisk in memory, the neoclouds Nebius and CoreWeave, Dell and Super Micro in servers, and Coherent in optical links. Nvidia had already dropped 7.8% on Friday, its worst day since November, on a late 10-Q filing and reports of slowing growth at OpenAI. Then on Tuesday , tech bounced ahead of Wednesday&#8217;s Fed decision, the Nasdaq up 0.8%, led by software and cybersecurity stocks. The fear trade runs both ways. In Part 1 on Monday, &#8216; The &#8216;AI Fear Arbitrage&#8217;, and Who Profits from the Panic &#8217;, the question was who profits when the AI labs sound alarms. Part 2 is about who pays. The fears are no longer just in the headlines. They&#8217;re in the multiples, the prices and the budgets. Four Axios pieces over the last week lay it out, each tying a technology worry to a financial one: Credibility: &#8216;AI&#8217;s credibility issue is bigger than Jensen Huang&#8217; , on investors no longer taking AI forecasts at face value. Prices: &#8216;AI prices are soaring and crashing at the same time&#8217; , on chip rents rising as token prices fall. The security bill: &#8216;Technological risks could dampen AI&#8217;s productivity gains&#8217; , on AI reviving a Y2K-era Federal Reserve worry. The front line: &#8216;How AT&amp;T, Comcast and T-Mobile are fighting AI-powered hackers&#8217; , on the telecom networks bracing for AI attacks. Each feeds the others. That loop of technology fears and financial fears is the one I watched up close in the late 1990s, at the table as an Internet analyst at Goldman Sachs through the Internet and telecom boom, and the bust. History doesn&#8217;t repeat, but it rhymes. And the rhymes are getting louder in this AI Tech Wave . With more zeros. Let me unpack the four fears, the 1990s parallels, and then my take. The opening animation above, in plain English On the left, a s"
+  },
+  {
+    "url": "https://michaelparekh.substack.com/p/sweating-the-details-in-ai-nvidia",
+    "title": "‘Sweating the Details’ in AI. Nvidia, AI Agents & Swing States. ARD #223",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI: Reset to Zero",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://michaelparekh.substack.com/p/ai-spacex-tesla-no-cigar-now-piece",
+    "title": "AI: SpaceX + Tesla, ‘No Cigar’. Now Piece by Piece? AI-RTZ #1294",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI: Reset to Zero",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://michaelparekh.substack.com/p/thinking-outside-the-box-in-ai-dario",
+    "title": "‘Thinking Outside the Box’ in AI. Dario, OpenAI & Muse. ARD #222",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "AI: Reset to Zero",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://agenticaihype.substack.com/p/openai-microsoft-and-nvidia-finally",
+    "title": "OpenAI, Microsoft and Nvidia Finally Agree on Summat, and Amazon's Eyeing a 3.2GW Teesside Monster",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Artificially Intelligent, Naturally Confused 🧠",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://fundaai.substack.com/p/deepmeta-microdramas-are-a-tailwind",
+    "title": "Deep|META: Microdramas Are a Tailwind Today, But the Next Act Is Still Unwritten",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "FUNDA",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://thecreatorsai.com/p/give-your-agents-a-brain-in-20-minutes",
+    "title": "Give your agents a brain in 20 minutes",
+    "tag": "个人记忆与Proactive AI",
+    "content_type": "观点",
+    "summary": "【核心事实】Creators' AI 深度拆解 Lumen Labs 开源 Agent 记忆层 BrainAPI，指出传统 RAG 在规则/状态更新时会把新旧记忆混在一起返回，导致模型误判。\n【值得关注的点】“带时效与状态覆盖的动态记忆层”正成为 Personal Memory 赛道的真实技术分水岭。\n【Looki 关联】直击 Looki 长期人生记忆检索的核心技术难点（偏好变化、事件状态更新与去冲突）。",
+    "source": "Creators' AI",
+    "source_category": "substack",
+    "published": "Tue, 08 Dec 2026 19:52:50 GMT",
+    "images": [
+      "https://substackcdn.com/image/fetch/$s_!RAgD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52a5935a-41d4-4b48-8b71-9ca87910b997_1500x736.jpeg",
+      "https://substackcdn.com/image/fetch/$s_!JKXP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c5ff3dd-e558-4364-ad6e-ceb81235b65f_266x349.jpeg",
+      "https://substackcdn.com/image/fetch/$s_!vbCu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40d13ceb-ea41-4ac3-bd70-b7b7a0a20065_2496x1664.webp"
+    ],
+    "content": "Hey, it&#8217;s Daniil. Most agents start every conversation from scratch. They can search your docs, but when a policy, a price, or a rule changes, ordinary retrieval often brings back the old text and the new text together &#8212; and the model has to guess which one applies. That is the problem Christian Nonis is building BrainAPI to solve. Christian is the founder of BrainAPI, an open-source memory layer from Lumen Labs, a US company of five (one person in San Jose, Christian between the Bay Area and Milan, and three in Italy). He describes himself as an AI engineer building the future of AI infrastructure. We sat down twice in mid-November. On the second call, Christian gave me a live demo of BrainAPI: he walked me through the repo and started building an agent&#8217;s brain from scratch in Cursor. The live build stalled, so he finished the project offline, and you can try the result today. Christian walking me through BrainAPI on our live demo call. At a Glance In this piece, you will learn: What BrainAPI is, and who it is for How a knowledge graph differs from ordinary RAG when rules change over time How a small fleet of agents (Scout, Architect, Janitor) builds that graph A practical path for our readers: create a cloud brain, crawl a site, connect it in Cursor &#8212; plus the open-source repo if you want to go deeper How a five-person team is building it in public, and what the license and pricing look like Christian Nonis, founder of BrainAPI (Lumen Labs). &#8220;BrainAPI is the memory layer for AI agents: it turns company knowledge into a versioned graph of rules and facts that agents can trust. It&#8217;s for teams building AI agents and support bots, and for platforms that need a memory layer underneath their product.&#8221; A graph, not a pile of similar paragraphs If you have only used vector search or RAG, the difference is easiest to hear in Christian&#8217;s words: &#8220;Vector search finds text that sounds like your question. A knowledge graph s"
+  },
+  {
+    "url": "https://www.interconnects.ai/p/rsis-human-factors",
+    "title": "RSI's human factors",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Interconnects AI",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://www.intoai.pub/p/did-ai-break-bitcoin-internet-cryptography",
+    "title": "Did AI Break Bitcoin and the Cryptography Behind the Internet? Everything You Need to Know",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Into AI",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://remunerationlabs.substack.com/p/flat-ai-images-just-died-inside-the",
+    "title": "Flat AI Images Just Died Inside The Enterprise",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Neural News Network",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://remunerationlabs.substack.com/p/openai-just-weaponized-formal-math",
+    "title": "OpenAI Just Weaponized Formal Math Verification Against Academia",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Neural News Network",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://remunerationlabs.substack.com/p/frontier-ai-safety-testing-is-broken",
+    "title": "Frontier AI Safety Testing Is Broken Theater And Capital Just Priced The Fix",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Neural News Network",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://remunerationlabs.substack.com/p/doordash-hands-the-steering-wheel",
+    "title": "DoorDash Hands The Steering Wheel To AI Agents Despite Zero Demand",
+    "tag": "硬件生态与商业化",
+    "content_type": "观点",
+    "summary": "【核心事实】Neural News Network 披露惊人真实数据：Uber 3.2 亿笔订单中仅 500 笔（0.00015%）通过外部 AI Agent 完成，DoorDash 也仅数百笔，指出当前 C 端 Agent 自动下单需求远未成熟。\n【值得关注的点】对消费级 AI 产品泼了一盆极具价值的冷水——“让 AI 代人点外卖”并非当下刚需，高情感价值与低摩擦记忆/记录才是已验证需求。\n【Looki 关联】印证 Looki 从记录、回看与主动关怀切入而非盲目追逐“自动交易 Agent”的务实路径。",
+    "source": "Neural News Network",
+    "source_category": "substack",
+    "published": "Tue, 08 Dec 2026 10:11:56 GMT",
+    "images": [
+      "https://substackcdn.com/image/fetch/$s_!YJee!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16126777-1385-4832-89e9-ea6abf44ec47_1790x2240.jpeg"
+    ],
+    "content": "TechCrunch reports that DoorDash just partnered with AI agent startup Instinct to let users text orders instead of opening the app. Convenient on paper. Underneath, it is a defensive hedge against a consumer shift that barely exists yet. Instinct CEO Noah Shinn announced Monday that users link DoorDash once, letting the agent pull party addresses from invites or build carts from recipe photos. The math is brutal. Uber CFO Balaji Krishnamurthy revealed that out of 320 million Uber and Uber Eats orders, only 500 used an agent. Just 0.00015%. StartupFortune noted DoorDash CEO Tony Xu told analysts outside agents placed only several hundred orders total. Timing matters. That same Monday, Axios and The Verge reported DoorDash and Alphabet Inc.'s Wing will expand drone delivery to seven new metros in 2027, hitting 10 markets and 50 communities after weekly volume doubled across 600 merchants. That follows a brutal breach. Engadget and TechCrunch confirmed AI hackers stole 273.9 million email and physical addresses between October and November, dwarfing DoorDash's 56 million regular users. The Platform Tax And Screen Ownership War Follow the stack. DoorDash is splitting operations into physical fulfillment&#8212;routing orders across humans, Wing drones, and Dot sidewalk robots&#8212;and digital demand capture. Opening APIs to Instinct echoes Xu's rule never to fight gravity, yet zero screen time kills ad impressions. DoorDash relies on high-margin sponsored placements inside its app, and letting outside agents own checkout turns a marketplace into a dumb logistics pipe. Retailers are splitting over this interface war. Amazon sued Perplexity in 2025 over its Comet agent, while Walmart opened its catalog to ChatGPT checkout. DoorDash picked Walmart's bet, wagering its fleet beats guarding the front door. Yet handing startups persistent account tokens weeks after an AI breach hit 273.9 million records widens the attack surface. Security lags convenience. When AI agents strip"
+  },
+  {
+    "url": "https://remunerationlabs.substack.com/p/amazon-quietly-put-a-62b-omni-model",
+    "title": "Amazon Quietly Put A 62B Omni-Model Inside 500 Live Warehouse Robots",
+    "tag": "个人记忆与Proactive AI",
+    "content_type": "新闻",
+    "summary": "【核心事实】亚马逊已将 620 亿参数多模态基础模型 FAR-1 部署进 500 台在役仓储机器人，单张 B200 量化运行，单帧视觉输入转 34-token 动作响应延迟低于 200 毫秒。\n【值得关注的点】实时多模态 Omni 模型已跨过 200ms 端到端低延迟工程门槛，具备高频物理交互实用性。\n【Looki 关联】对 Looki 实时视觉理解与低延迟 Proactive AI 触发链路具重要工程参考。",
+    "source": "Neural News Network",
+    "source_category": "substack",
+    "published": "Mon, 07 Dec 2026 21:59:55 GMT",
+    "images": [
+      "https://substackcdn.com/image/fetch/$s_!NE4j!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F94f832fd-621c-4676-aba9-bc994d9a25c1_1790x2240.jpeg"
+    ],
+    "content": "Forget chatbots. Forbes contributor John Werner just broke down Amazon's new FAR-1 foundation model, a system built to navigate physical warehouses rather than write emails. While competitors chase benchmark hype, Amazon already runs this 62-billion-parameter brain on 500 working robots. The hardware math matters. According to the Amazon Frontier AI &amp; Robotics technical report and coverage from Servospace, FAR-1 combines a 60-billion-parameter Mixture-of-Experts Transformer with a 1-billion-parameter vision encoder and 1 billion parameters of vision decoders. Pre-trained on roughly 10 trillion tokens, it fits on a single NVIDIA B200 GPU using NVFP4 quantization. Speed wins floors. As The AI Insider and AI Parabellum noted, FAR-1 converts a fresh camera frame into a 34-token response in under 200 milliseconds. Architecture drives the edge. Open-vocabulary instance segmentation separates cluttered objects at pixel precision, beating SAM 3. Any-to-any autoregressive prediction unifies text, RGB video, depth maps, camera poses, and robot actions in one discrete vocabulary. High-bit-rate discrete tokens enable world-model video prediction without hurting perception, while frame-causal attention locks strict chronology. Benchmarks look brutal. Amazon claims FAR-1 matches or beats GPT-6 Astra, Claude Fable 5.2, Gemini 4 Carbon, and DepthAnything3 while rivaling open-weight models using 10x the per-token compute. Amazon plans a 10x fleet expansion in 2027. The Warehouse Compute Shift Forget the self-reported scores. Five hundred live robots are the real moat. Cascaded specialist models break every time warehouse lighting shifts or SKU packaging changes, forcing endless recalibration. Unifying geometry and semantics into one model slashes fleet maintenance costs. Power becomes the bottleneck. Running 62B perception models across 5,000 robots next year requires localized GPU racks right beside fulfillment conveyors, not distant cloud clusters. Hardware margins will migrat"
+  },
+  {
+    "url": "https://www.understandingai.org/p/robotaxis-could-be-revolutionary",
+    "title": "Robotaxis could be revolutionary for blind people",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Understanding AI",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://www.ycoproductions.com/p/your-ai-assistant-just-got-a-moving",
+    "title": "🧳 Your AI Assistant Just Got a Moving Box",
+    "tag": "个人记忆与Proactive AI",
+    "content_type": "观点",
+    "summary": "【核心事实】Yaro on AI 报道 OpenAI、Microsoft、Nvidia 与 Notion 联合推进“可迁移 AI 上下文（portable AI context）”承诺，让用户切换 AI 工具时不必从零重新教一遍。\n【值得关注的点】“个人记忆资产的可携带性”正从极客诉求上升为巨头级标准议题。\n【Looki 关联】Looki 作为真实世界第一视角上下文入口，在个人记忆资产沉淀与跨生态导出上具备先发卡位机会。",
+    "source": "Yaro on AI and Tech Trends | Your Top AI Newsletter",
+    "source_category": "substack",
+    "published": "Tue, 08 Dec 2026 20:46:38 GMT",
+    "images": [
+      "https://substackcdn.com/image/fetch/$s_!2O1Q!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ec195d1-d16e-4b86-b3d0-2ee3aeb28d3b_1280x720.png"
+    ],
+    "content": "Happy Tuesday! Ever switched AI tools and had to re-teach the new one everything ? Some of the biggest names in tech just promised to fix that. We&#8217;ve also got Apple&#8217;s possible app store for AI agents, an AI math claim that has mathematicians buzzing, and a 5-minute way to make your own AI setup portable. Quick follow-up on Friday&#8217;s AI selloff: It kept going. Nvidia fell nearly 6% on Monday after dropping nearly 8% on Friday. The company delayed its quarterly SEC filing, citing &#8220;material weaknesses&#8221; in its internal controls tied to CEO Jensen Huang&#8217;s undisclosed affairs and other policy violations ( BBC ). Huang goes back to Capitol Hill on Thursday for a closed-door hearing. Missed it? Catch up on Friday&#8217;s issue. (Not investment advice.) In today&#8217;s issue: &#129523; OpenAI, Microsoft, Nvidia &amp; Notion promise portable AI &#8220;context&#8221; &#127822; Apple weighs an App Store for AI agents &#129518; OpenAI&#8217;s AI takes on a famous math problem &#127925; YouTube stops paying for fully AI-made songs &#128736;&#65039; Quick Playbook: Build your portable &#8220;AI profile&#8221; in 5 minutes &#128161; Deep Dive: Everyone uses AI, almost nobody pays for it &#128064; In the Know: Shaq vs. an AI, ARC Prize, volleyball rankings &amp; more &#129520; Tool of the Week: Google Meet video recaps &#128008;&#8205;&#11035; GitHub of the Week: Microsoft FreeHand &#10024; Prompt of the Day: The &#8220;is this AI tool worth it?&#8221; check Yaro on AI and Tech Trends | Your Top AI Newsletter is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber. &#128240; TODAY IN AI 1. &#129523; Big Tech wants your AI setup to move with you OpenAI, Microsoft, Nvidia, and Notion published a joint letter on December 7 promising to support standards for &#8220;interoperable context,&#8221; so your instructions, skills, plugins, and documents can move from one AI agent to another ( C"
+  },
+  {
+    "url": "https://www.a16z.news/p/the-a16z-growth-engineer-fellowship",
+    "title": "The a16z Growth Engineer Fellowship is back",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "a16z",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://www.a16z.news/p/the-venture-barbell-is-a-founder",
+    "title": "The Venture Barbell is a Founder Preference",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "a16z",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://www.a16z.news/p/investing-in-formal",
+    "title": "Investing in Formal",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "a16z",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+    "title": "The management training you never got",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Lenny's Newsletter",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+    "title": "What’s a “software factory” anyway?",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "The Pragmatic Engineer",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://www.asiatechreview.com/p/india-fintech-is-hot-again",
+    "title": "India fintech is hot again",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Asia Tech Review",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://www.baiguan.news/p/china-ai-short-drama-takeover-hengdian-studios-cast-jobs-bytedance-hongguo-seedance-production-costs-quality-web-novel-ip-adaptations-investment-gaming-attention-economy-dopamine-emotional-entertainment",
+    "title": "AI is taking jobs in “China’s Hollywood”: 95% of new Chinese short dramas are now AI-generated",
+    "tag": "不相关",
+    "summary": "不相关（非Always-On/AI硬件/个人记忆核心信号）",
+    "source": "Baiguan - China Insights, Data, Context",
+    "source_category": "substack"
+  },
+  {
+    "url": "https://www.producthunt.com/products/agnost-ai",
+    "title": "Evals by Agnost AI",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Self-maintaining evals for your AI agents Discussion | Link",
+    "content": "Self-maintaining evals for your AI agents Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 1,
+    "pub_date": "2026-12-07T02:34:10-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/reflex-5",
+    "title": "Reflex Workflows",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Build AI workflows into the software that runs your business Discussion | Link",
+    "content": "Build AI workflows into the software that runs your business Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 2,
+    "pub_date": "2026-12-07T16:01:36-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/trigger-dev",
+    "title": "Trigger.dev: Agent observability",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "See why your AI agent runs fail, then fix and replay them Discussion | Link",
+    "content": "See why your AI agent runs fail, then fix and replay them Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 3,
+    "pub_date": "2026-12-07T12:39:20-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/shotik",
+    "title": "Shotik",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "The AI growth engineer for your app Discussion | Link",
+    "content": "The AI growth engineer for your app Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 4,
+    "pub_date": "2026-12-07T09:38:34-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/weave",
+    "title": "Weave Code Max",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "High-quality coding agent work for $10 / month Discussion | Link",
+    "content": "High-quality coding agent work for $10 / month Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 5,
+    "pub_date": "2026-12-07T09:50:46-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/loopback-inbox",
+    "title": "Loopback Inbox",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "One inbox for every agent you run Discussion | Link",
+    "content": "One inbox for every agent you run Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 6,
+    "pub_date": "2026-12-07T15:51:14-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/momentic-3",
+    "title": "Mo for Pull Requests",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Catch bugs before you merge with automated PR testing Discussion | Link",
+    "content": "Catch bugs before you merge with automated PR testing Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 7,
+    "pub_date": "2026-12-07T09:36:18-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/magicpatterns",
+    "title": "MagicOS by Magic Patterns",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Claude Design alternative Discussion | Link",
+    "content": "Claude Design alternative Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 8,
+    "pub_date": "2026-12-07T13:22:37-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/exaflop-by-luminal",
+    "title": "Exaflop by Luminal",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Launch a swarm of coding agents that check their work. Discussion | Link",
+    "content": "Launch a swarm of coding agents that check their work. Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 9,
+    "pub_date": "2026-12-07T20:56:14-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/cohere-2",
+    "title": "Cohere Transcribe 2",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Top open-weight ASR with word timestamps and a 450M Nano Discussion | Link",
+    "content": "Top open-weight ASR with word timestamps and a 450M Nano Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 10,
+    "pub_date": "2026-12-07T06:37:02-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/redu-cloud",
+    "title": "redu.cloud Sandboxes",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Open-source performance sandboxes Discussion | Link",
+    "content": "Open-source performance sandboxes Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 11,
+    "pub_date": "2026-12-07T07:18:42-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/mito-health",
+    "title": "Mito Health",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Book DEXA, Calcium Heart and VO2 tests Discussion | Link",
+    "content": "Book DEXA, Calcium Heart and VO2 tests Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 12,
+    "pub_date": "2026-12-07T10:15:36-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/callhome-by-casco",
+    "title": "Callhome by Casco",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Test webhooks without leaving your coding agent Discussion | Link",
+    "content": "Test webhooks without leaving your coding agent Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 13,
+    "pub_date": "2026-12-07T12:25:43-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/yarkr",
+    "title": "Yarkr",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Explore 469k+ skills, agents and MCP configs for your AI Discussion | Link",
+    "content": "Explore 469k+ skills, agents and MCP configs for your AI Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 14,
+    "pub_date": "2026-12-07T00:56:22-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/postatron",
+    "title": "Postatron",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Let your AI agent run your social media on 8 platforms Discussion | Link",
+    "content": "Let your AI agent run your social media on 8 platforms Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 15,
+    "pub_date": "2026-12-07T06:50:55-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/vouch-4",
+    "title": "Signal",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Turn one customer interview into a full case study campaign Discussion | Link",
+    "content": "Turn one customer interview into a full case study campaign Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 16,
+    "pub_date": "2026-12-07T18:34:51-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/zo-computer",
+    "title": "Zo Cloud",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Infrastructure for autonomous software Discussion | Link",
+    "content": "Infrastructure for autonomous software Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 17,
+    "pub_date": "2026-12-07T10:24:06-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/aux-browser",
+    "title": "Aux Browser",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "The browser built for you and your agents Discussion | Link",
+    "content": "The browser built for you and your agents Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 18,
+    "pub_date": "2026-12-07T09:42:50-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/supermux-the-mobile-first-ade",
+    "title": "Supermux Applets",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "Ask your agent for a little app for all your devices. Discussion | Link",
+    "content": "Ask your agent for a little app for all your devices. Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 19,
+    "pub_date": "2026-12-07T11:03:07-08:00",
+    "images": []
+  },
+  {
+    "url": "https://www.producthunt.com/products/hestia",
+    "title": "Hestia",
+    "tag": "产品榜单",
+    "content_type": "新闻",
+    "summary": "A calm to-do list that forgives, for you and your agents Discussion | Link",
+    "content": "A calm to-do list that forgives, for you and your agents Discussion | Link",
+    "source": "Product Hunt",
+    "source_category": "product_board",
+    "rank": 20,
+    "pub_date": "2026-12-07T09:04:53-08:00",
+    "images": []
+  },
+  {
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "title": "ChromeDevTools/chrome-devtools-mcp",
+    "tag": "GitHub Trending",
+    "content_type": "新闻",
+    "summary": "Chrome DevTools for coding agents",
+    "content": "Chrome DevTools for coding agents",
+    "source": "GitHub Trending",
+    "source_category": "product_board",
+    "rank": 1,
+    "pub_date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/helm/helm",
+    "title": "helm/helm",
+    "tag": "GitHub Trending",
+    "content_type": "新闻",
+    "summary": "The Kubernetes Package Manager",
+    "content": "The Kubernetes Package Manager",
+    "source": "GitHub Trending",
+    "source_category": "product_board",
+    "rank": 2,
+    "pub_date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/RinDig/icm-architect",
+    "title": "RinDig/icm-architect",
+    "tag": "GitHub Trending",
+    "content_type": "新闻",
+    "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "content": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "source": "GitHub Trending",
+    "source_category": "product_board",
+    "rank": 3,
+    "pub_date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/ruvnet/ruflo",
+    "title": "ruvnet/ruflo",
+    "tag": "GitHub Trending",
+    "content_type": "新闻",
+    "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "content": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "source": "GitHub Trending",
+    "source_category": "product_board",
+    "rank": 4,
+    "pub_date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/prettier/prettier",
+    "title": "prettier/prettier",
+    "tag": "GitHub Trending",
+    "content_type": "新闻",
+    "summary": "Prettier is an opinionated code formatter.",
+    "content": "Prettier is an opinionated code formatter.",
+    "source": "GitHub Trending",
+    "source_category": "product_board",
+    "rank": 5,
+    "pub_date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/fluxcd/flux2",
+    "title": "fluxcd/flux2",
+    "tag": "GitHub Trending",
+    "content_type": "新闻",
+    "summary": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+    "content": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+    "source": "GitHub Trending",
+    "source_category": "product_board",
+    "rank": 6,
+    "pub_date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+    "title": "rohitg00/ai-engineering-from-scratch",
+    "tag": "GitHub Trending",
+    "content_type": "新闻",
+    "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "content": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "source": "GitHub Trending",
+    "source_category": "product_board",
+    "rank": 7,
+    "pub_date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/thesysdev/openui",
+    "title": "thesysdev/openui",
+    "tag": "GitHub Trending",
+    "content_type": "新闻",
+    "summary": "The Open Standard for Generative UI",
+    "content": "The Open Standard for Generative UI",
+    "source": "GitHub Trending",
+    "source_category": "product_board",
+    "rank": 8,
+    "pub_date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/elastic/elasticsearch",
+    "title": "elastic/elasticsearch",
+    "tag": "GitHub Trending",
+    "content_type": "新闻",
+    "summary": "Free and Open Source, Distributed, RESTful Search Engine",
+    "content": "Free and Open Source, Distributed, RESTful Search Engine",
+    "source": "GitHub Trending",
+    "source_category": "product_board",
+    "rank": 9,
+    "pub_date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/nodejs/node",
+    "title": "nodejs/node",
+    "tag": "GitHub Trending",
+    "content_type": "新闻",
+    "summary": "Node.js JavaScript runtime ✨🐢🚀✨",
+    "content": "Node.js JavaScript runtime ✨🐢🚀✨",
+    "source": "GitHub Trending",
+    "source_category": "product_board",
+    "rank": 10,
+    "pub_date": "2026-12-09"
+  }
+]

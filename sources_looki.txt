@@ -1,0 +1,36 @@
+# ============================================================
+# Looki 专属垂直 RSS 信源清单（Always-On / AI 硬件 / 可穿戴 / 个人记忆）
+# 格式：RSS_URL # 名称（分类）
+# 以 # 开头的行会被忽略；可随时按行增删
+# ============================================================
+
+# ======== 1. 可穿戴 / 智能眼镜 / XR / Always-On 硬件 ========
+https://www.wareable.com/rss.xml # Wareable（可穿戴硬件垂直媒体）
+https://uploadvr.com/feed/ # UploadVR（XR 与智能眼镜拆解/评测）
+https://roadtovr.com/feed/ # Road to VR（AR/VR 与空间计算）
+https://www.xrtoday.com/tag/smart-glasses/feed/ # XR Today - Smart Glasses（智能眼镜专题）
+https://thexrbeat.com/feed/ # The XR Beat（空间计算与 AI 眼镜）
+
+# ======== 2. 消费硬件 / 端侧生态 / 轻量化影像 ========
+https://www.theverge.com/rss/index.xml # The Verge（全站消费科技与硬件）
+https://arstechnica.com/feed/ # Ars Technica（深度硬件与芯片评测）
+https://www.engadget.com/rss.xml # Engadget（消费电子与新品上手）
+https://9to5google.com/feed/ # 9to5Google（Android XR / Gemini 端侧）
+https://9to5mac.com/feed/ # 9to5Mac（Apple Intelligence / Vision / 可穿戴）
+https://petapixel.com/feed/ # PetaPixel（DJI / Insta360 等轻量化第一视角影像）
+
+# ======== 3. 端侧多模态 / 开源 / 中小新秀发现 ========
+https://huggingface.co/blog/feed.xml # Hugging Face Blog（开源多模态与端侧小模型）
+https://developer.nvidia.com/blog/feed # NVIDIA Technical Blog（边缘算力与物理 AI）
+https://hnrss.org/newest?points=100 # Hacker News 热门（早期 Memory/Always-On/硬件黑客项目）
+https://hnrss.org/show?points=30 # Show HN（独立开发者开源记忆工具/AI 硬件原型）
+
+# ======== 4. 中文 AI / 硬件 / 可穿戴直连官方 RSS（免 Zeabur / RSSHub） ========
+https://www.vrtuoluo.cn/feed # VR陀螺（AI 眼镜 / XR / 智能穿戴核心中文垂直媒体）
+https://www.geekpark.net/rss # 极客公园（AI 硬件、消费电子与创业公司深度报道）
+https://www.ifanr.com/feed # 爱范儿（消费硬件评测与 AI 终端新品）
+https://www.leiphone.com/feed # 雷锋网（硬科技、端侧芯片与 AI 硬件产业）
+https://www.tmtpost.com/rss.xml # 钛媒体（科技硬件、出海与行业投融资）
+https://sspai.com/feed # 少数派（消费硬件上手与个人效率/记忆工具）
+https://www.qbitai.com/feed # 量子位（中文 AI 模型与前沿产品快讯）
+https://www.ithome.com/rss/ # IT之家（消费电子、可穿戴与供应链快讯）

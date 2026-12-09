@@ -1,0 +1,6 @@
+feedparser>=6.0.11
+requests>=2.31.0
+openai>=1.30.0
+lark-oapi>=1.2.0
+json5>=0.9.14
+python-dotenv>=1.0.0

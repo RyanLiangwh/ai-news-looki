@@ -1,0 +1,12 @@
+.env
+.env.local
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+raw_news.json
+filtered_news.json
+daily_report.json
+daily_report.md
+*.log
