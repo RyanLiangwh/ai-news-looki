@@ -20,6 +20,8 @@ import argparse
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 from datetime import datetime
 from typing import Any, Dict, List, Optional
@@ -377,11 +379,51 @@ class LookiNewsAnalyzer:
             print(f"::error title=飞书日报写入异常::{e}")
             print(f"[FAIL] 飞书写入异常: {e}")
 
+    def write_to_feishu_via_cli(
+        self,
+        md_file: str,
+        feishu_report_url: Optional[str] = None,
+        mode: str = "append",
+    ) -> None:
+        """通过本机已登录的 lark-cli 直接将 Markdown 日报写入飞书文档（免等待新应用审批）"""
+        report_url = (feishu_report_url or os.getenv("FEISHU_DAILY_REPORT_URL", "")).strip()
+        if not report_url:
+            print("[WARN] 未设置 FEISHU_DAILY_REPORT_URL，跳过 lark-cli 写入")
+            return
+        lark_bin = shutil.which("lark-cli") or os.path.expanduser("~/.local/bin/lark-cli")
+        if not os.path.exists(lark_bin):
+            self.feishu_write_failed = True
+            print(f"[FAIL] 未找到 lark-cli 可执行文件: {lark_bin}")
+            return
+        cmd = [
+            lark_bin,
+            "docs",
+            "+update",
+            "--as",
+            "user",
+            "--doc",
+            report_url,
+            "--command",
+            mode,
+            "--doc-format",
+            "markdown",
+            "--content",
+            f"@{os.path.abspath(md_file)}",
+        ]
+        res = subprocess.run(cmd, capture_output=True, text=True)
+        if res.returncode != 0:
+            self.feishu_write_failed = True
+            print(f"[FAIL] lark-cli 写入飞书失败: {res.stderr or res.stdout}")
+        else:
+            print(f"[OK] 已通过 lark-cli ({mode}) 成功写入飞书文档: {report_url}")
+
     def run(
         self,
         input_file: str = "filtered_news.json",
         output_file: str = "daily_report.json",
         use_feishu: bool = False,
+        use_lark_cli: bool = False,
+        lark_cli_mode: str = "append",
         feishu_report_url: Optional[str] = None,
         generate_md: bool = True,
         batch_size: int = 60,
@@ -391,9 +433,12 @@ class LookiNewsAnalyzer:
             with open(output_file, "r", encoding="utf-8") as f:
                 result = json.load(f)
             news_list = self.load_filtered_news(input_file) if os.path.exists(input_file) else []
-            if generate_md:
-                render_markdown_report(result, output_file.replace(".json", ".md"))
-            if use_feishu:
+            md_path = output_file.replace(".json", ".md")
+            if generate_md or use_lark_cli:
+                render_markdown_report(result, md_path)
+            if use_lark_cli:
+                self.write_to_feishu_via_cli(md_path, feishu_report_url, mode=lark_cli_mode)
+            elif use_feishu:
                 self.write_to_feishu(result, news_list, feishu_report_url)
             return result
 
@@ -421,12 +466,14 @@ class LookiNewsAnalyzer:
         with open(archive_path, "w", encoding="utf-8") as f:
             json.dump(result, f, ensure_ascii=False, indent=2)
 
-        if generate_md:
+        if generate_md or use_lark_cli:
             md_path = output_file.replace(".json", ".md")
             render_markdown_report(result, md_path)
             render_markdown_report(result, os.path.join("daily_reports", f"{result['date']}.md"))
 
-        if use_feishu:
+        if use_lark_cli:
+            self.write_to_feishu_via_cli(output_file.replace(".json", ".md"), feishu_report_url, mode=lark_cli_mode)
+        elif use_feishu:
             self.write_to_feishu(result, news_list, feishu_report_url)
 
         # 修复原版打印 result.get('report', []) 永远为 0 的 Bug
@@ -444,7 +491,9 @@ def main():
     parser = argparse.ArgumentParser(description="Looki AI 战略信息系统 - 深度分析与飞书日报")
     parser.add_argument("--input", "-i", default="filtered_news.json", help="初筛新闻 JSON")
     parser.add_argument("--output", "-o", default="daily_report.json", help="日报 JSON 输出路径")
-    parser.add_argument("--feishu", action="store_true", help="启用飞书文档写入")
+    parser.add_argument("--feishu", action="store_true", help="启用飞书 API 文档写入")
+    parser.add_argument("--lark-cli", action="store_true", help="通过本机 lark-cli 用户身份直接写入飞书文档")
+    parser.add_argument("--lark-cli-mode", default="append", choices=["append", "overwrite"], help="lark-cli 写入模式（默认 append）")
     parser.add_argument("--feishu-only", action="store_true", help="跳过 LLM，直接将已有 daily_report.json 写入飞书")
     parser.add_argument("--feishu-url", default=None, help="覆盖 FEISHU_DAILY_REPORT_URL")
     parser.add_argument("--no-md", action="store_true", help="跳过 Markdown 生成")
@@ -462,6 +511,8 @@ def main():
             input_file=args.input,
             output_file=args.output,
             use_feishu=args.feishu,
+            use_lark_cli=args.lark_cli,
+            lark_cli_mode=args.lark_cli_mode,
             feishu_report_url=args.feishu_url,
             generate_md=not args.no_md,
         )

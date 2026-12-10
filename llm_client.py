@@ -15,17 +15,23 @@ from openai import OpenAI
 
 
 PROVIDER_DEFAULTS = {
-    "github_models": {
-        "env_key": "GITHUB_TOKEN",
-        "base_url": "https://models.github.ai/inference",
-        "filter_model": "openai/gpt-4o-mini",
-        "analyzer_model": "openai/gpt-4o",
-    },
     "gemini": {
         "env_key": "GEMINI_API_KEY",
         "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
         "filter_model": "gemini-2.5-flash",
         "analyzer_model": "gemini-2.5-flash",
+    },
+    "groq": {
+        "env_key": "GROQ_API_KEY",
+        "base_url": "https://api.groq.com/openai/v1",
+        "filter_model": "llama-3.3-70b-versatile",
+        "analyzer_model": "llama-3.3-70b-versatile",
+    },
+    "deepseek": {
+        "env_key": "DEEPSEEK_API_KEY",
+        "base_url": "https://api.deepseek.com/v1",
+        "filter_model": "deepseek-chat",
+        "analyzer_model": "deepseek-chat",
     },
     "volcengine": {
         "env_key": "VOLC_API_KEY",
@@ -86,18 +92,20 @@ def resolve_llm_config(
     if not resolved_provider:
         if model and (model.startswith("anthropic/") or model.startswith("google/")):
             resolved_provider = "openrouter"
-        elif os.getenv("VOLC_API_KEY"):
-            resolved_provider = "volcengine"
         elif os.getenv("GEMINI_API_KEY"):
             resolved_provider = "gemini"
+        elif os.getenv("GROQ_API_KEY"):
+            resolved_provider = "groq"
+        elif os.getenv("DEEPSEEK_API_KEY"):
+            resolved_provider = "deepseek"
+        elif os.getenv("VOLC_API_KEY"):
+            resolved_provider = "volcengine"
         elif os.getenv("OPENROUTER_API_KEY"):
             resolved_provider = "openrouter"
-        elif os.getenv("GITHUB_TOKEN"):
-            resolved_provider = "github_models"
         elif os.getenv("LLM_API_KEY"):
             resolved_provider = "openai"
         else:
-            resolved_provider = "github_models"
+            resolved_provider = "gemini"
 
     if resolved_provider not in PROVIDER_DEFAULTS:
         raise ValueError(
