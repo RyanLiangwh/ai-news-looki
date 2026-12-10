@@ -105,17 +105,40 @@ SYSTEM_PROMPT = """
 """
 
 
-def render_markdown_report(result: Dict[str, Any], output_file: str) -> None:
-    """将 Looki 日报 JSON 渲染为清晰可读的 Markdown 文件"""
+WEB_DASHBOARD_URL = os.getenv(
+    "LOOKI_WEB_URL", "https://ryanliangwh.github.io/ai-news-looki/"
+)
+
+
+def render_markdown_report(
+    result: Dict[str, Any],
+    output_file: str,
+    include_header: bool = True,
+) -> None:
+    """
+    将 Looki 日报 JSON 渲染为与原仓库飞书文档格式一致的 Markdown：
+    - 顶部固定置顶在线可视化网页链接
+    - 二级标题为日期（## YYYY-MM-DD），便于飞书左侧目录按天折叠导航
+    - 三级标题为四大模块（###），四级标题为产品子模块（####）
+    - 每条论点用加粗正文（不污染左侧目录），下接无序列表论据 + 单行紧凑「来源：标题1 | 标题2」超链接
+    - 榜单类使用标准 Markdown 表格（排名 | 名称 | 介绍）
+    """
     date_str = result.get("date") or datetime.now().strftime("%Y-%m-%d")
-    lines: List[str] = [
-        f"# Looki AI 战略情报日报（{date_str}）",
+    lines: List[str] = []
+
+    if include_header:
+        lines.extend([
+            f"> **在线可视化网页看板**：[{WEB_DASHBOARD_URL}]({WEB_DASHBOARD_URL})",
+            "> **监测视角**：Always-On 随身硬件 · 个人记忆（Personal Memory） · Proactive AI · 泛 AI 原生终端（最新日期置顶展示）",
+            "",
+            "---",
+            "",
+        ])
+
+    lines.extend([
+        f"## {date_str}",
         "",
-        f"> 视角：Always-On 硬件 · 个人记忆（Personal Memory） · Proactive AI · 泛 AI 原生终端",
-        "",
-        "---",
-        "",
-    ]
+    ])
 
     sections = [
         ("Always-On与AI硬件动态", result.get("Always-On与AI硬件动态") or result.get("内容赛道动态") or []),
@@ -124,16 +147,18 @@ def render_markdown_report(result: Dict[str, Any], output_file: str) -> None:
     ]
 
     for sec_title, items in sections:
-        if not items:
-            continue
-        lines.append(f"## {sec_title}")
+        lines.append(f"### {sec_title}")
         lines.append("")
+        if not items:
+            lines.append("暂无相关内容")
+            lines.append("")
+            continue
         for item in items:
-            thesis = item.get("论点内容", "").strip()
-            evidence = item.get("论据", [])
-            sources = item.get("来源", [])
+            thesis = (item.get("论点内容") or "").strip()
+            evidence = item.get("论据") or []
+            sources = item.get("来源") or []
             if thesis:
-                lines.append(f"### {thesis}")
+                lines.append(f"**{thesis}**")
                 lines.append("")
             if isinstance(evidence, list):
                 for ev in evidence:
@@ -142,53 +167,130 @@ def render_markdown_report(result: Dict[str, Any], output_file: str) -> None:
             elif evidence:
                 lines.append(f"- {str(evidence).strip()}")
             if sources:
-                lines.append("")
-                lines.append("**来源**：")
+                src_links = []
                 for src in sources:
                     if isinstance(src, dict):
-                        stitle = src.get("标题") or src.get("name") or "原文链接"
-                        surl = src.get("链接") or src.get("url") or ""
+                        stitle = (src.get("标题") or src.get("name") or "原文链接").strip()
+                        if len(stitle) > 32:
+                            stitle = stitle[:32] + "…"
+                        surl = (src.get("链接") or src.get("url") or "").strip()
                         if surl:
-                            lines.append(f"- [{stitle}]({surl})")
+                            src_links.append(f"[{stitle}]({surl})")
+                        else:
+                            src_links.append(stitle)
+                if src_links:
+                    lines.append("")
+                    lines.append(f"来源：{' | '.join(src_links)}")
             lines.append("")
-        lines.append("---")
-        lines.append("")
 
     products = result.get("今天值得关注的产品") or {}
     if products:
-        lines.append("## 今天值得关注的产品")
+        lines.append("### 今天值得关注的产品")
         lines.append("")
-        sub_specs = [
-            ("Kickstarter众筹产品", "产品名"),
-            ("Product Hunt上榜产品", "产品名"),
-            ("GitHub Trending上榜项目", "项目名"),
-            ("近期融资产品", "产品名"),
-            ("其他值得关注的新产品", "产品名"),
-        ]
-        for sub_key, name_key in sub_specs:
-            sub_items = products.get(sub_key) or []
-            if not sub_items:
-                continue
-            lines.append(f"### {sub_key}")
+
+        # 1. GitHub Trending（表格）
+        gh_items = products.get("GitHub Trending上榜项目") or []
+        lines.append("#### GitHub Trending上榜项目")
+        lines.append("")
+        if gh_items:
+            lines.append("| 排名 | 项目名 | 介绍 |")
+            lines.append("| --- | --- | --- |")
+            for idx, p in enumerate(gh_items, 1):
+                rank = p.get("排名") or idx
+                name = p.get("项目名") or p.get("产品名") or "未命名"
+                desc = (p.get("项目介绍") or p.get("产品介绍") or "").replace("|", "｜")
+                url = p.get("链接") or ""
+                badge = " 🔥" if p.get("Looki相关") else ""
+                name_md = f"[**{name}**]({url}){badge}" if url else f"**{name}**{badge}"
+                lines.append(f"| {rank} | {name_md} | {desc} |")
             lines.append("")
-            for idx, p in enumerate(sub_items, 1):
-                pname = p.get(name_key) or p.get("产品名") or p.get("项目名") or "未命名"
-                pdesc = p.get("产品介绍") or p.get("项目介绍") or ""
-                purl = p.get("链接") or ""
-                rel_flag = " `[Looki相关]`" if p.get("Looki相关") else ""
-                link_md = f"[{pname}]({purl})" if purl else pname
-                extra = ""
-                if sub_key == "近期融资产品":
-                    parts = [p.get("融资轮次"), p.get("融资金额"), p.get("投资方")]
-                    parts = [str(x) for x in parts if x]
-                    if parts:
-                        extra = f"（{' · '.join(parts)}）"
-                lines.append(f"{idx}. **{link_md}**{rel_flag}{extra} — {pdesc}")
+        else:
+            lines.append("暂无 GitHub Trending 数据")
             lines.append("")
 
+        # 2. Product Hunt（表格）
+        ph_items = products.get("Product Hunt上榜产品") or []
+        lines.append("#### Product Hunt上榜产品")
+        lines.append("")
+        if ph_items:
+            lines.append("| 排名 | 产品名 | 介绍 |")
+            lines.append("| --- | --- | --- |")
+            for idx, p in enumerate(ph_items, 1):
+                rank = p.get("排名") or idx
+                name = p.get("产品名") or "未命名"
+                desc = (p.get("产品介绍") or "").replace("|", "｜")
+                url = p.get("链接") or ""
+                badge = " 🔥" if p.get("Looki相关") else ""
+                name_md = f"[**{name}**]({url}){badge}" if url else f"**{name}**{badge}"
+                lines.append(f"| {rank} | {name_md} | {desc} |")
+            lines.append("")
+        else:
+            lines.append("暂无 Product Hunt 数据")
+            lines.append("")
+
+        # 3. Kickstarter 众筹产品（表格）
+        ks_items = products.get("Kickstarter众筹产品") or []
+        lines.append("#### Kickstarter众筹产品")
+        lines.append("")
+        if ks_items:
+            lines.append("| 排名 | 产品名 | 介绍 |")
+            lines.append("| --- | --- | --- |")
+            for idx, p in enumerate(ks_items, 1):
+                rank = p.get("排名") or idx
+                name = p.get("产品名") or "未命名"
+                desc = (p.get("产品介绍") or "").replace("|", "｜")
+                url = p.get("链接") or ""
+                badge = " 🔥" if p.get("Looki相关") else ""
+                name_md = f"[**{name}**]({url}){badge}" if url else f"**{name}**{badge}"
+                lines.append(f"| {rank} | {name_md} | {desc} |")
+            lines.append("")
+        else:
+            lines.append("暂无 Kickstarter 众筹产品数据")
+            lines.append("")
+
+        # 4. 近期融资产品（与原版一致：第一行标题+轮次/金额/投资方，第二行介绍）
+        funding_items = products.get("近期融资产品") or []
+        lines.append("#### 近期融资产品")
+        lines.append("")
+        if funding_items:
+            for p in funding_items:
+                name = p.get("产品名") or p.get("产品名称") or "未命名"
+                desc = p.get("产品介绍") or ""
+                url = p.get("链接") or ""
+                meta = [x for x in (p.get("融资轮次"), p.get("融资金额"), p.get("投资方")) if x]
+                head = f"[**{name}**]({url})" if url else f"**{name}**"
+                if meta:
+                    head += f" | {' | '.join(str(x) for x in meta)}"
+                lines.append(head)
+                if desc:
+                    lines.append(desc)
+                lines.append("")
+        else:
+            lines.append("暂无融资产品数据")
+            lines.append("")
+
+        # 5. 其他值得关注的新产品
+        other_items = products.get("其他值得关注的新产品") or []
+        lines.append("#### 其他值得关注的新产品")
+        lines.append("")
+        if other_items:
+            for p in other_items:
+                name = p.get("产品名") or p.get("产品名称") or "未命名"
+                desc = p.get("产品介绍") or ""
+                url = p.get("链接") or ""
+                head = f"[**{name}**]({url})" if url else f"**{name}**"
+                lines.append(head)
+                if desc:
+                    lines.append(desc)
+                lines.append("")
+        else:
+            lines.append("暂无其他值得关注的新产品")
+            lines.append("")
+
+        # 6. 对 Looki 的启发
         inspiration = products.get("对Looki的启发") or products.get("对我们的启发") or ""
         if inspiration:
-            lines.append("### 对 Looki 的启发")
+            lines.append("#### 对 Looki 的启发")
             lines.append("")
             lines.append(inspiration)
             lines.append("")
