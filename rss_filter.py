@@ -343,39 +343,83 @@ def fetch_kickstarter_products(top_n: int = 10) -> List[Dict[str, Any]]:
 
 
 # ============================================================
-# Wechat2RSS 公众号自动同步
+# Wechat2RSS 公众号自动同步（严格只读）
 # ============================================================
+DEFAULT_WECHAT_EXCLUDE_TITLES = [
+    "短剧自习室",
+    "骨朵",
+    "娱乐资本论",
+    "河豚影视档案",
+    "DataEye短剧观察",
+    "犀牛娱乐",
+    "游戏产业报告",
+    "触乐",
+]
+
+
+def _append_wechat_key(url: str, token: str) -> str:
+    if not token:
+        return url
+    parsed = urlparse(url)
+    qs = parse_qs(parsed.query)
+    if "k" in qs or "token" in qs:
+        return url
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}k={token}"
+
+
 def get_wechat_rss_feeds(
     base_url: str,
     token: str,
     config_file: str = "wechat_accounts.txt",
-) -> List[str]:
+) -> List[Tuple[str, str]]:
+    """
+    严格只读获取微信公众号 RSS 列表，返回 [(url, title), ...]。
+    优先从 OPML 自动同步，并在客户端本地过滤纯娱乐/短剧/游戏号（不修改远端任何配置）。
+    """
     if not token:
         print("[INFO] 未设置 WECHAT_RSS_TOKEN，跳过微信公众号 RSS 抓取")
         return []
 
-    rss_urls: List[str] = []
+    exclude_titles = set(
+        parse_csv_env("WECHAT_EXCLUDE_TITLES", DEFAULT_WECHAT_EXCLUDE_TITLES)
+    )
+    rss_items: List[Tuple[str, str]] = []
     try:
         opml_url = f"{base_url.rstrip('/')}/opml?k={token}"
-        print("[INFO] 正在从 Wechat2RSS 自动同步公众号列表...")
-        resp = requests.get(opml_url, timeout=12)
+        print("[INFO] 正在从 Wechat2RSS 只读同步公众号 OPML...")
+        resp = requests.get(opml_url, timeout=15)
         if resp.status_code == 200 and "<opml" in resp.text:
-            urls = re.findall(r'xmlUrl="([^"]+)"', resp.text)
-            if urls:
+            outlines = re.findall(r"<outline\b[^>]+>", resp.text)
+            if outlines:
                 base = urlparse(base_url)
                 rewritten = 0
-                for u in urls:
+                skipped = 0
+                for tag in outlines:
+                    url_m = re.search(r'xmlUrl="([^"]+)"', tag)
+                    if not url_m:
+                        continue
+                    u = url_m.group(1)
+                    title_m = re.search(r'title="([^"]+)"', tag) or re.search(r'text="([^"]+)"', tag)
+                    title = title_m.group(1).strip() if title_m else "微信公众号"
+                    if title in exclude_titles:
+                        skipped += 1
+                        continue
                     p = urlparse(u)
                     if p.netloc and p.netloc != base.netloc:
                         u = urlunparse(
                             (base.scheme or p.scheme, base.netloc, p.path, p.params, p.query, p.fragment)
                         )
                         rewritten += 1
-                    sep = "&" if "?" in u else "?"
-                    rss_urls.append(f"{u}{sep}token={token}")
-                note = f"（已统一 {rewritten} 个域名到 {base.netloc}）" if rewritten else ""
-                print(f"[OK] Wechat2RSS OPML 自动同步成功: {len(rss_urls)} 个公众号{note}")
-                return rss_urls
+                    rss_items.append((_append_wechat_key(u, token), title))
+                note_parts = []
+                if rewritten:
+                    note_parts.append(f"统一 {rewritten} 个域名到 {base.netloc}")
+                if skipped:
+                    note_parts.append(f"本地跳过 {skipped} 个纯娱乐/短剧/游戏号")
+                note = f"（{'，'.join(note_parts)}）" if note_parts else ""
+                print(f"[OK] Wechat2RSS OPML 只读同步成功: 保留 {len(rss_items)} 个 AI/科技/商业公众号{note}")
+                return rss_items
     except Exception as e:
         print(f"[WARN] Wechat2RSS OPML 同步失败 ({e})，回退到本地 wechat_accounts.txt")
 
@@ -386,9 +430,9 @@ def get_wechat_rss_feeds(
             for line in f:
                 acc = line.strip()
                 if acc and not acc.startswith("#"):
-                    rss_urls.append(f"{base_url.rstrip('/')}/feed/{acc}.xml?token={token}")
-        print(f"[OK] 从 {config_file} 加载 {len(rss_urls)} 个公众号")
-    return rss_urls
+                    rss_items.append((f"{base_url.rstrip('/')}/feed/{acc}.xml?k={token}", f"公众号-{acc}"))
+        print(f"[OK] 从 {config_file} 加载 {len(rss_items)} 个公众号")
+    return rss_items
 
 
 # ============================================================
@@ -694,11 +738,14 @@ class LookiRSSFilter:
         """
         feed_specs: List[Tuple[str, str, str]] = []
 
-        # 1. Wechat2RSS 微信公众号
-        wechat_base = os.getenv("WECHAT_RSS_BASE", "https://wechat2rss-app.zeabur.app")
+        # 1. Wechat2RSS 微信公众号（严格只读）
+        wechat_base = os.getenv("WECHAT_RSS_BASE", "").strip()
         wechat_token = os.getenv("WECHAT_RSS_TOKEN", "").strip()
-        for u in get_wechat_rss_feeds(wechat_base, wechat_token):
-            feed_specs.append((u, "wechat", "微信公众号"))
+        if wechat_base and wechat_token:
+            for u, title in get_wechat_rss_feeds(wechat_base, wechat_token):
+                feed_specs.append((u, "wechat", title))
+        else:
+            print("[INFO] 未设置 WECHAT_RSS_BASE 或 WECHAT_RSS_TOKEN，跳过微信公众号 RSS 抓取")
 
         # 2. Looki 专属垂直硬件 / 可穿戴 / Always-On / 记忆源（从 sources_looki.txt 加载）
         for u, label in load_urls_from_file("sources_looki.txt"):

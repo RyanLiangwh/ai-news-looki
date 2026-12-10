@@ -48,7 +48,7 @@ jobs:
           VOLC_API_KEY: ${{ secrets.VOLC_API_KEY }}
           VOLC_ENDPOINT: ${{ secrets.VOLC_ENDPOINT }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          WECHAT_RSS_BASE: ${{ vars.WECHAT_RSS_BASE || 'https://wechat2rss-app.zeabur.app' }}
+          WECHAT_RSS_BASE: ${{ secrets.WECHAT_RSS_BASE || vars.WECHAT_RSS_BASE }}
           WECHAT_RSS_TOKEN: ${{ secrets.WECHAT_RSS_TOKEN }}
           RSSHUB_INSTANCES: ${{ vars.RSSHUB_INSTANCES || 'https://bytenews.zeabur.app,https://hub.slarker.me' }}
           NEWS_HOURS_LIMIT: '24'
