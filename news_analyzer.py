@@ -160,7 +160,10 @@ def render_markdown_report(
             lines.append("暂无相关内容")
             lines.append("")
             continue
-        for item in items:
+        for idx_item, item in enumerate(items):
+            if idx_item > 0:
+                lines.append("<p></p>")
+                lines.append("")
             thesis = (item.get("论点内容") or "").strip()
             evidence = item.get("论据") or []
             sources = item.get("来源") or []
@@ -259,7 +262,10 @@ def render_markdown_report(
         lines.append("#### 近期融资产品")
         lines.append("")
         if funding_items:
-            for p in funding_items:
+            for idx_p, p in enumerate(funding_items):
+                if idx_p > 0:
+                    lines.append("<p></p>")
+                    lines.append("")
                 name = p.get("产品名") or p.get("产品名称") or "未命名"
                 desc = p.get("产品介绍") or ""
                 url = p.get("链接") or ""
@@ -280,7 +286,10 @@ def render_markdown_report(
         lines.append("#### 其他值得关注的新产品")
         lines.append("")
         if other_items:
-            for p in other_items:
+            for idx_p, p in enumerate(other_items):
+                if idx_p > 0:
+                    lines.append("<p></p>")
+                    lines.append("")
                 name = p.get("产品名") or p.get("产品名称") or "未命名"
                 desc = p.get("产品介绍") or ""
                 url = p.get("链接") or ""
