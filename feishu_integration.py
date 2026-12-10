@@ -998,9 +998,22 @@ class FeishuIntegration:
 
             print(f"  Page Block ID: {page_block_id}")
 
-            # 1. 添加日期标题（二级标题），在 page 块下
-            # index=4：跳过顶部固定内容（群名片、欢迎语、卡片、空行）
-            insert_index = 4
+            # 1. 自动识别文档顶部固定区（网页看板卡片 + 分隔线）之后的插入位置
+            # 优先插在第一个二级日期标题之前，若无则插在第一条分隔线之后（默认 index=2）
+            insert_index = 2
+            try:
+                existing_blocks = self.get_document_blocks(docx_url)
+                top_blocks = [b for b in existing_blocks if b.get("parent_id") == page_block_id]
+                first_h2 = next((i for i, b in enumerate(top_blocks) if b.get("block_type") == 4), None)
+                first_div = next((i for i, b in enumerate(top_blocks) if b.get("block_type") == 22), None)
+                if first_h2 is not None:
+                    insert_index = first_h2
+                elif first_div is not None:
+                    insert_index = first_div + 1
+                else:
+                    insert_index = min(len(top_blocks), 2)
+            except Exception:
+                insert_index = 2
             date_title_id = self.create_document_block(
                 docx_url,
                 block_type=4,  # 二级标题

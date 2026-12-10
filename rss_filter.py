@@ -683,19 +683,31 @@ class LookiRSSFilter:
             user_message += f"内容: {item.get('content', '')[:2400]}\n\n"
         user_message += "请严格输出 JSON 数组。"
 
-        try:
-            response = self.client.chat.completions.create(
-                model=self.model,
-                messages=[
-                    {"role": "system", "content": SYSTEM_PROMPT},
-                    {"role": "user", "content": user_message},
-                ],
-                temperature=0.2,
-            )
-        except Exception as e:
-            if is_fatal_llm_error(e):
-                raise FatalLLMError(f"致命模型调用失败（{self.provider}/{self.model}）: {e}") from e
-            raise
+        response = None
+        last_err = None
+        for attempt in range(4):
+            try:
+                response = self.client.chat.completions.create(
+                    model=self.model,
+                    messages=[
+                        {"role": "system", "content": SYSTEM_PROMPT},
+                        {"role": "user", "content": user_message},
+                    ],
+                    temperature=0.2,
+                )
+                break
+            except Exception as e:
+                if is_fatal_llm_error(e):
+                    raise FatalLLMError(f"致命模型调用失败（{self.provider}/{self.model}）: {e}") from e
+                last_err = e
+                if "429" in str(e) or "rate" in str(e).lower() or "quota" in str(e).lower():
+                    wait_s = 12 * (attempt + 1)
+                    print(f"  [RETRY] 触发速率限制，{wait_s}s 后重试 ({attempt + 1}/4)...")
+                    time.sleep(wait_s)
+                    continue
+                raise
+        if response is None:
+            raise last_err or RuntimeError("模型调用未返回响应")
 
         result_text = (response.choices[0].message.content or "").strip()
         if result_text.startswith("```"):
@@ -914,11 +926,18 @@ class LookiRSSFilter:
             sys.exit(1)
 
         # 分批 LLM 初筛 + 失败熔断保护（彻底杜绝欠费静默降级）
+        # 免费层接口（如 Gemini Free Tier ~10 RPM）默认放宽批大小并控制请求节奏
+        if self.provider == "gemini" and batch_size < 16:
+            batch_size = 16
+        inter_batch_delay = float(os.getenv("LLM_BATCH_DELAY", "6.5" if self.provider == "gemini" else "0.5"))
+
         all_filtered: List[Dict[str, Any]] = []
         total_batches = (len(normal_articles) + batch_size - 1) // batch_size if normal_articles else 0
         failed_batches = 0
 
         for idx in range(total_batches):
+            if idx > 0 and inter_batch_delay > 0:
+                time.sleep(inter_batch_delay)
             batch = normal_articles[idx * batch_size : (idx + 1) * batch_size]
             print(f"\n[Batch {idx + 1}/{total_batches}] 正在初筛 {len(batch)} 条新闻...")
             try:
