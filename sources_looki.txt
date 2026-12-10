@@ -34,3 +34,12 @@ https://www.tmtpost.com/rss.xml # 钛媒体（科技硬件、出海与行业投�
 https://sspai.com/feed # 少数派（消费硬件上手与个人效率/记忆工具）
 https://www.qbitai.com/feed # 量子位（中文 AI 模型与前沿产品快讯）
 https://www.ithome.com/rss/ # IT之家（消费电子、可穿戴与供应链快讯）
+
+# ======== 5. 隐私监管 / 工业设计 / 端侧芯片 / 小众硬件补强 ========
+https://www.404media.co/rss/ # 404 Media（Always-On 隐私监管、录音法规与 AI 监控独家）
+https://news.nweon.com/feed # 映维网 Nweon（国内硬核 XR / AI 眼镜 / 光学供应链）
+https://www.androidauthority.com/feed/ # Android Authority（Android XR / 三星眼镜 / Nothing / 端侧 Gemini）
+https://www.yankodesign.com/feed/ # Yanko Design（全球新形态消费硬件与工业设计首发）
+https://www.cnx-software.com/feed/ # CNX Software（低功耗端侧 SoC / NPU / 嵌入式芯片）
+https://hackaday.com/feed/ # Hackaday（开源 AI 硬件与极客穿戴原型）
+https://newatlas.com/index.rss # New Atlas（全球小众消费硬件与众筹新品）
