@@ -50,7 +50,7 @@ SYSTEM_PROMPT = """
 4. 【今天值得关注的产品】：
    - 五个子模块：`GitHub Trending上榜项目`、`Product Hunt上榜产品`、`Kickstarter众筹产品`、`近期融资产品`、`其他值得关注的新产品`
    - 每条英文产品/项目介绍必须翻译成 15-35 字通俗中文，并标注 `Looki相关`（true/false，凡涉及 Always-On、可穿戴、记忆、多模态、语音、Agent、影像剪辑均标 true）
-5. 【对Looki的启发】（顶级执行摘要模块，与上述四大模块平级，置于每日最上方）：
+5. 【对Looki的启发】（顶级模块，与上述四大模块平级，置于每日最下方收尾）：
    - 综合**当日全部资讯、行业观点、投融资动态与产品榜单信号**（绝不仅限于产品榜），提炼 3–5 条高密度、可落地的战略启发（数组格式，每条以「【维度标题】具体判断与对 Looki 的动作建议」组织，每条 60–110 字），覆盖：硬件形态与竞品壁垒、记忆/Proactive AI 技术路线、内容生成与产品体验、出海合规与商业化节奏。
 
 ## 写作硬性规则 ##
@@ -145,25 +145,7 @@ def render_markdown_report(
         "",
     ])
 
-    # 顶级执行摘要：对 Looki 的启发（综合全天资讯、观点、融资与产品信号）
     products = result.get("今天值得关注的产品") or {}
-    top_insights = (
-        result.get("对Looki的启发")
-        or products.get("对Looki的启发")
-        or products.get("对我们的启发")
-        or []
-    )
-    if top_insights:
-        lines.append("### 对 Looki 的启发")
-        lines.append("")
-        if isinstance(top_insights, list):
-            for ins in top_insights:
-                txt = str(ins).strip()
-                if txt:
-                    lines.append(f"- {txt}")
-        else:
-            lines.append(str(top_insights).strip())
-        lines.append("")
 
     sections = [
         ("Always-On与AI硬件动态", result.get("Always-On与AI硬件动态") or result.get("内容赛道动态") or []),
@@ -310,6 +292,25 @@ def render_markdown_report(
         else:
             lines.append("暂无其他值得关注的新产品")
             lines.append("")
+
+    # 顶级收尾模块：对 Looki 的启发（放在全天资讯、观点与产品之后，综合所有信号收口）
+    top_insights = (
+        result.get("对Looki的启发")
+        or products.get("对Looki的启发")
+        or products.get("对我们的启发")
+        or []
+    )
+    if top_insights:
+        lines.append("### 对 Looki 的启发")
+        lines.append("")
+        if isinstance(top_insights, list):
+            for ins in top_insights:
+                txt = str(ins).strip()
+                if txt:
+                    lines.append(f"- {txt}")
+        else:
+            lines.append(str(top_insights).strip())
+        lines.append("")
 
     with open(output_file, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))

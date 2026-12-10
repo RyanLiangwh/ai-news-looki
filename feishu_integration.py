@@ -1186,24 +1186,6 @@ class FeishuIntegration:
                     pass
 
                 if "Always-On与AI硬件动态" in report or "个人记忆与AI行业动态" in report:
-                    top_insights = report.get("对Looki的启发")
-                    if top_insights:
-                        self.create_document_block(docx_url, block_type=5, content="对 Looki 的启发",
-                                                  parent_block_id=content_parent, index=current_index)
-                        current_index += 1
-                        time.sleep(0.2)
-                        insight_list = top_insights if isinstance(top_insights, list) else [str(top_insights)]
-                        for ins in insight_list:
-                            if str(ins).strip():
-                                self.create_rich_block(
-                                    docx_url,
-                                    block_type=12,
-                                    elements=[{"text": str(ins).strip()}],
-                                    parent_block_id=content_parent,
-                                    index=current_index
-                                )
-                                current_index += 1
-                                time.sleep(0.15)
                     modules = [
                         ("Always-On与AI硬件动态", report.get("Always-On与AI硬件动态", [])),
                         ("个人记忆与AI行业动态", report.get("个人记忆与AI行业动态", [])),
@@ -1534,7 +1516,7 @@ class FeishuIntegration:
                         )
                         current_index += 1
 
-                    # 对 Looki 的启发（若顶层已输出，则不在产品子模块重复输出）
+                    # 旧格式兼容：仅在没有顶层「对Looki的启发」时输出四级标题
                     inspiration = "" if report.get("对Looki的启发") else (product_list.get("对Looki的启发") or product_list.get("对我们的启发", ""))
                     inspiration_title = "对 Looki 的启发" if product_list.get("对Looki的启发") else "对我们的启发"
                     if inspiration:
@@ -1545,6 +1527,26 @@ class FeishuIntegration:
                         self.create_document_block(docx_url, block_type=2, content=inspiration,
                                                   parent_block_id=content_parent, index=current_index)
                         current_index += 1
+
+                # 顶级收尾模块：对 Looki 的启发（与四大模块平级，位于全天最下方）
+                top_insights = report.get("对Looki的启发")
+                if top_insights:
+                    self.create_document_block(docx_url, block_type=5, content="对 Looki 的启发",
+                                              parent_block_id=content_parent, index=current_index)
+                    current_index += 1
+                    time.sleep(0.2)
+                    insight_list = top_insights if isinstance(top_insights, list) else [str(top_insights)]
+                    for ins in insight_list:
+                        if str(ins).strip():
+                            self.create_rich_block(
+                                docx_url,
+                                block_type=12,
+                                elements=[{"text": str(ins).strip()}],
+                                parent_block_id=content_parent,
+                                index=current_index
+                            )
+                            current_index += 1
+                            time.sleep(0.15)
                         time.sleep(0.1)
                         print(f"  [OK] 添加: 对我们的启发")
 
