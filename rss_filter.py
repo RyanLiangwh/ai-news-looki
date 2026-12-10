@@ -389,8 +389,9 @@ def get_wechat_rss_feeds(
         opml_url = f"{base_url.rstrip('/')}/opml?k={token}"
         print("[INFO] 正在从 Wechat2RSS 只读同步公众号 OPML...")
         resp = requests.get(opml_url, timeout=15)
-        if resp.status_code == 200 and "<opml" in resp.text:
-            outlines = re.findall(r"<outline\b[^>]+>", resp.text)
+        opml_text = resp.content.decode("utf-8", errors="replace")
+        if resp.status_code == 200 and "<opml" in opml_text:
+            outlines = re.findall(r"<outline\b[^>]+>", opml_text)
             if outlines:
                 base = urlparse(base_url)
                 rewritten = 0
