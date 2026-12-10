@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T13:51:25",
+  "perspective": "Looki · Always-On × Personal Memory × AI Hardware",
+  "metrics": {
+    "hardwareCount": 4,
+    "memoryAiCount": 2,
+    "opinionCount": 3,
+    "productCount": 21,
+    "filteredTotal": 345,
+    "relevantTotal": 59
+  },
+  "sections": {
+    "insights": [
+      "【正面对垒与留存标杆】小米 AI 眼镜 Pro 今晚发布并直接打出“超低功耗持续环境感知 + 眼动追踪 + 第一人称 4K Vlog”，雷鸟 iO+ 明日亮出 0.15cm³ 全彩光引擎与全天候主动式 AI，三星美韩预售数小时售罄，理想 Livis 一代更是交出“10 万+出货、75% 日佩戴率、日均 40–50 轮交互”的硬核数据。眼镜巨头已把 Always-On 推进到全天候高频交互期，Looki L1 作为 30g 非眼镜轻穿戴，必须在“不戴眼镜人群/女性穿搭饰品属性 + 极低佩戴负担 + 情绪化记忆回放（Vlog/漫画）”上打出与眼镜截然不同的心智差异。",
+      "【基础体验生死线】Engadget 对 100 美元 Bee Eclipse 的评测给所有 Always-On 团队敲响警钟：如果最基础的语音转写和视觉抓拍质量不过关，再炫的 Proactive AI 主动建议都会失去信任；同时 Product Hunt 上榜的 Invenio（本地离线人脸/视频检索）和 GitHub 爆火的 hindsightai/hindsight（会自我学习的 Agent 记忆）及 MiniMax 开源的 MFlashKV（SSD 降本 99% 跑长上下文），都可以直接为 Looki 的长期人生记忆检索精度与云端长记忆推理降本提供技术参考。",
+      "【多模态生成与芯片红利】秘塔把 2K AI 视频压到 1 分钱/秒、Google Nano Banana 3 支持 8K 图层与风格锁定、手机存储芯片合约价两年首跌叠加沐曦领投端侧语音模型芯片，意味着 Looki 未来半年在“每日自动 Vlog/漫画生成 API 成本”与“下一代硬件 BOM / 端侧低功耗语音芯片选型”两头都将迎来明显红利期。",
+      "【出海叙事与隐私合规】韩国年内出台 AI 眼镜个人信息保护指南（紧随昨日美国新罕布什尔州司法部审查 Apple Watch），加上 Pew 民调显示美国民众今年对 AI 态度转冷、小米也特意强调“工作不留痕”，Looki 海外传播要坚决去“AI 监控感”，围绕“专注当下、留住真实生活”的温暖情感叙事，并把物理指示灯、按需启停与本地可控隐私做成核心卖点；同时可参考探雪科技 SnowPod 重构使用流程在 Kickstarter 12 小时筹 650 万美元的打法，把复杂多模态技术封装成零学习成本的傻瓜式体验。"
+    ],
+    "hardware": [
+      {
+        "论点内容": "小米 AI 眼镜 Pro 今晚发布：直击「超低功耗持续环境感知 + 眼动追踪 + 第一人称 4K Vlog」三大核心卖点",
+        "论据": [
+          "小米 AI 眼镜 Pro 将于 12 月 10 日晚 7 点正式发布，鼻托内置红外灯与微型高速镜头实现眼动追踪，1 米视距下物体识别误差小于 1.5°，精准锁定用户视觉焦点。",
+          "新品配备超低功耗持续环境感知摄像头，开启后可长时间无感感知周围环境、无需频繁唤醒小爱同学即可持续自然对话，同时官方专门强调“按需启停、工作过程不留痕”以回应隐私关切。",
+          "影像层面首发 1/2.75 英寸大底第一人称 Vlog 相机（进光量提升 69%，支持 4K 全场景录制、夜景增强与 AI 自适应防抖），并在外观上提供半圆小框与经典 D 型方框等日常光学镜架设计。"
+        ],
+        "来源": [
+          {
+            "标题": "小米 AI 眼镜 Pro 搭载先进眼动追踪系统：1 米视距识别误差小于 1.5°，今晚发布",
+            "链接": "https://www.ithome.com/1/039/652.htm",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "AI 眼镜赛场全面提速：三星美韩预售数小时售罄、雷鸟明日推 0.15cm³ 全球最小全彩光引擎、理想 Livis 拟拆分独立",
+        "论据": [
+          "三星联合谷歌、Gentle Monster 与 Warby Parker 在美韩开启首款 AI 眼镜 Intelligent Eyewear 预售，韩国 16 款及美国两品牌联名款数小时全部售罄，首批发货因需求旺盛推迟至 12 月 14 日之后。",
+          "雷鸟创新定档 12 月 11 日发布仅 0.15cm³ 的全球最小量产全彩光引擎与全彩 AI 眼镜雷鸟 iO+；其 iO 系列主打 34g 轻量机身、双目显示及全天候主动式 AI 与个人记忆服务，直接贴身竞争。",
+          "理想汽车据传拟将 AI 眼镜 Livis 业务拆分独立并由范皓宇带队于 2027 年初融资；一代 Livis（36g、1999 元）累计出货已超 10 万套，75%+ 用户每天佩戴、日均交互 40–50 轮，二代将引入显示功能；同时美国初创 Xentinel 推出 429 美元无屏 3K 第一视角射击眼镜 HAWKVEIL X1，细分垂直形态同步爆发。"
+        ],
+        "来源": [
+          {
+            "标题": "即将开售、对标Meta，三星打响AI眼镜争夺战",
+            "链接": "https://www.vrtuoluo.cn/546670.html",
+            "类型": "新闻"
+          },
+          {
+            "标题": "0.15cm³，全球最小量产全彩光引擎将亮相！雷鸟iO系列技术发布会定档12月11日",
+            "链接": "https://www.vrtuoluo.cn/546679.html",
+            "类型": "新闻"
+          },
+          {
+            "标题": "消息称理想汽车拟拆分AI眼镜Livis业务，第二代产品将引入显示功能",
+            "链接": "https://www.vrtuoluo.cn/546678.html",
+            "类型": "新闻"
+          },
+          {
+            "标题": "Xentinel推出AI射击眼镜HAWKVEIL X1，主打3K第一视角拍摄与射击间隔分析",
+            "链接": "https://www.vrtuoluo.cn/546676.html",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "Always-On 穿戴与轻影像竞品分化：Bee Eclipse 实测暴露转写瓶颈，Nothing 志在主导穿戴，大疆/OPPO 加码便携相机",
+        "论据": [
+          "Engadget 实测 100 美元 AI 随身笔记穿戴设备 Bee Eclipse，直言在讨论隐私与社交契约之前，如果底层语音转写准确率不过关，后续生成的每日总结与行动建议就毫无实用价值。",
+          "Nothing CEO Carl Pei 向 TechCrunch 放话，继 199 美元笔记耳机 Ear (note) 后公司正提速向 AI 原生转型，在 AI 可穿戴领域目标远不止做挑战者；智能戒指方面，Oura 在与 Ultrahuman 的美国专利纠纷中遭遇基础专利裁决不利。",
+          "便携影像侧，大疆发布仅重 11.75g 的 Osmo Pocket 4P 增距镜（10 倍无损变焦且不遮挡广角双摄），OPPO 刘作虎也预热配备双摄、1 英寸大底与 17 档动态范围的独立“新相机”，免手持与轻量化记录硬件全面升温。"
+        ],
+        "来源": [
+          {
+            "标题": "Bee Eclipse review: A $100 AI note-taker with lots of room for improvement",
+            "链接": "https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/",
+            "类型": "观点"
+          },
+          {
+            "标题": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+            "链接": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+            "类型": "新闻"
+          },
+          {
+            "标题": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+            "链接": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+            "类型": "新闻"
+          },
+          {
+            "标题": "DJI大疆发布Osmo Pocket 4P增距镜，拉近远处精彩",
+            "链接": "https://www.leiphone.com/category/industrynews/fbM4VRmS73ko7548.html",
+            "类型": "新闻"
+          },
+          {
+            "标题": "刘作虎爆料 OPPO“新相机”：双摄、1 英寸、超大光圈、17 档动态范围",
+            "链接": "https://www.ithome.com/1/039/690.htm",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "硬件上游与全球监管双动态：端侧语音芯片获数千万元融资、存储合约价两年首跌，韩国与广东分别出台穿戴监管新规",
+        "论据": [
+          "公众号 AING硬迹 披露，前华为云副总裁创业押注“端侧语音模型芯片”获沐曦股份领投数千万元；同时消息称小米代号 Leeds 新机将首发高通 Firewheel（CPN3050）AI 协处理器，配备高带宽协同内存以支撑更重的端侧 AI 推理。",
+          "彭博社称手机存储芯片合约价迎来近两年来首次下跌，伯恩斯坦预警 AI 内存超级周期见顶、美光/三星/海力士市值缩水约 1 万亿美元，消费级 AI 硬件上游 BOM 涨价压力有望缓和。",
+          "合规政策层面，韩国拟于年内发布 AI 眼镜个人信息保护指南（呼应昨日美国新罕布什尔州司法部对 Apple Watch 监听的审查）；国内广东省医保局发布 2027 年实施的个人账户白名单，明确将智能眼镜、手表、项链、戒指等智能穿戴排除在医保支付之外。"
+        ],
+        "来源": [
+          {
+            "标题": "前华为云副总裁创业，沐曦股份领投数千万元，押注端侧语音模型芯片",
+            "链接": "https://mp.weixin.qq.com/s?__biz=MzkwMDc2NTc4MA==&mid=2247500035&idx=2&sn=9a52176cc2525e409f8f396cb88182ac",
+            "类型": "新闻"
+          },
+          {
+            "标题": "消息称小米正研发代号 Leeds 的新机，将首发高通 Firewheel AI 协处理器",
+            "链接": "https://www.ithome.com/1/039/748.htm",
+            "类型": "新闻"
+          },
+          {
+            "标题": "彭博社：手机存储芯片合约价近两年首跌，AI 内存“超级周期”裂痕渐显",
+            "链接": "https://www.ithome.com/1/039/668.htm",
+            "类型": "新闻"
+          },
+          {
+            "标题": "韩国拟于年内发布AI眼镜个人信息保护指南",
+            "链接": "https://www.vrtuoluo.cn/546674.html",
+            "类型": "新闻"
+          },
+          {
+            "标题": "广东医保个人账户支付设白名单，智能穿戴设备列入不予支付范围",
+            "链接": "https://www.ithome.com/1/039/676.htm",
+            "类型": "新闻"
+          }
+        ]
+      }
+    ],
+    "memoryAi": [
+      {
+        "论点内容": "巨头集体押注「生活记忆 + 拟人化轻量助手」：Gemini 记住宠物名并推 minis，OpenAI dots 内测外呼打电话",
+        "论据": [
+          "Google Home 最新更新不仅修复 Nest 摄像头实时画面报错，还让 Gemini 支持在家庭场景中持久化记忆生活细节（例如记住你家宠物的名字），将视觉感知与长期生活记忆打通。",
+          "在个人助手形态上，Google 推出可爱拟人风格的 Gemini minis 对标 OpenAI Dots 与 Meta Muse，Meta 则将 Muse 直接塞进 Messenger 聊天界面以消除独立 App 下载门槛。",
+          "OpenAI 正小范围测试让 ChatGPT dots 替用户拨打外呼电话（预约餐厅、应对客服菜单，并主动声明 AI 身份），YC 创业公司 AgentPhone 亦获 450 万美元融资为 Agent 提供专属手机号与跨平台通信能力。"
+        ],
+        "来源": [
+          {
+            "标题": "New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name",
+            "链接": "https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors/",
+            "类型": "新闻"
+          },
+          {
+            "标题": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+            "链接": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+            "类型": "新闻"
+          },
+          {
+            "标题": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+            "链接": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+            "类型": "新闻"
+          },
+          {
+            "标题": "AI 帮你预约餐厅等：OpenAI 正测试让 ChatGPT dots 替你开口打电话",
+            "链接": "https://www.ithome.com/1/039/661.htm",
+            "类型": "新闻"
+          },
+          {
+            "标题": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+            "链接": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "推理与生成成本断崖式下探：MiniMax 开源 SSD 显存平替省 99% 成本，秘塔把 2K 视频压到 1 分钱/秒，SkyAudio 发布",
+        "论据": [
+          "MiniMax 开源存储引擎 MFlashKV，把长上下文推理 KV Cache 从 220 美元/GB 的昂贵 HBM 搬进 1.25 美元/GB 的 SSD，在 768 路高并发长上下文实测中吞吐几乎打平全 HBM 方案（性能损失不足 1%），极大缓解长记忆推理算力成本。",
+          "多模态内容侧，秘塔基于满血 MiniMax H3 将 15 秒 2K AI 视频生成价格压至 2 毛钱（约 1 分钱/秒）；昆仑万维 Skywork AI 推出全音频一体化模型 SkyAudio，打通声音理解、生成与编辑全流程。",
+          "底层生态标准同步成型：Anthropic 联手 OpenAI、Okta 向 IETF 提交工作负载授权授予（WAG）草案，为 AI Agent 颁发可追溯短期“工作证”；MIT 韩松团队开源 PEAR 框架，仅用单张消费级显卡和零真机演示数据即让 27B 模型实现 60% 真实机械臂零样本成功率；Meta 开源基于 11.3 万小时数据的通用脑机编码器 Universal Brain Model。"
+        ],
+        "来源": [
+          {
+            "标题": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+            "链接": "https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign",
+            "类型": "新闻"
+          },
+          {
+            "标题": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+            "链接": "https://www.qbitai.com/2026/12/516214.html",
+            "类型": "新闻"
+          },
+          {
+            "标题": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+            "链接": "https://www.qbitai.com/2026/12/516116.html",
+            "类型": "新闻"
+          },
+          {
+            "标题": "Anthropic 联手 OpenAI 编写 WAG 标准，为 AI 智能体配“专属工作证”",
+            "链接": "https://www.ithome.com/1/039/665.htm",
+            "类型": "新闻"
+          },
+          {
+            "标题": "两次创业卖给巨头后，这个MIT团队用一张消费级显卡“驯服”了机械臂",
+            "链接": "https://mp.weixin.qq.com/s?__biz=MzAxMDMxOTI2NA==&mid=2649113629&idx=1&sn=697f17e43c71b9b7216abcf91802a69e",
+            "类型": "新闻"
+          },
+          {
+            "标题": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+            "链接": "https://github.com/facebookresearch/universal-brain",
+            "类型": "新闻"
+          }
+        ]
+      }
+    ],
+    "opinions": [
+      {
+        "论点内容": "Pew 民调：美国民众今年对 AI 态度显著转冷，最警惕 AI 冲击真实新闻与人际关系",
+        "论据": [
+          "Engadget 援引皮尤研究中心（Pew Research）最新调查指出，2026 年美国公众对 AI 的整体好感度出现明显滑坡，担忧情绪高度集中在 AI 对信息真实性和真实人际关系的侵蚀上。",
+          "这一海外情绪拐点对出海消费级 AI 硬件极具警示意义：面向北美 C 端用户时，过度渲染“无所不知的 AI 监控/替身”反而会引发戒备，产品叙事更应突出“放下手机、专注当下、保留真实生活记忆”的人文价值。"
+        ],
+        "来源": [
+          {
+            "标题": "Americans have majorly soured on AI this year, Pew poll finds",
+            "链接": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/",
+            "类型": "观点"
+          }
+        ]
+      },
+      {
+        "论点内容": "爱范儿：AI 记忆正成为下一个 iCloud 护城河，巨头推进“上下文互通”暗战个人数据主权",
+        "论据": [
+          "爱范儿剖析 OpenAI、微软、英伟达与 Notion 发起的“Interoperable Context（上下文互通）”倡议，指出用户离不开 iPhone 往往不是因为硬件本身，而是因为 iCloud 里沉淀了多年照片与记忆资产。",
+          "当越来越多人在不同 AI 工具中沉淀习惯与知识库，个人长期记忆正成为黏性最高的护城河；对 Looki 这类掌握线下第一视角生活数据的硬件而言，既是长期壁垒，也需提前思考如何与主流个人 AI 生态形成互补而非孤岛。"
+        ],
+        "来源": [
+          {
+            "标题": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」",
+            "链接": "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign",
+            "类型": "观点"
+          }
+        ]
+      },
+      {
+        "论点内容": "Founder Park & 纳德拉 & a16z：AI 创业已从“拼模型参数”转向“为 AI 重构工作流与净收入质量”",
+        "论据": [
+          "极客公园张鹏在 Founder Park 撰文提出，AI 创业不能沿用旧的移动互联网流量思维，今天的胜负手不再是“用 AI 给旧产品打补丁”，而是“为 AI 重新设计原生交互与流程”。",
+          "微软 CEO 纳德拉在最新长文中直言“光往数据中心塞天才建不起前沿经济体”，盲目追逐最强模型就像修了铁路却没有目的地；a16z 则提醒 AI 订阅制创业公司厘清 Token/Credits 商业化中的总收入与净收入口径（两者差距可达 10 倍），资本审视已全面回归产品留存与真实毛利。"
+        ],
+        "来源": [
+          {
+            "标题": "今天的 AI 创业，不是「用 AI 改造一切」，而是「为 AI 改造一切」",
+            "链接": "https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA==&mid=2247518013&idx=1&sn=1da0894d7bf24960787d86d277921cd1",
+            "类型": "观点"
+          },
+          {
+            "标题": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+            "链接": "https://www.qbitai.com/2026/12/516185.html",
+            "类型": "观点"
+          },
+          {
+            "标题": "Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI",
+            "链接": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits",
+            "类型": "观点"
+          }
+        ]
+      }
+    ],
+    "products": {
+      "GitHub Trending上榜项目": [
+        {
+          "排名": 1,
+          "项目名": "hindsightai/hindsight",
+          "项目介绍": "会持续自主学习的开源 Agent 长期记忆引擎，直击个人记忆演化痛点",
+          "链接": "https://github.com/hindsightai/hindsight",
+          "Looki相关": true
+        },
+        {
+          "排名": 2,
+          "项目名": "magnitudedev/magnitude",
+          "项目介绍": "跨 GPU、内存与 SSD 协同运行的开源端侧大模型推理引擎",
+          "链接": "https://github.com/magnitudedev/magnitude",
+          "Looki相关": true
+        },
+        {
+          "排名": 3,
+          "项目名": "unslothai/unsloth",
+          "项目介绍": "支持 GGUF/MLX 与 Qwen4/DeepSeek 的本地模型微调与运行界面",
+          "链接": "https://github.com/unslothai/unsloth",
+          "Looki相关": true
+        },
+        {
+          "排名": 4,
+          "项目名": "mksglu/context-mode",
+          "项目介绍": "将冗长工具输出隔离在上下文窗口外的免费本地 Agent 上下文插件",
+          "链接": "https://github.com/mksglu/context-mode",
+          "Looki相关": true
+        },
+        {
+          "排名": 5,
+          "项目名": "ruvnet/ruflo",
+          "项目介绍": "多智能体编排与自主工作流框架，支持构建对话式 Agent 集群",
+          "链接": "https://github.com/ruvnet/ruflo",
+          "Looki相关": false
+        },
+        {
+          "排名": 6,
+          "项目名": "langbot-app/LangBot",
+          "项目介绍": "生产级多平台 Agent 机器人开发框架，集成工作流与知识库",
+          "链接": "https://github.com/langbot-app/LangBot",
+          "Looki相关": false
+        }
+      ],
+      "Product Hunt上榜产品": [
+        {
+          "排名": 1,
+          "产品名": "Invenio",
+          "产品介绍": "Mac 端完全离线的 AI 本地搜索工具，支持按语义检索视频、照片与人脸",
+          "链接": "https://www.producthunt.com/products/invenio",
+          "Looki相关": true
+        },
+        {
+          "排名": 2,
+          "产品名": "AirAss",
+          "产品介绍": "运行在 AirPods 里的实时 AI 耳语助手，通话过程中在耳边即时提示回答",
+          "链接": "https://www.producthunt.com/products/airass",
+          "Looki相关": true
+        },
+        {
+          "排名": 3,
+          "产品名": "Nano Banana 3",
+          "产品介绍": "Google 新一代 8K 图像生成模型，支持透明背景、分层编辑与风格锁定",
+          "链接": "https://www.producthunt.com/products/nano-banana-3-6",
+          "Looki相关": true
+        },
+        {
+          "排名": 4,
+          "产品名": "Cora by Canva",
+          "产品介绍": "Canva 推出的全流程 AI 设计 Agent，可生成完全可编辑的完整视觉项目",
+          "链接": "https://www.producthunt.com/products/canva",
+          "Looki相关": false
+        },
+        {
+          "排名": 5,
+          "产品名": "Unison",
+          "产品介绍": "通过 Wi-Fi 将安卓手机无缝投射与协同到 Mac 桌面",
+          "链接": "https://www.producthunt.com/products/unison-3",
+          "Looki相关": false
+        },
+        {
+          "排名": 6,
+          "产品名": "Doan",
+          "产品介绍": "在编码 Agent 写代码前先协作敲定界面原型的设计工具",
+          "链接": "https://www.producthunt.com/products/doan",
+          "Looki相关": false
+        },
+        {
+          "排名": 7,
+          "产品名": "Career Visibility Report",
+          "产品介绍": "免费检测主流 AI 模型对外如何评价和介绍你本人",
+          "链接": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+          "Looki相关": false
+        }
+      ],
+      "Kickstarter众筹产品": [
+        {
+          "排名": 1,
+          "产品名": "SnowPod（探雪科技 SnowX）",
+          "产品介绍": "40kg 桌面级 SLM 金属 3D 打印机，4999 美元起，上线 12 小时众筹突破 650 万美元（通过重构密封粉盒流程把工业设备搬上消费级桌面）",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzkwMDc2NTc4MA==&mid=2247500035&idx=1&sn=385a74ec9e17487e24c8bff0733997b9",
+          "Looki相关": true
+        }
+      ],
+      "近期融资产品": [
+        {
+          "产品名": "前华为云副总裁端侧语音芯片项目",
+          "产品介绍": "聚焦端侧语音大模型专用芯片研发，瞄准 AI 耳机、AI 眼镜及随身可穿戴设备的超低功耗本地语音推理需求。",
+          "融资轮次": "早期融资",
+          "融资金额": "数千万元人民币",
+          "投资方": "沐曦股份领投",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzkwMDc2NTc4MA==&mid=2247500035&idx=2&sn=9a52176cc2525e409f8f396cb88182ac",
+          "Looki相关": true
+        },
+        {
+          "产品名": "Exa",
+          "产品介绍": "专为 AI Agent 打造的语义搜索引擎，7 个月内估值翻 3 倍至 70 亿美元，为各类个人与企业 Agent 提供实时世界信息底座。",
+          "融资轮次": "新融资",
+          "融资金额": "5亿美元（估值70亿美元）",
+          "投资方": "未公开披露",
+          "链接": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+          "Looki相关": false
+        },
+        {
+          "产品名": "World Mechanics",
+          "产品介绍": "专注可解释性与物理世界表征的新锐实验室，研究生成式 AI 与机器人底层如何理解真实物理世界。",
+          "融资轮次": "种子/启动轮",
+          "融资金额": "3000万美元",
+          "投资方": "a16z 等",
+          "链接": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "Looki相关": true
+        },
+        {
+          "产品名": "AgentPhone",
+          "产品介绍": "YC 孵化初创公司，让 AI Agent 能够自主申请专属手机号码并跨多消息平台完成通话与联络。",
+          "融资轮次": "种子轮",
+          "融资金额": "450万美元",
+          "投资方": "YC 等",
+          "链接": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "Looki相关": true
+        }
+      ],
+      "其他值得关注的新产品": [
+        {
+          "产品名": "小米 AI 眼镜 Pro",
+          "产品介绍": "今晚发布，集成 1.5° 精度眼动追踪、超低功耗持续环境感知摄像头与 1/2.75 英寸大底 4K 第一人称 Vlog 相机",
+          "链接": "https://www.ithome.com/1/039/652.htm",
+          "Looki相关": true
+        },
+        {
+          "产品名": "HAWKVEIL X1 (Xentinel)",
+          "产品介绍": "429 美元无屏 AI 射击眼镜，专注 3K 第一视角拍摄与手机端 AI 动作间隔复盘，验证极度垂直场景的穿戴付费力",
+          "链接": "https://www.vrtuoluo.cn/546676.html",
+          "Looki相关": true
+        },
+        {
+          "产品名": "MFlashKV (MiniMax 开源)",
+          "产品介绍": "用 1.25 美元/GB SSD 替代 HBM 承载大模型 KV Cache 的开源引擎，高并发长上下文性能损失低于 1%",
+          "链接": "https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign",
+          "Looki相关": true
+        }
+      ]
+    }
+  },
+  "charts": {
+    "sources": {
+      "Product Hunt": 13,
+      "GitHub Trending": 10,
+      "IT之家": 7,
+      "TechCrunch": 7,
+      "VR陀螺": 6,
+      "量子位": 3,
+      "AING硬迹": 2,
+      "Engadget - Technology News & Expert Reviews": 2,
+      "爱范儿": 2,
+      "十字路口Crossing": 1,
+      "Founder Park": 1,
+      "Road to VR": 1
+    },
+    "tags": {
+      "产品榜单": 13,
+      "Always-On与AI硬件": 11,
+      "GitHub Trending": 10,
+      "硬件生态与商业化": 9,
+      "个人记忆与Proactive AI": 9,
+      "AI底座与巨头动向": 7
+    }
+  }
+}
