@@ -470,11 +470,19 @@ h1 {
   color: var(--accent);
 }
 
-.insight-card p {
+.insight-card p,
+.insight-list {
   margin: 0;
-  font-size: 13.8px;
+  font-size: 13.5px;
   color: var(--ink-secondary);
-  line-height: 1.65;
+  line-height: 1.6;
+}
+
+.insight-list {
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .stat-row {

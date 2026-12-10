@@ -59,6 +59,18 @@ def build_web_payload(
     mem = report.get("个人记忆与AI行业动态") or report.get("AI行业动态") or []
     opinions = report.get("观点与分析") or []
     products = report.get("今天值得关注的产品") or {}
+    raw_insights = (
+        report.get("对Looki的启发")
+        or products.get("对Looki的启发")
+        or products.get("对我们的启发")
+        or []
+    )
+    if isinstance(raw_insights, str):
+        insights = [raw_insights.strip()] if raw_insights.strip() else []
+    elif isinstance(raw_insights, list):
+        insights = [str(x).strip() for x in raw_insights if str(x).strip()]
+    else:
+        insights = []
 
     tag_counts: Dict[str, int] = {}
     for item in filtered_items:
@@ -91,6 +103,7 @@ def build_web_payload(
             "relevantTotal": sum(1 for x in filtered_items if x.get("tag") != "不相关"),
         },
         "sections": {
+            "insights": insights,
             "hardware": hw,
             "memoryAi": mem,
             "opinions": opinions,

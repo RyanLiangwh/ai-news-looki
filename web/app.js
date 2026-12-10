@@ -230,10 +230,19 @@ function render() {
   els.statFiltered.textContent = `${metrics.filteredTotal ?? 0} 条`;
   els.statRelevant.textContent = `${metrics.relevantTotal ?? 0} 条`;
 
-  const insp =
-    (sections.products && (sections.products["对Looki的启发"] || sections.products["对我们的启发"])) ||
-    "暂无启发总结。";
-  els.inspirationText.textContent = insp;
+  const insightsList =
+    (Array.isArray(sections.insights) && sections.insights.length
+      ? sections.insights
+      : sections.products && (sections.products["对Looki的启发"] || sections.products["对我们的启发"])
+        ? [sections.products["对Looki的启发"] || sections.products["对我们的启发"]]
+        : []);
+  if (insightsList.length) {
+    els.inspirationText.innerHTML = `<ul class="insight-list">${insightsList
+      .map((line) => `<li>${escapeHtml(line)}</li>`)
+      .join("")}</ul>`;
+  } else {
+    els.inspirationText.textContent = "暂无启发总结。";
+  }
 
   renderBars(els.tagChart, charts.tags);
   renderBars(els.sourceChart, charts.sources);

@@ -50,7 +50,8 @@ SYSTEM_PROMPT = """
 4. 【今天值得关注的产品】：
    - 五个子模块：`GitHub Trending上榜项目`、`Product Hunt上榜产品`、`Kickstarter众筹产品`、`近期融资产品`、`其他值得关注的新产品`
    - 每条英文产品/项目介绍必须翻译成 15-35 字通俗中文，并标注 `Looki相关`（true/false，凡涉及 Always-On、可穿戴、记忆、多模态、语音、Agent、影像剪辑均标 true）
-   - `对Looki的启发`：综合今日产品榜单，写一段 120-180 字的战略启发，直指 Looki 的产品体验、Proactive AI、Memory 闭环或出海打法。
+5. 【对Looki的启发】（顶级执行摘要模块，与上述四大模块平级，置于每日最上方）：
+   - 综合**当日全部资讯、行业观点、投融资动态与产品榜单信号**（绝不仅限于产品榜），提炼 3–5 条高密度、可落地的战略启发（数组格式，每条以「【维度标题】具体判断与对 Looki 的动作建议」组织，每条 60–110 字），覆盖：硬件形态与竞品壁垒、记忆/Proactive AI 技术路线、内容生成与产品体验、出海合规与商业化节奏。
 
 ## 写作硬性规则 ##
 1. 每个核心论点（`论点内容`）是一句凝练判断，不超过 50 字，纯文本不含 `**` 等 Markdown 符号。
@@ -61,6 +62,11 @@ SYSTEM_PROMPT = """
 
 ## JSON 输出结构 ##
 {
+  "对Looki的启发": [
+    "【形态壁垒】...",
+    "【技术与体验】...",
+    "【出海与合规】..."
+  ],
   "Always-On与AI硬件动态": [
     {
       "论点内容": "...",
@@ -97,8 +103,7 @@ SYSTEM_PROMPT = """
     ],
     "其他值得关注的新产品": [
       {"产品名": "...", "产品介绍": "...", "链接": "https://..."}
-    ],
-    "对Looki的启发": "..."
+    ]
   },
   "knowledge_updates": []
 }
@@ -139,6 +144,26 @@ def render_markdown_report(
         f"## {date_str}",
         "",
     ])
+
+    # 顶级执行摘要：对 Looki 的启发（综合全天资讯、观点、融资与产品信号）
+    products = result.get("今天值得关注的产品") or {}
+    top_insights = (
+        result.get("对Looki的启发")
+        or products.get("对Looki的启发")
+        or products.get("对我们的启发")
+        or []
+    )
+    if top_insights:
+        lines.append("### 对 Looki 的启发")
+        lines.append("")
+        if isinstance(top_insights, list):
+            for ins in top_insights:
+                txt = str(ins).strip()
+                if txt:
+                    lines.append(f"- {txt}")
+        else:
+            lines.append(str(top_insights).strip())
+        lines.append("")
 
     sections = [
         ("Always-On与AI硬件动态", result.get("Always-On与AI硬件动态") or result.get("内容赛道动态") or []),
@@ -183,7 +208,6 @@ def render_markdown_report(
                     lines.append(f"来源：{' | '.join(src_links)}")
             lines.append("")
 
-    products = result.get("今天值得关注的产品") or {}
     if products:
         lines.append("### 今天值得关注的产品")
         lines.append("")
@@ -287,14 +311,6 @@ def render_markdown_report(
             lines.append("暂无其他值得关注的新产品")
             lines.append("")
 
-        # 6. 对 Looki 的启发
-        inspiration = products.get("对Looki的启发") or products.get("对我们的启发") or ""
-        if inspiration:
-            lines.append("#### 对 Looki 的启发")
-            lines.append("")
-            lines.append(inspiration)
-            lines.append("")
-
     with open(output_file, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
     print(f"[OK] Markdown 日报已保存到: {output_file}")
@@ -383,6 +399,7 @@ class LookiNewsAnalyzer:
     def _merge_batch_results(self, results: List[Dict[str, Any]]) -> Dict[str, Any]:
         merged: Dict[str, Any] = {
             "date": datetime.now().strftime("%Y-%m-%d"),
+            "对Looki的启发": [],
             "Always-On与AI硬件动态": [],
             "个人记忆与AI行业动态": [],
             "观点与分析": [],
@@ -392,7 +409,6 @@ class LookiNewsAnalyzer:
                 "Kickstarter众筹产品": [],
                 "近期融资产品": [],
                 "其他值得关注的新产品": [],
-                "对Looki的启发": "",
             },
             "knowledge_updates": [],
         }
@@ -436,10 +452,13 @@ class LookiNewsAnalyzer:
                         seen_sets[seen_key].add(k)
                         merged["今天值得关注的产品"][sub_key].append(item)
 
-            if not merged["今天值得关注的产品"]["对Looki的启发"]:
-                merged["今天值得关注的产品"]["对Looki的启发"] = (
-                    prod.get("对Looki的启发") or prod.get("对我们的启发") or ""
-                )
+            top_ins = res.get("对Looki的启发") or prod.get("对Looki的启发") or prod.get("对我们的启发")
+            if isinstance(top_ins, list):
+                for item in top_ins:
+                    if item and item not in merged["对Looki的启发"]:
+                        merged["对Looki的启发"].append(item)
+            elif isinstance(top_ins, str) and top_ins.strip() and top_ins.strip() not in merged["对Looki的启发"]:
+                merged["对Looki的启发"].append(top_ins.strip())
             merged["knowledge_updates"].extend(res.get("knowledge_updates") or [])
 
         # 重排 Top 10 排名
