@@ -387,19 +387,32 @@ class LookiNewsAnalyzer:
             parts.append("")
 
         user_prompt = "\n".join(parts)
-        try:
-            resp = self.client.chat.completions.create(
-                model=self.model,
-                messages=[
-                    {"role": "system", "content": SYSTEM_PROMPT},
-                    {"role": "user", "content": user_prompt},
-                ],
-                temperature=0.25,
-            )
-        except Exception as e:
-            if is_fatal_llm_error(e):
-                raise FatalLLMError(f"深度分析致命错误 ({self.provider}/{self.model}): {e}") from e
-            raise
+        import time
+        resp = None
+        last_err = None
+        for attempt in range(4):
+            try:
+                resp = self.client.chat.completions.create(
+                    model=self.model,
+                    messages=[
+                        {"role": "system", "content": SYSTEM_PROMPT},
+                        {"role": "user", "content": user_prompt},
+                    ],
+                    temperature=0.25,
+                )
+                break
+            except Exception as e:
+                if is_fatal_llm_error(e):
+                    raise FatalLLMError(f"深度分析致命错误 ({self.provider}/{self.model}): {e}") from e
+                last_err = e
+                if "429" in str(e) or "rate" in str(e).lower() or "quota" in str(e).lower():
+                    wait_s = 15 * (attempt + 1)
+                    print(f"  [RETRY] 深度分析触发限频，{wait_s}s 后重试 ({attempt + 1}/4)...")
+                    time.sleep(wait_s)
+                    continue
+                raise
+        if resp is None:
+            raise last_err or RuntimeError("深度分析未返回响应")
 
         raw_text = (resp.choices[0].message.content or "").strip()
         parsed = self._parse_json_obj(raw_text)

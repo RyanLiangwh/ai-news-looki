@@ -18,8 +18,8 @@ PROVIDER_DEFAULTS = {
     "gemini": {
         "env_key": "GEMINI_API_KEY",
         "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
-        "filter_model": "gemini-2.5-flash",
-        "analyzer_model": "gemini-2.5-flash",
+        "filter_model": "gemini-3.5-flash-lite",
+        "analyzer_model": "gemini-3.5-flash",
     },
     "groq": {
         "env_key": "GROQ_API_KEY",
