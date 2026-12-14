@@ -26,7 +26,13 @@ import sys
 from datetime import datetime
 from typing import Any, Dict, List, Optional
 
-from llm_client import FatalLLMError, create_llm_client, is_fatal_llm_error
+from llm_client import (
+    FatalLLMError,
+    create_llm_client,
+    get_fallback_model,
+    is_fatal_llm_error,
+    is_retryable_llm_error,
+)
 
 
 SYSTEM_PROMPT = """
@@ -390,10 +396,12 @@ class LookiNewsAnalyzer:
         import time
         resp = None
         last_err = None
-        for attempt in range(4):
+        retry_waits = [12, 24, 36, 50, 65]
+        active_model = self.model
+        for attempt in range(len(retry_waits) + 1):
             try:
                 resp = self.client.chat.completions.create(
-                    model=self.model,
+                    model=active_model,
                     messages=[
                         {"role": "system", "content": SYSTEM_PROMPT},
                         {"role": "user", "content": user_prompt},
@@ -403,14 +411,41 @@ class LookiNewsAnalyzer:
                 break
             except Exception as e:
                 if is_fatal_llm_error(e):
-                    raise FatalLLMError(f"深度分析致命错误 ({self.provider}/{self.model}): {e}") from e
+                    raise FatalLLMError(f"深度分析致命错误 ({self.provider}/{active_model}): {e}") from e
                 last_err = e
-                if "429" in str(e) or "rate" in str(e).lower() or "quota" in str(e).lower():
-                    wait_s = 15 * (attempt + 1)
-                    print(f"  [RETRY] 深度分析触发限频，{wait_s}s 后重试 ({attempt + 1}/4)...")
+                if attempt < len(retry_waits) and is_retryable_llm_error(e):
+                    wait_s = retry_waits[attempt]
+                    print(f"  [RETRY] 深度分析调用波动 ({type(e).__name__}: {str(e)[:120]})，{wait_s}s 后重试 ({attempt + 1}/{len(retry_waits)})...")
                     time.sleep(wait_s)
                     continue
-                raise
+                break
+
+        if resp is None and last_err is not None and is_retryable_llm_error(last_err):
+            fb_model = get_fallback_model(self.provider, "analyzer", active_model)
+            if fb_model:
+                print(f"  [FALLBACK] 主模型 {active_model} 持续波动，自动切换备选模型 {fb_model} 重试...")
+                for fb_attempt in range(3):
+                    try:
+                        resp = self.client.chat.completions.create(
+                            model=fb_model,
+                            messages=[
+                                {"role": "system", "content": SYSTEM_PROMPT},
+                                {"role": "user", "content": user_prompt},
+                            ],
+                            temperature=0.25,
+                        )
+                        break
+                    except Exception as e:
+                        if is_fatal_llm_error(e):
+                            raise FatalLLMError(f"深度分析致命错误 ({self.provider}/{fb_model}): {e}") from e
+                        last_err = e
+                        if fb_attempt < 2 and is_retryable_llm_error(e):
+                            wait_s = 15 * (fb_attempt + 1)
+                            print(f"  [RETRY] 备选模型 {fb_model} 波动 ({type(e).__name__})，{wait_s}s 后重试 ({fb_attempt + 1}/2)...")
+                            time.sleep(wait_s)
+                            continue
+                        raise
+
         if resp is None:
             raise last_err or RuntimeError("深度分析未返回响应")
 

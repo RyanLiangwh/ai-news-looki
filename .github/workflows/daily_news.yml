@@ -1,14 +1,17 @@
 name: Looki Daily AI News
 
 on:
-  # 每天北京时间 09:47 触发（UTC 01:47，错峰避开整点队列丢弃，约 09:56 送达），电脑关机无忧
+  # 每天北京时间 09:47 触发（UTC 01:47），作为兜底定时；支持外部精确触发 + 当日幂等防重复
   schedule:
     - cron: '47 1 * * *'
+
+  repository_dispatch:
+    types: [daily-news]
 
   workflow_dispatch:
     inputs:
       llm_provider:
-        description: '覆盖 LLM 提供商（留空默认按 Secrets 或 github_models）'
+        description: '覆盖 LLM 提供商（留空默认按 Secrets 或 gemini）'
         required: false
         default: ''
       disable_feishu:
@@ -22,26 +25,47 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: looki-daily-news
+  cancel-in-progress: false
+
 jobs:
   daily-pipeline:
     runs-on: ubuntu-latest
     env:
       TZ: Asia/Shanghai
+    outputs:
+      should_run: ${{ steps.dedup.outputs.should_run }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
 
+      - name: Check if today's report already exists
+        id: dedup
+        run: |
+          TODAY="$(TZ=Asia/Shanghai date +%F)"
+          echo "today=${TODAY}" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ -f "daily_reports/${TODAY}.json" ]; then
+            echo "[SKIP] 今日 (${TODAY}) 日报已生成，跳过重复执行与重复写飞书。"
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Set up Python 3.11
+        if: steps.dedup.outputs.should_run == 'true'
         uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
       - name: Install dependencies
+        if: steps.dedup.outputs.should_run == 'true'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Fetch & Filter Looki News
+        if: steps.dedup.outputs.should_run == 'true'
         env:
           LLM_PROVIDER: ${{ github.event.inputs.llm_provider || vars.LLM_PROVIDER || 'gemini' }}
           FILTER_MODEL: ${{ vars.FILTER_MODEL }}
@@ -62,9 +86,11 @@ jobs:
         run: python rss_filter.py
 
       - name: Archive Filtered News
+        if: steps.dedup.outputs.should_run == 'true'
         run: python archive_daily.py
 
       - name: Deep Analyze & Write Feishu Doc
+        if: steps.dedup.outputs.should_run == 'true'
         env:
           LLM_PROVIDER: ${{ github.event.inputs.llm_provider || vars.LLM_PROVIDER || 'gemini' }}
           ANALYZER_MODEL: ${{ vars.ANALYZER_MODEL }}
@@ -86,10 +112,11 @@ jobs:
           fi
 
       - name: Build Looki Web Dashboard Data
+        if: steps.dedup.outputs.should_run == 'true'
         run: python build_web_data.py
 
       - name: Commit Daily Archive & Web Data
-        if: ${{ github.ref == 'refs/heads/main' }}
+        if: steps.dedup.outputs.should_run == 'true' && github.ref == 'refs/heads/main'
         run: |
           TODAY="$(TZ=Asia/Shanghai date +%F)"
           git config user.name "github-actions[bot]"
@@ -100,14 +127,14 @@ jobs:
           git push
 
       - name: Upload Pages Artifact
-        if: ${{ github.ref == 'refs/heads/main' }}
+        if: steps.dedup.outputs.should_run == 'true' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:
           path: web
 
   deploy-pages:
     needs: daily-pipeline
-    if: ${{ github.ref == 'refs/heads/main' }}
+    if: needs.daily-pipeline.outputs.should_run == 'true' && github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

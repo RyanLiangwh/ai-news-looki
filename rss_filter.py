@@ -30,7 +30,12 @@ from urllib.parse import parse_qs, urlencode, urlparse, urlunparse
 import feedparser
 import requests
 
-from llm_client import FatalLLMError, create_llm_client, is_fatal_llm_error
+from llm_client import (
+    FatalLLMError,
+    create_llm_client,
+    is_fatal_llm_error,
+    is_retryable_llm_error,
+)
 
 
 # ============================================================
@@ -685,7 +690,8 @@ class LookiRSSFilter:
 
         response = None
         last_err = None
-        for attempt in range(4):
+        retry_waits = [12, 24, 36, 50, 65]
+        for attempt in range(len(retry_waits) + 1):
             try:
                 response = self.client.chat.completions.create(
                     model=self.model,
@@ -700,9 +706,9 @@ class LookiRSSFilter:
                 if is_fatal_llm_error(e):
                     raise FatalLLMError(f"致命模型调用失败（{self.provider}/{self.model}）: {e}") from e
                 last_err = e
-                if "429" in str(e) or "rate" in str(e).lower() or "quota" in str(e).lower():
-                    wait_s = 12 * (attempt + 1)
-                    print(f"  [RETRY] 触发速率限制，{wait_s}s 后重试 ({attempt + 1}/4)...")
+                if attempt < len(retry_waits) and is_retryable_llm_error(e):
+                    wait_s = retry_waits[attempt]
+                    print(f"  [RETRY] 初筛调用波动 ({type(e).__name__}: {str(e)[:120]})，{wait_s}s 后重试 ({attempt + 1}/{len(retry_waits)})...")
                     time.sleep(wait_s)
                     continue
                 raise

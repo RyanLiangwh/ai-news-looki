@@ -75,6 +75,43 @@ def is_fatal_llm_error(exc: Exception) -> bool:
     return any(sig in msg for sig in fatal_signals)
 
 
+def is_retryable_llm_error(exc: Exception) -> bool:
+    """判断是否为临时可重试错误（429 限频、500/502/503/504 服务端波动、网络超时等）。"""
+    if is_fatal_llm_error(exc):
+        return False
+    msg = str(exc).lower()
+    retryable_signals = [
+        "429",
+        "500",
+        "502",
+        "503",
+        "504",
+        "rate",
+        "quota",
+        "overloaded",
+        "unavailable",
+        "internal server error",
+        "bad gateway",
+        "service unavailable",
+        "gateway timeout",
+        "timeout",
+        "timed out",
+        "connection",
+        "temporarily",
+        "try again",
+    ]
+    return any(sig in msg for sig in retryable_signals)
+
+
+def get_fallback_model(provider: str, role: str, current_model: str) -> Optional[str]:
+    """当主模型持续 503/过载时的同厂商降级备选模型。"""
+    if provider == "gemini":
+        if current_model != "gemini-3.5-flash-lite":
+            return "gemini-3.5-flash-lite"
+        return "gemini-3.5-flash"
+    return None
+
+
 def resolve_llm_config(
     role: str = "filter",
     provider: Optional[str] = None,
