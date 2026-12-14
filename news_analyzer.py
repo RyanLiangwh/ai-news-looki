@@ -65,6 +65,8 @@ SYSTEM_PROMPT = """
 3. 严禁在正文末尾加 `（新闻1）`、`（来源2）` 等编号后缀。
 4. `来源` 必须是对象数组 `[{"标题": "原文标题", "链接": "https://...", "类型": "新闻"}]`，URL 必须完整复制，严禁截断或编造。
 5. 输出必须是且仅是严格 JSON 对象（禁止 Markdown 代码块）。
+6. 【同事件强制合并】如果多篇输入文章报道的是同一款产品、同一公司同一事件、同一模型发布或同一爆料（例如不同中英文媒体报道同一款耳机、同一款挂件、同一款光引擎、同一个大模型发布），**必须合并为 1 条核心论点**，将各方独有的关键参数、价格、细节整合到 2-4 条论据中，并把所有原始来源合并到该条的 `来源` 数组。严禁把同一事件拆成两条重复写！
+7. 【跨天旧闻去重】如果提供了近 2 天已报道过的事件清单，对于纯二手转述、没有实质性新数据/新定价/新参数/官方新回应的旧闻，直接略过不再收录；只有出现实质新进展时才保留，并明确突出新增信息。
 
 ## JSON 输出结构 ##
 {
@@ -113,6 +115,30 @@ SYSTEM_PROMPT = """
   },
   "knowledge_updates": []
 }
+"""
+
+
+CONSOLIDATE_SYSTEM_PROMPT = """
+你是 Looki（光智时空）AI 战略日报的终审主编。你会收到由一个或多个分析批次汇总而来的日报草稿 JSON（以及近 2 天已发布日报的标题清单，若有）。
+请对草稿做**严格的语义去重、同事件合并与全局统筹**，输出干净、零重复的终版 JSON：
+
+## 终审铁律 ##
+1. 【同模块内同事件强制合并】：
+   - 仔细检查 `Always-On与AI硬件动态`、`个人记忆与AI行业动态`、`观点与分析` 各自内部，凡是报道**同一款产品、同一公司同一动态、同一模型发布、同一爆料/研究**的条目（哪怕标题措辞不同、一个是中文媒体一个是英文媒体，例如：两条都在写摩托罗拉带摄像头耳机、两条都在写 Meta Muse Charm、两条都在写雷鸟 0.15cc 光引擎、两条都在写 GPT-6.3 发布），**必须合并为 1 条**！
+   - 合并时保留信息量最大、判断最精准的一条主标题，将多条里互补的关键数据/价格/参数融合成 2-4 条高密度论据（避免堆砌冗余），并把被合并条目的所有 `来源` 对象完整汇总去重放入同一条的 `来源` 数组中（严禁丢失或篡改任何原始 URL）。
+2. 【跨模块防重复】：
+   - 如果同一事件或同一篇来源 URL 同时出现在 `Always-On与AI硬件动态` / `个人记忆与AI行业动态` 和 `观点与分析` 中，请判断是否属于重复：
+     - 若只是同一篇报道被拆成新闻+观点各写一遍，只保留在最合适的一个模块（把信息合并过去）；
+     - 仅当两篇来源完全不同且观点篇提供了显著不同的深度访谈/非共识框架时才分别保留。
+3. 【跨天纯复述旧闻过滤】：
+   - 对照【近 2 天已报道事件清单】：若今天某条新闻只是昨日已报事件的二手转述/周报汇总（如昨已报摩托罗拉相机耳机、GPT-6.3 发布、OpenAI 上海子公司），且**没有提供新的实质进展、新参数、新定价或官方新回应**，直接删除该条，保持日报新鲜度。
+   - 若确实有重要新进展（例如今天才公布的实测数据、售价、新形态细节），则保留并在论据中突出“最新进展/新增细节”。
+4. 【全局统筹 `对Looki的启发`】：
+   - 综合去重合并后的当日全部新闻、观点与产品信号，重新提炼 **3-5 条**互不重复的战略启发（数组格式，每条以「【维度标题】具体判断与对 Looki 的动作建议」组织，每条 60-110 字）。
+5. 【严格输出格式】：
+   - 仅返回包含 4 个顶级键的严格 JSON 对象（不要 Markdown 代码块）：
+     `{"Always-On与AI硬件动态": [...], "个人记忆与AI行业动态": [...], "观点与分析": [...], "对Looki的启发": [...]}`
+   - 每条论点、论据、来源的结构必须与输入完全一致，严禁编造或截断任何链接。
 """
 
 
@@ -374,26 +400,74 @@ class LookiNewsAnalyzer:
             import json5
             return json5.loads(clean)
 
-    def analyze_batch(self, news_list: List[Dict[str, Any]], kb_notes: str = "") -> Dict[str, Any]:
+    def _load_recent_headlines(self, days: int = 2, exclude_date: str = "") -> str:
+        """读取最近 N 天已归档日报的标题，用于跨天旧闻去重参考。"""
+        reports_dir = "daily_reports"
+        if not os.path.isdir(reports_dir):
+            return ""
+        files = sorted(
+            [
+                f
+                for f in os.listdir(reports_dir)
+                if re.match(r"^\d{4}-\d{2}-\d{2}\.json$", f)
+                and f[:-5] != exclude_date
+            ],
+            reverse=True,
+        )[:days]
+        if not files:
+            return ""
+
+        lines: List[str] = []
+        for fname in files:
+            date_label = fname[:-5]
+            try:
+                with open(os.path.join(reports_dir, fname), "r", encoding="utf-8") as f:
+                    data = json.load(f)
+            except Exception:
+                continue
+            titles: List[str] = []
+            for sec in ("Always-On与AI硬件动态", "个人记忆与AI行业动态"):
+                for item in data.get(sec) or []:
+                    t = (item.get("论点内容") or "").strip()
+                    if t:
+                        titles.append(t)
+            if titles:
+                lines.append(f"[{date_label}]")
+                for t in titles:
+                    lines.append(f"- {t}")
+        return "\n".join(lines)
+
+    def _dedupe_sources(self, items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        """对每条论点的来源数组按 URL 去重。"""
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            srcs = item.get("来源") or []
+            if not isinstance(srcs, list):
+                continue
+            seen_urls = set()
+            deduped = []
+            for s in srcs:
+                if not isinstance(s, dict):
+                    continue
+                u = (s.get("链接") or "").strip()
+                key = u or (s.get("标题") or "").strip()
+                if key and key not in seen_urls:
+                    seen_urls.add(key)
+                    deduped.append(s)
+            item["来源"] = deduped
+        return items
+
+    def _call_llm_with_retry(
+        self,
+        system_prompt: str,
+        user_prompt: str,
+        temperature: float = 0.25,
+        stage_label: str = "深度分析",
+    ) -> str:
         assert self.client is not None
-        today = datetime.now().strftime("%Y-%m-%d")
-        parts = [f"今日日期：{today}", "以下是今日初筛后的相关新闻与产品榜单：", ""]
-        if kb_notes:
-            parts.append(f"【参考知识库（仅用于对照判断，勿复述到正文）】\n{kb_notes}\n")
-
-        for idx, item in enumerate(news_list, 1):
-            parts.append(f"--- 条目 {idx} ---")
-            parts.append(f"标题: {item.get('title', '')}")
-            parts.append(f"标签: {item.get('tag', '')} | 类型: {item.get('content_type', '新闻')} | 来源: {item.get('source', '')}")
-            parts.append(f"链接: {item.get('url', '')}")
-            parts.append(f"初筛摘要: {item.get('summary', '')}")
-            raw_content = item.get("content", "")
-            if raw_content:
-                parts.append(f"原文节选: {raw_content[:1200]}")
-            parts.append("")
-
-        user_prompt = "\n".join(parts)
         import time
+
         resp = None
         last_err = None
         retry_waits = [12, 24, 36, 50, 65]
@@ -403,19 +477,19 @@ class LookiNewsAnalyzer:
                 resp = self.client.chat.completions.create(
                     model=active_model,
                     messages=[
-                        {"role": "system", "content": SYSTEM_PROMPT},
+                        {"role": "system", "content": system_prompt},
                         {"role": "user", "content": user_prompt},
                     ],
-                    temperature=0.25,
+                    temperature=temperature,
                 )
                 break
             except Exception as e:
                 if is_fatal_llm_error(e):
-                    raise FatalLLMError(f"深度分析致命错误 ({self.provider}/{active_model}): {e}") from e
+                    raise FatalLLMError(f"{stage_label}致命错误 ({self.provider}/{active_model}): {e}") from e
                 last_err = e
                 if attempt < len(retry_waits) and is_retryable_llm_error(e):
                     wait_s = retry_waits[attempt]
-                    print(f"  [RETRY] 深度分析调用波动 ({type(e).__name__}: {str(e)[:120]})，{wait_s}s 后重试 ({attempt + 1}/{len(retry_waits)})...")
+                    print(f"  [RETRY] {stage_label}调用波动 ({type(e).__name__}: {str(e)[:120]})，{wait_s}s 后重试 ({attempt + 1}/{len(retry_waits)})...")
                     time.sleep(wait_s)
                     continue
                 break
@@ -423,21 +497,21 @@ class LookiNewsAnalyzer:
         if resp is None and last_err is not None and is_retryable_llm_error(last_err):
             fb_model = get_fallback_model(self.provider, "analyzer", active_model)
             if fb_model:
-                print(f"  [FALLBACK] 主模型 {active_model} 持续波动，自动切换备选模型 {fb_model} 重试...")
+                print(f"  [FALLBACK] {stage_label}主模型 {active_model} 持续波动，自动切换备选模型 {fb_model} 重试...")
                 for fb_attempt in range(3):
                     try:
                         resp = self.client.chat.completions.create(
                             model=fb_model,
                             messages=[
-                                {"role": "system", "content": SYSTEM_PROMPT},
+                                {"role": "system", "content": system_prompt},
                                 {"role": "user", "content": user_prompt},
                             ],
-                            temperature=0.25,
+                            temperature=temperature,
                         )
                         break
                     except Exception as e:
                         if is_fatal_llm_error(e):
-                            raise FatalLLMError(f"深度分析致命错误 ({self.provider}/{fb_model}): {e}") from e
+                            raise FatalLLMError(f"{stage_label}致命错误 ({self.provider}/{fb_model}): {e}") from e
                         last_err = e
                         if fb_attempt < 2 and is_retryable_llm_error(e):
                             wait_s = 15 * (fb_attempt + 1)
@@ -447,12 +521,155 @@ class LookiNewsAnalyzer:
                         raise
 
         if resp is None:
-            raise last_err or RuntimeError("深度分析未返回响应")
+            raise last_err or RuntimeError(f"{stage_label}未返回响应")
 
-        raw_text = (resp.choices[0].message.content or "").strip()
+        return (resp.choices[0].message.content or "").strip()
+
+    def analyze_batch(
+        self,
+        news_list: List[Dict[str, Any]],
+        kb_notes: str = "",
+        recent_headlines: str = "",
+    ) -> Dict[str, Any]:
+        assert self.client is not None
+        today = datetime.now().strftime("%Y-%m-%d")
+        parts = [f"今日日期：{today}", "以下是今日初筛后的相关新闻与产品榜单：", ""]
+        if kb_notes:
+            parts.append(f"【参考知识库（仅用于对照判断，勿复述到正文）】\n{kb_notes}\n")
+        if recent_headlines:
+            parts.append(f"【近 2 天已报道过的事件（供跨天去重参考，无实质新进展的旧闻请略过）】\n{recent_headlines}\n")
+
+        for idx, item in enumerate(news_list, 1):
+            parts.append(f"--- 条目 {idx} ---")
+            parts.append(f"标题: {item.get('title', '')}")
+            parts.append(f"标签: {item.get('tag', '')} | 类型: {item.get('content_type', '新闻')} | 来源: {item.get('source', '')}")
+            parts.append(f"链接: {item.get('url', '')}")
+            parts.append(f"初筛摘要: {item.get('summary', '')}")
+            raw_content = item.get("content", "")
+            if raw_content:
+                parts.append(f"原文节选: {raw_content[:900]}")
+            parts.append("")
+
+        user_prompt = "\n".join(parts)
+        raw_text = self._call_llm_with_retry(
+            system_prompt=SYSTEM_PROMPT,
+            user_prompt=user_prompt,
+            temperature=0.25,
+            stage_label="深度分析",
+        )
         parsed = self._parse_json_obj(raw_text)
         parsed.setdefault("date", today)
         return parsed
+
+    def consolidate_report(
+        self,
+        draft: Dict[str, Any],
+        recent_headlines: str = "",
+    ) -> Dict[str, Any]:
+        """终审语义去重、同事件合并与全局统筹启发。"""
+        today = draft.get("date") or datetime.now().strftime("%Y-%m-%d")
+        before_hw = len(draft.get("Always-On与AI硬件动态") or [])
+        before_mem = len(draft.get("个人记忆与AI行业动态") or [])
+        before_op = len(draft.get("观点与分析") or [])
+        if before_hw + before_mem + before_op == 0:
+            return draft
+
+        # 精简产品信号摘要供终审统筹「对Looki的启发」
+        prod = draft.get("今天值得关注的产品") or {}
+        prod_brief: Dict[str, List[str]] = {}
+        for sub_key, name_field in [
+            ("GitHub Trending上榜项目", "项目名"),
+            ("Product Hunt上榜产品", "产品名"),
+            ("Kickstarter众筹产品", "产品名"),
+            ("近期融资产品", "产品名"),
+            ("其他值得关注的新产品", "产品名"),
+        ]:
+            items = prod.get(sub_key) or []
+            if items:
+                prod_brief[sub_key] = [
+                    f"{it.get(name_field) or it.get('产品名') or ''}: {it.get('项目介绍') or it.get('产品介绍') or ''}"
+                    for it in items[:10]
+                ]
+
+        payload_obj = {
+            "date": today,
+            "Always-On与AI硬件动态": draft.get("Always-On与AI硬件动态") or [],
+            "个人记忆与AI行业动态": draft.get("个人记忆与AI行业动态") or [],
+            "观点与分析": draft.get("观点与分析") or [],
+            "对Looki的启发": draft.get("对Looki的启发") or [],
+            "当日产品与融资信号摘要（仅供启发参考，勿输出）": prod_brief,
+        }
+        parts = [f"今日日期：{today}"]
+        if recent_headlines:
+            parts.append(f"【近 2 天已报道事件清单（供跨天去重参考）】\n{recent_headlines}")
+        parts.append("【待终审去重合并的今日草稿 JSON】")
+        parts.append(json.dumps(payload_obj, ensure_ascii=False, indent=2))
+
+        try:
+            print(
+                f"[INFO] 正在执行终审语义去重与合并（合并前：硬件 {before_hw} | 记忆与AI {before_mem} | 观点 {before_op}）..."
+            )
+            raw_text = self._call_llm_with_retry(
+                system_prompt=CONSOLIDATE_SYSTEM_PROMPT,
+                user_prompt="\n\n".join(parts),
+                temperature=0.15,
+                stage_label="终审去重合并",
+            )
+            cleaned = self._parse_json_obj(raw_text)
+            if not isinstance(cleaned, dict):
+                return draft
+
+            merged = dict(draft)
+            for key in ("Always-On与AI硬件动态", "个人记忆与AI行业动态", "观点与分析"):
+                if isinstance(cleaned.get(key), list):
+                    merged[key] = self._dedupe_sources(cleaned[key])
+            if isinstance(cleaned.get("对Looki的启发"), list) and cleaned.get("对Looki的启发"):
+                merged["对Looki的启发"] = cleaned["对Looki的启发"][:5]
+
+            # 对产品子模块按归一化名称或链接去重（避免同一新品如 Meta Muse Charm 因不同新闻链接重复出现）
+            prod_dict = merged.get("今天值得关注的产品")
+            if isinstance(prod_dict, dict):
+                for sub_key, name_field in [
+                    ("GitHub Trending上榜项目", "项目名"),
+                    ("Product Hunt上榜产品", "产品名"),
+                    ("Kickstarter众筹产品", "产品名"),
+                    ("近期融资产品", "产品名"),
+                    ("其他值得关注的新产品", "产品名"),
+                ]:
+                    raw_items = prod_dict.get(sub_key) or []
+                    deduped_items = []
+                    seen_names = set()
+                    seen_urls = set()
+                    for it in raw_items:
+                        if not isinstance(it, dict):
+                            continue
+                        raw_name = (it.get(name_field) or it.get("产品名") or "").strip()
+                        norm_name = re.sub(r"[\s\-_/]+", "", raw_name.lower())
+                        url = (it.get("链接") or "").strip()
+                        if (norm_name and norm_name in seen_names) or (url and url in seen_urls):
+                            continue
+                        if norm_name:
+                            seen_names.add(norm_name)
+                        if url:
+                            seen_urls.add(url)
+                        deduped_items.append(it)
+                    if sub_key in ("GitHub Trending上榜项目", "Product Hunt上榜产品", "Kickstarter众筹产品"):
+                        deduped_items = deduped_items[:10]
+                        for idx, it in enumerate(deduped_items, 1):
+                            it["排名"] = idx
+                    prod_dict[sub_key] = deduped_items
+
+            after_hw = len(merged.get("Always-On与AI硬件动态") or [])
+            after_mem = len(merged.get("个人记忆与AI行业动态") or [])
+            after_op = len(merged.get("观点与分析") or [])
+            print(
+                f"[OK] 终审去重合并完成: 硬件 {before_hw}→{after_hw} | "
+                f"记忆与AI {before_mem}→{after_mem} | 观点 {before_op}→{after_op}"
+            )
+            return merged
+        except Exception as e:
+            print(f"[WARN] 终审去重合并异常（保留合并前结果继续发布）: {e}")
+            return draft
 
     def _merge_batch_results(self, results: List[Dict[str, Any]]) -> Dict[str, Any]:
         merged: Dict[str, Any] = {
@@ -505,10 +722,18 @@ class LookiNewsAnalyzer:
                 ("其他值得关注的新产品", "other", "产品名"),
             ]:
                 for item in prod.get(sub_key) or []:
-                    k = (item.get(name_field) or item.get("产品名") or "", item.get("链接", ""))
-                    if k not in seen_sets[seen_key]:
-                        seen_sets[seen_key].add(k)
-                        merged["今天值得关注的产品"][sub_key].append(item)
+                    raw_name = (item.get(name_field) or item.get("产品名") or "").strip()
+                    norm_name = re.sub(r"[\s\-_/]+", "", raw_name.lower())
+                    url = (item.get("链接") or "").strip()
+                    if (norm_name and ("n:" + norm_name) in seen_sets[seen_key]) or (
+                        url and ("u:" + url) in seen_sets[seen_key]
+                    ):
+                        continue
+                    if norm_name:
+                        seen_sets[seen_key].add("n:" + norm_name)
+                    if url:
+                        seen_sets[seen_key].add("u:" + url)
+                    merged["今天值得关注的产品"][sub_key].append(item)
 
             top_ins = res.get("对Looki的启发") or prod.get("对Looki的启发") or prod.get("对我们的启发")
             if isinstance(top_ins, list):
@@ -605,7 +830,7 @@ class LookiNewsAnalyzer:
         lark_cli_mode: str = "append",
         feishu_report_url: Optional[str] = None,
         generate_md: bool = True,
-        batch_size: int = 60,
+        batch_size: int = 120,
     ) -> Optional[Dict[str, Any]]:
         if self.feishu_only:
             print(f"[INFO] --feishu-only 模式：直接读取 {output_file} 写入飞书")
@@ -626,14 +851,20 @@ class LookiNewsAnalyzer:
             print("[WARN] 没有相关新闻可供深度分析")
             return None
 
+        today = datetime.now().strftime("%Y-%m-%d")
+        recent_headlines = self._load_recent_headlines(days=2, exclude_date=today)
+        if recent_headlines:
+            print("[INFO] 已加载近 2 天历史日报标题，用于跨天旧闻去重参考")
+
         batch_results = []
         for start in range(0, len(news_list), batch_size):
             batch = news_list[start : start + batch_size]
             print(f"[INFO] 正在深度分析批次 {start // batch_size + 1}（{len(batch)} 条）...")
-            batch_results.append(self.analyze_batch(batch))
+            batch_results.append(self.analyze_batch(batch, recent_headlines=recent_headlines))
 
         result = self._merge_batch_results(batch_results) if len(batch_results) > 1 else batch_results[0]
-        result.setdefault("date", datetime.now().strftime("%Y-%m-%d"))
+        result.setdefault("date", today)
+        result = self.consolidate_report(result, recent_headlines=recent_headlines)
 
         with open(output_file, "w", encoding="utf-8") as f:
             json.dump(result, f, ensure_ascii=False, indent=2)
