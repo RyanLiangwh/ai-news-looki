@@ -11,3 +11,6 @@ daily_report.json
 daily_report.md
 *.log
 feishu_combined.md
+node_modules/
+.wrangler/
+.dev.vars

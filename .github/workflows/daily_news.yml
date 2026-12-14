@@ -18,6 +18,10 @@ on:
         description: '跳过写入飞书（true/false）'
         required: false
         default: 'false'
+      skip_if_exists:
+        description: '若今日日报已生成则自动跳过（true/false）'
+        required: false
+        default: 'false'
 
 permissions:
   contents: write
@@ -45,7 +49,11 @@ jobs:
         run: |
           TODAY="$(TZ=Asia/Shanghai date +%F)"
           echo "today=${TODAY}" >> "$GITHUB_OUTPUT"
-          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ -f "daily_reports/${TODAY}.json" ]; then
+          SKIP_CHECK="false"
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] || [ "${{ github.event.inputs.skip_if_exists }}" = "true" ]; then
+            SKIP_CHECK="true"
+          fi
+          if [ "$SKIP_CHECK" = "true" ] && [ -f "daily_reports/${TODAY}.json" ]; then
             echo "[SKIP] 今日 (${TODAY}) 日报已生成，跳过重复执行与重复写飞书。"
             echo "should_run=false" >> "$GITHUB_OUTPUT"
           else

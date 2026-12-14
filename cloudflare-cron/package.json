@@ -1,0 +1,13 @@
+{
+  "name": "looki-daily-news-cron",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker exact-time cron trigger for Looki Daily AI News",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

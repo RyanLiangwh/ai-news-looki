@@ -1,0 +1,13 @@
+name = "looki-daily-news-cron"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+# 每天北京时间 09:47:00 精确触发（UTC 01:47:00）
+crons = ["47 1 * * *"]
+
+[vars]
+GITHUB_OWNER = "RyanLiangwh"
+GITHUB_REPO = "ai-news-looki"
+WORKFLOW_FILE = "daily_news.yml"
+GITHUB_REF = "main"
