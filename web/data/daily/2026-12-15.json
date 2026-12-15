@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T00:58:47",
+  "generatedAt": "2026-12-15T10:05:50",
   "perspective": "Looki · Always-On × Personal Memory × AI Hardware",
   "metrics": {
     "hardwareCount": 9,
@@ -455,68 +455,68 @@
       "Product Hunt上榜产品": [
         {
           "排名": 1,
-          "项目名": "OiiOii Video Arena",
-          "项目介绍": "AI视频模型大众点评与竞技场平台，提供短剧、电商和广告等垂直商业场景的盲测与性能榜单。",
           "链接": "https://www.producthunt.com",
-          "Looki相关": false
+          "Looki相关": false,
+          "产品名": "OiiOii Video Arena",
+          "产品介绍": "AI视频模型大众点评与竞技场平台，提供短剧、电商和广告等垂直商业场景的盲测与性能榜单。"
         },
         {
           "排名": 2,
-          "项目名": "SocialInbox",
-          "项目介绍": "采用类似Gmail或Outlook收件箱风格来阅读和管理Threads与X社交动态的聚合客户端。",
           "链接": "https://www.producthunt.com/products/socialinbox",
-          "Looki相关": false
+          "Looki相关": false,
+          "产品名": "SocialInbox",
+          "产品介绍": "采用类似Gmail或Outlook收件箱风格来阅读和管理Threads与X社交动态的聚合客户端。"
         },
         {
           "排名": 3,
-          "项目名": "Searchlight",
-          "项目介绍": "高效检索Mac本地应用、文件以及Codex和Claude对话线程的全局搜索工具。",
           "链接": "https://www.producthunt.com/products/searchlight-3",
-          "Looki相关": true
+          "Looki相关": true,
+          "产品名": "Searchlight",
+          "产品介绍": "高效检索Mac本地应用、文件以及Codex和Claude对话线程的全局搜索工具。"
         },
         {
           "排名": 4,
-          "项目名": "Enio",
-          "项目介绍": "能够在本地电脑上自主执行各类操作和复杂任务的本地AI智能体。",
           "链接": "https://www.producthunt.com/products/enio",
-          "Looki相关": true
+          "Looki相关": true,
+          "产品名": "Enio",
+          "产品介绍": "能够在本地电脑上自主执行各类操作和复杂任务的本地AI智能体。"
         },
         {
           "排名": 5,
-          "项目名": "Google Antigravity v2.39.0",
-          "项目介绍": "支持对话分支管理（Fork）并允许用户接入自定义Gemini API密钥的高级交互客户端。",
           "链接": "https://www.producthunt.com/products/google-antigravity",
-          "Looki相关": true
+          "Looki相关": true,
+          "产品名": "Google Antigravity v2.39.0",
+          "产品介绍": "支持对话分支管理（Fork）并允许用户接入自定义Gemini API密钥的高级交互客户端。"
         },
         {
           "排名": 6,
-          "项目名": "Workout Notes: Gym Tracker Log",
-          "项目介绍": "便捷的健身打卡与训练日志记录工具，支持通过语音实时陪聊并指导你的训练计划。",
           "链接": "https://www.producthunt.com/products/workout-notes-gym-tracker-log",
-          "Looki相关": true
+          "Looki相关": true,
+          "产品名": "Workout Notes: Gym Tracker Log",
+          "产品介绍": "便捷的健身打卡与训练日志记录工具，支持通过语音实时陪聊并指导你的训练计划。"
         },
         {
           "排名": 7,
-          "项目名": "PixVerse V7",
-          "项目介绍": "实现快速且精准生产的旗舰级AI视频生成模型，提供卓越的画面控制力。",
           "链接": "https://www.producthunt.com/products/pixverse",
-          "Looki相关": true
+          "Looki相关": true,
+          "产品名": "PixVerse V7",
+          "产品介绍": "实现快速且精准生产的旗舰级AI视频生成模型，提供卓越的画面控制力。"
         },
         {
           "排名": 8,
-          "项目名": "Oey! by VoiceTaking",
-          "项目介绍": "结合AI伙伴的会议纪要整理工具，同时支持便捷的一句话日常个人日记记录。",
           "链接": "https://www.producthunt.com/products/voicetaking",
-          "Looki相关": true
+          "Looki相关": true,
+          "产品名": "Oey! by VoiceTaking",
+          "产品介绍": "结合AI伙伴的会议纪要整理工具，同时支持便捷的一句话日常个人日记记录。"
         }
       ],
       "Kickstarter众筹产品": [
         {
           "排名": 1,
-          "项目名": "Kantan Sampler",
-          "项目介绍": "掌上独立采样器，支持直接录制现实声音并借助彩色触控屏脱离电脑实时制作音乐循环。",
           "链接": "https://www.kickstarter.com",
-          "Looki相关": true
+          "Looki相关": true,
+          "产品名": "Kantan Sampler",
+          "产品介绍": "掌上独立采样器，支持直接录制现实声音并借助彩色触控屏脱离电脑实时制作音乐循环。"
         }
       ],
       "近期融资产品": [

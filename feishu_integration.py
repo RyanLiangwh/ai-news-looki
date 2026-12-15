@@ -1393,8 +1393,8 @@ class FeishuIntegration:
 
                         for item in ph_top10:
                             rank = item.get("排名", "")
-                            name = item.get("产品名", "") or item.get("产品名称", "")
-                            desc = item.get("产品介绍", "") or item.get("一句话介绍", "") or item.get("一句话简介", "")
+                            name = item.get("产品名", "") or item.get("项目名", "") or item.get("产品名称", "") or item.get("名称", "")
+                            desc = item.get("产品介绍", "") or item.get("项目介绍", "") or item.get("一句话介绍", "") or item.get("一句话简介", "") or item.get("介绍", "")
                             url = item.get("链接", "")
 
                             # 表格行格式：排名 | 产品名（带链接） | 介绍
@@ -1421,6 +1421,47 @@ class FeishuIntegration:
                                                   parent_block_id=content_parent, index=current_index)
                         current_index += 1
 
+                    # Kickstarter众筹产品（四级标题，有数据时展示）
+                    ks_items = product_list.get("Kickstarter众筹产品", [])
+                    if ks_items:
+                        self.create_document_block(docx_url, block_type=6, content="Kickstarter众筹产品",
+                                                  parent_block_id=content_parent, index=current_index)
+                        current_index += 1
+                        time.sleep(0.2)
+                        self.create_document_block(docx_url, block_type=2,
+                                                  content="排名 | 产品名 | 介绍",
+                                                  parent_block_id=content_parent, index=current_index)
+                        current_index += 1
+                        time.sleep(0.1)
+                        self.create_document_block(docx_url, block_type=2,
+                                                  content="—" * 40,
+                                                  parent_block_id=content_parent, index=current_index)
+                        current_index += 1
+                        time.sleep(0.1)
+                        for idx_ks, item in enumerate(ks_items, 1):
+                            rank = item.get("排名", "") or idx_ks
+                            name = item.get("产品名", "") or item.get("项目名", "") or item.get("产品名称", "") or item.get("名称", "")
+                            desc = item.get("产品介绍", "") or item.get("项目介绍", "") or item.get("一句话介绍", "") or item.get("介绍", "")
+                            url = item.get("链接", "")
+                            if url:
+                                self.create_rich_block(
+                                    docx_url,
+                                    block_type=2,
+                                    elements=[
+                                        {"text": f"{rank} | "},
+                                        {"text": name, "link": url, "bold": True},
+                                        {"text": f" | {desc}"}
+                                    ],
+                                    parent_block_id=content_parent,
+                                    index=current_index
+                                )
+                            else:
+                                self.create_document_block(docx_url, block_type=2,
+                                                          content=f"{rank} | {name} | {desc}",
+                                                          parent_block_id=content_parent, index=current_index)
+                            current_index += 1
+                            time.sleep(0.1)
+
                     # 近期融资产品（四级标题）
                     recent_funding = product_list.get("近期融资产品", [])
                     # 添加四级标题
@@ -1431,8 +1472,8 @@ class FeishuIntegration:
 
                     if recent_funding:
                         for item in recent_funding:
-                            name = item.get("产品名", "")
-                            desc = item.get("产品介绍", "") or item.get("一句话介绍", "")
+                            name = item.get("产品名", "") or item.get("项目名", "") or item.get("产品名称", "") or item.get("名称", "")
+                            desc = item.get("产品介绍", "") or item.get("项目介绍", "") or item.get("一句话介绍", "") or item.get("介绍", "")
                             round_info = item.get("融资轮次", "")
                             amount = item.get("融资金额", "")
                             investors = item.get("投资方", "")
@@ -1486,8 +1527,8 @@ class FeishuIntegration:
 
                     if other_products:
                         for item in other_products:
-                            name = item.get("产品名", "") or item.get("产品名称", "")
-                            desc = item.get("产品介绍", "") or item.get("一句话介绍", "") or item.get("一句话简介", "")
+                            name = item.get("产品名", "") or item.get("项目名", "") or item.get("产品名称", "") or item.get("名称", "")
+                            desc = item.get("产品介绍", "") or item.get("项目介绍", "") or item.get("一句话介绍", "") or item.get("一句话简介", "") or item.get("介绍", "")
                             url = item.get("链接", "")
 
                             if url:

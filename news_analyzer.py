@@ -258,8 +258,8 @@ def render_markdown_report(
             lines.append("| --- | --- | --- |")
             for idx, p in enumerate(ph_items, 1):
                 rank = p.get("排名") or idx
-                name = p.get("产品名") or "未命名"
-                desc = (p.get("产品介绍") or "").replace("|", "｜")
+                name = p.get("产品名") or p.get("项目名") or p.get("产品名称") or p.get("名称") or "未命名"
+                desc = (p.get("产品介绍") or p.get("项目介绍") or p.get("一句话介绍") or p.get("介绍") or "").replace("|", "｜")
                 url = p.get("链接") or ""
                 badge = " 🔥" if p.get("Looki相关") else ""
                 name_md = f"[**{name}**]({url}){badge}" if url else f"**{name}**{badge}"
@@ -278,8 +278,8 @@ def render_markdown_report(
             lines.append("| --- | --- | --- |")
             for idx, p in enumerate(ks_items, 1):
                 rank = p.get("排名") or idx
-                name = p.get("产品名") or "未命名"
-                desc = (p.get("产品介绍") or "").replace("|", "｜")
+                name = p.get("产品名") or p.get("项目名") or p.get("产品名称") or p.get("名称") or "未命名"
+                desc = (p.get("产品介绍") or p.get("项目介绍") or p.get("一句话介绍") or p.get("介绍") or "").replace("|", "｜")
                 url = p.get("链接") or ""
                 badge = " 🔥" if p.get("Looki相关") else ""
                 name_md = f"[**{name}**]({url}){badge}" if url else f"**{name}**{badge}"
@@ -298,8 +298,8 @@ def render_markdown_report(
                 if idx_p > 0:
                     lines.append("<p></p>")
                     lines.append("")
-                name = p.get("产品名") or p.get("产品名称") or "未命名"
-                desc = p.get("产品介绍") or ""
+                name = p.get("产品名") or p.get("项目名") or p.get("产品名称") or p.get("名称") or "未命名"
+                desc = p.get("产品介绍") or p.get("项目介绍") or p.get("一句话介绍") or p.get("介绍") or ""
                 url = p.get("链接") or ""
                 meta = [x for x in (p.get("融资轮次"), p.get("融资金额"), p.get("投资方")) if x]
                 head = f"[**{name}**]({url})" if url else f"**{name}**"
@@ -322,8 +322,8 @@ def render_markdown_report(
                 if idx_p > 0:
                     lines.append("<p></p>")
                     lines.append("")
-                name = p.get("产品名") or p.get("产品名称") or "未命名"
-                desc = p.get("产品介绍") or ""
+                name = p.get("产品名") or p.get("项目名") or p.get("产品名称") or p.get("名称") or "未命名"
+                desc = p.get("产品介绍") or p.get("项目介绍") or p.get("一句话介绍") or p.get("介绍") or ""
                 url = p.get("链接") or ""
                 head = f"[**{name}**]({url})" if url else f"**{name}**"
                 lines.append(head)
@@ -626,15 +626,16 @@ class LookiNewsAnalyzer:
             if isinstance(cleaned.get("对Looki的启发"), list) and cleaned.get("对Looki的启发"):
                 merged["对Looki的启发"] = cleaned["对Looki的启发"][:5]
 
-            # 对产品子模块按归一化名称或链接去重（避免同一新品如 Meta Muse Charm 因不同新闻链接重复出现）
+            # 对产品子模块统一标准化字段名并按归一化名称/链接去重
+            # （修复 LLM 偶发将 Product Hunt / Kickstarter 输出成 项目名/项目介绍 导致飞书渲染为空的问题）
             prod_dict = merged.get("今天值得关注的产品")
             if isinstance(prod_dict, dict):
-                for sub_key, name_field in [
-                    ("GitHub Trending上榜项目", "项目名"),
-                    ("Product Hunt上榜产品", "产品名"),
-                    ("Kickstarter众筹产品", "产品名"),
-                    ("近期融资产品", "产品名"),
-                    ("其他值得关注的新产品", "产品名"),
+                for sub_key, name_field, desc_field in [
+                    ("GitHub Trending上榜项目", "项目名", "项目介绍"),
+                    ("Product Hunt上榜产品", "产品名", "产品介绍"),
+                    ("Kickstarter众筹产品", "产品名", "产品介绍"),
+                    ("近期融资产品", "产品名", "产品介绍"),
+                    ("其他值得关注的新产品", "产品名", "产品介绍"),
                 ]:
                     raw_items = prod_dict.get(sub_key) or []
                     deduped_items = []
@@ -643,7 +644,27 @@ class LookiNewsAnalyzer:
                     for it in raw_items:
                         if not isinstance(it, dict):
                             continue
-                        raw_name = (it.get(name_field) or it.get("产品名") or "").strip()
+                        raw_name = (
+                            it.get(name_field)
+                            or it.get("产品名")
+                            or it.get("项目名")
+                            or it.get("产品名称")
+                            or it.get("名称")
+                            or ""
+                        ).strip()
+                        raw_desc = (
+                            it.get(desc_field)
+                            or it.get("产品介绍")
+                            or it.get("项目介绍")
+                            or it.get("一句话介绍")
+                            or it.get("一句话简介")
+                            or it.get("介绍")
+                            or ""
+                        ).strip()
+                        if raw_name:
+                            it[name_field] = raw_name
+                        if raw_desc:
+                            it[desc_field] = raw_desc
                         norm_name = re.sub(r"[\s\-_/]+", "", raw_name.lower())
                         url = (it.get("链接") or "").strip()
                         if (norm_name and norm_name in seen_names) or (url and url in seen_urls):
