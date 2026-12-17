@@ -1,0 +1,683 @@
+{
+  "date": "2026-12-17",
+  "对Looki的启发": [
+    "【形态与计算架构】OpenAI Donut 无屏形态曝光与苹果收缩 Vision Pro 转向 AI 眼镜，验证了“极轻随身 + Agent”的终局。Looki 应坚守 30g 极轻佩戴体验，采用高通与恒玄协处理器的低功耗分工架构，实现常态音频/环境音低功耗监听与按需视觉唤醒，筑牢全天候无感佩戴续航壁垒。",
+    "【Proactive AI与级联感知】苹果主动式专利与谷歌 Gemini Live 1 显示行业正从“被动问答”迈向“全双工主动情境服务”。Looki 应结合低功耗环境音（如呼吸、开门）级联唤醒第一视角视觉，主动捕捉用户上下文意图，完成从单向记录到主动式情境提醒与高光 Relive 闭环的跨越。",
+    "【隐私安全与防风控】GPT-6.3 像素逆向推导能力泄露风险与微信对桌面 Agent 的强制登出，警示了环境数据采集的合规红线。Looki 作为 Always-On 随身设备，必须建立端侧隐私脱敏沙盒与防篡改物理指示灯，同时增强用户数据本地自主权，将合规安全转化为品牌壁垒。",
+    "【记忆资产与商业闭环】Photon 报告与智识神工观点指出，具备独占记忆与全生命周期伴随的 Personal Agent 拥有最高留存。Looki 需避开单纯卖模型或纯硬件价格战，深化“硬件 + 个人多模态记忆空间”订阅服务，打造不可替代的个人数字孪生资产。"
+  ],
+  "Always-On与AI硬件动态": [
+    {
+      "论点内容": "OpenAI首款AI硬件代号Donut细节曝光，定价300-400美元并拟采用无屏环形形态。",
+      "论据": [
+        "郭明錤与业界最新透露，OpenAI由Jony Ive团队打造的首款消费级AI硬件代号为Donut/Dots，定位300-400美元的无屏便携终端，预计2027年Q2量产，首年出货约600万至700万台。",
+        "设备拟采用金属环形机身，集成麦克风阵列、相机、环境传感器与可拆卸充电底座，配备活动机械构件，作为其IPO的核心差异化叙事。",
+        "此外，OpenAI还在同步推进首款AI Agent手机项目，预计最快2027年上半年量产，规划两年内累计出货达到3000万部规模。"
+      ],
+      "来源": [
+        {
+          "标题": "郭明錤：OpenAI首款消费级AI硬件预计于2027年第二季度量产，年内出货600万至700万台",
+          "链接": "https://www.vrtuoluo.cn/546743.html",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "苹果因需求低迷全面收缩Vision Pro销售与研发，核心资源加速转向轻量化AI智能眼镜。",
+      "论据": [
+        "彭博社报道，全美269家苹果直营门店中已有约99%停止Vision Pro现场自提且订单排至2027年2月，零售员工坦言其“感觉像是一款已被放弃的产品”。",
+        "苹果已取消多个Vision Pro配套软件项目并暂停次代硬件开发，将核心工程团队与资源全面调配至轻量化AI智能眼镜及Siri主动智能研发。",
+        "3499美元高单价与重型佩戴体验的挫败，印证了重型XR头显消费级落地困局，轻量化、随身常伴且无感佩戴的AI可穿戴设备正在成为科技巨头的下一代入口阵地。"
+      ],
+      "来源": [
+        {
+          "标题": "字节发布 Seedance 2.6，大模型 ARR 突破 500 亿元；曝黄仁勋明年 1 月将现身 CES 2027；苹果大幅收缩 Apple Vision 投入 | 极客早知道",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119237&idx=1&sn=1cbc927773cfb09af8997424b0ef92f4",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+          "链接": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Apple Vision Pro now nearly impossible to buy without long wait",
+          "链接": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "消息称苹果大幅收缩 Vision Pro 业务：门店库存紧张，开发团队裁员，重心转向智能眼镜",
+          "链接": "https://www.ithome.com/1/043/201.htm",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+          "链接": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "苹果收缩Vision Pro业务：美国99％门店无法自提，员工称“像是一款已死 Product”",
+          "链接": "https://news.nweon.com/144792",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "Meta向Ray-Ban等智能眼镜推送Muse AI助手公测版，支持跨设备任务接力与主动情境提醒。",
+      "论据": [
+        "Meta AI智能体Muse正式以Beta测试版推送至美区Ray-Ban Meta及Oakley智能眼镜，支持自然语音唤醒、自定义名称与跨设备对话上下文连续性。",
+        "Muse能在后台调用眼镜相机与麦克风，处理行程续接、海报添加日程、饮食记录与真实场景服务预订，但初期对音乐播放和导航功能存在限制。",
+        "针对隐私与偷拍质疑，新固件增加了安全硬防线，若佩戴者试图遮挡或篡改录像提示LED灯，系统将强制禁用摄像头功能。",
+        "与此同时，配备Transitions变色镜片的Meta Fury AI眼镜在海外降价促销，进一步解决光线切换佩戴痛点。"
+      ],
+      "来源": [
+        {
+          "标题": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
+          "链接": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/add-on/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "You can talk to Muse on Meta’s AI smart glasses now",
+          "链接": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
+          "链接": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-big-upgrade/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Meta Fury AI glasses with Transitions lenses fall to their lowest price",
+          "链接": "https://www.androidauthority.com/meta-fury-ai-glasses-transitions-deal-3747272/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
+          "链接": "https://www.ithome.com/1/043/311.htm",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Muse arrives on Meta AI glasses in the US",
+          "链接": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Muse开始登陆Meta智能眼镜，但初期能力设限",
+          "链接": "https://news.nweon.com/144802",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "CES 2027前瞻展现模块化与超轻量趋势，无屏拆卸手环、夹扣式超透镜AR与饰品级墨水屏集中涌现。",
+      "论据": [
+        "MossCode推出PHI模块化运动手表，支持将9.9克无屏传感手环拆下独立佩戴，配合Mentat AI实现全天候生理基线与主观疲劳监测。",
+        "韩国Scouter Lab发布23.5克夹扣式AR眼镜Scouter，采用小于1mm厚的超透镜（Metalens）方案与无摄像头设计，功耗低于100mW，支持耳语级语音交互。",
+        "雷鸟iO发布33克单色双屏AI眼镜，结合手势与旋转表盘实现2-3天续航；Insta360推出43克 Toast 磁吸包挂墨水屏相框，推进随身硬件饰品化。"
+      ],
+      "来源": [
+        {
+          "标题": "CES2027个人最关注产品方向（上）",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzkwMDc2NTc4MA==&mid=2247500122&idx=1&sn=a506f34e26aa107570e62bce2f0ca0cd",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Scouter Lab将于CES 2027展示夹扣式AR眼镜，采用超透镜光学方案，重量仅23.5g",
+          "链接": "https://www.vrtuoluo.cn/546737.html",
+          "类型": "新闻"
+        },
+        {
+          "标题": "RayNeo’s 33g display smart glasses work like a smartwatch, and that’s exactly what I love about them",
+          "链接": "https://9to5google.com/2026/12/16/rayneo-io-glasses-review/",
+          "类型": "观点"
+        },
+        {
+          "标题": "Insta360 Toast is a pocket-sized E-Ink photo frame you can hang off your bag",
+          "链接": "https://www.androidauthority.com/insta360-toast-e-ink-photo-frame-3746979/",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "23家芯片与IP厂商布局AI眼镜低功耗架构，VIO无本体采集套件突破物理数据获取瓶颈。",
+      "论据": [
+        "陀螺研究院数据显示，全天候感知场景（9mW常开监听）与高负载1080P防抖录像（350mW）功耗相差近39倍，促使行业加速转向“高通AR1+恒玄BES2800+低功耗协处理器”的分工架构。",
+        "自变量机器人发布XRZero-G1便携采集套件，采用VIO头带与双夹爪，通过无本体穿戴实时录制物理动作与触觉数据，突破无基站姿态漂移难题。",
+        "北京君正、高通及恒玄通过芯片分区与低功耗监听模块，为Always-On可穿戴设备打破1W散热功耗墙提供硬件底座。"
+      ],
+      "来源": [
+        {
+          "标题": "23家芯片与IP厂商布局，AI眼镜竞逐低功耗",
+          "链接": "https://www.vrtuoluo.cn/546732.html",
+          "类型": "新闻"
+        },
+        {
+          "标题": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122192&idx=1&sn=24ab374a14654746cf72e3c8d8daf3bd",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "Anthropic联合Arm推出MHS物理操控标准，超声波心率与无屏随身硬件拓展感知边界。",
+      "论据": [
+        "Anthropic与Arm联合开发模型硬件标准MHS（Model Hardware Standard），允许Claude等智能体跨越屏幕直接远程操控机器人、医疗设备与工业传感器，已获丹纳赫等200家机构接入。",
+        "苏黎世联邦理工学院开源基于STM32 MCU的腕部超声波心率监测代码，突破了传统光学PPG在深色皮肤与深埋血管下的测量瓶颈。",
+        "Camp Snap推出CS-8 Mini复古无屏随身迷你摄像机，主打极简第一视角记录，验证了消费者对轻量化无屏随身影像硬件的强劲需求。"
+      ],
+      "来源": [
+        {
+          "标题": "Anthropic 联合 Arm 开发模型硬件标准，让 AI 智能体操控物理设备",
+          "链接": "https://www.ithome.com/1/043/217.htm",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device",
+          "链接": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+          "链接": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+          "类型": "新闻"
+        }
+      ]
+    }
+  ],
+  "个人记忆与AI行业动态": [
+    {
+      "论点内容": "谷歌发布全双工多模态模型Gemini Live Duplex 1，实现看听说同步并行。",
+      "论据": [
+        "仅在Gemini 4 Live发布两周后，谷歌即推出了Gemini Live 1以及实现看听说全双工同步运行的 Live Duplex 1 模型。",
+        "新模型具备超低延迟双向音频流与实时视觉理解能力，支持随时打断、插话并无缝理解用户随身镜头的视频输入。",
+        "全双工流式交互的升级，直接为端侧Always-On硬件与随身Proactive AI代理提供了强大的端云协同多模态基座。"
+      ],
+      "来源": [
+        {
+          "标题": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+          "链接": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Gemini Live 1 and Gemini Live Duplex 1",
+          "链接": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "字节发布Seedance 2.6与Seed-World世界模型，阿里混元跟进升级多模态记忆重构能力。",
+      "论据": [
+        "字节跳动披露豆包日均Token调用量达400万亿，大模型ARR突破500亿元；Seedance 2.6在多角色打斗、复杂运镜上大幅跃升，并首度亮相世界模型 Seed-World 1.0 Preview。",
+        "阿里跟进发布“快乐生蚝”1.5世界模型，支持3D增强型时空记忆与长达3分钟的剧情实时交互编辑；腾讯混元发布Hy Image 3.5，定位支持Agentic创作的专业图像模型。",
+        "视频与世界模型的突破，大幅提升了从单图或第一视角视频生成连贯场景的能力，为个人生活流（Lifelogging）的高光自动重构（Relive）奠定算法底座。"
+      ],
+      "来源": [
+        {
+          "标题": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651122056&idx=1&sn=86685a90356aa1cda652e0a655afbf22",
+          "类型": "新闻"
+        },
+        {
+          "标题": "李连杰，已经在用Seedance 2.6了！",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970791&idx=1&sn=18b252b8e644c5c6fa558909ab6f1c8f",
+          "类型": "新闻"
+        },
+        {
+          "标题": "从 45 秒到 4K，阿里云看到了 AI 影视的下一个机会",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119214&idx=1&sn=6c2cc2fdfd81674525b5b6a7d3d0009d",
+          "类型": "新闻"
+        },
+        {
+          "标题": "阿里发布世界模型“快乐生蚝”1.5，支持实时修改视频剧情",
+          "链接": "https://www.vrtuoluo.cn/546733.html",
+          "类型": "新闻"
+        },
+        {
+          "标题": "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型",
+          "链接": "https://www.ithome.com/1/043/296.htm",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "苹果获授权主动式AI级联感知专利，iOS 27.3与Android 17升级情境协助。",
+      "论据": [
+        "苹果专利（US12831379B2）展示了无需明确指令的上下文响应：通过识别呼气声、炉灶点火等低功耗环境音，自动开启运动计数或烹饪计时，并按需唤醒视觉传感器。",
+        "该级联感知架构成功解决了全天候视听觉采集导致的电池急剧消耗与隐私痛点，将高功耗视觉模组的开启限制在必要时刻。",
+        "同期iOS 27.3与Android 17 QPR3分别在系统级Proactive Assistance中接入情境协助与隐私控制开关，系统级主动智能竞争白热化。"
+      ],
+      "来源": [
+        {
+          "标题": "苹果主动式AI相关专利曝光，可通过环境声音触发智能服务",
+          "链接": "https://www.vrtuoluo.cn/546742.html",
+          "类型": "新闻"
+        },
+        {
+          "标题": "iOS 27.3 upgrades Apple’s Calendar app, here’s what’s new",
+          "链接": "https://9to5mac.com/2026/12/16/ios-27-3-upgrades-apples-calendar-app-heres-whats-new/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
+          "链接": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "谷歌规范第三方Agent MCP访问并设30天留存上限，Gemini Notebook推出沉浸式音频概览。",
+      "论据": [
+        "谷歌强制要求第三方Agent通过MCP访问Gmail与Drive，禁止将衍生数据用于模型训练，并规定向量索引及用户画像云端留存不得超过30天。",
+        "Gemini Notebook推出 Immersive Audio Overviews，支持加入背景音乐、音效及最多10位虚拟演讲者，将个人笔记自动转化为动态音频纪录片。",
+        "Google Flow代理同步升级多镜头长视频自主编导能力；云端数据主权收紧倒逼个人记忆与Agent系统必须增强端侧数据归属与自主备份能力。"
+      ],
+      "来源": [
+        {
+          "标题": "Google will require third-party AI agents to use its MCP servers for Gmail and Drive access",
+          "链接": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Gemini Notebook rolling out Immersive Audio Overviews with music, up to 10 speakers",
+          "链接": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Google Flow’s agent can now plan, shoot, score, and edit a video for you",
+          "链接": "https://www.androidauthority.com/google-flow-agent-multi-shot-videos-3746988/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "谷歌为 Gemini Notebook 推出沉浸式音频概览功能：可添加音乐音效，还能自定义讲述者",
+          "链接": "https://www.ithome.com/1/043/276.htm",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "火山引擎推出 Managed Agents 托管平台，剪映开放 MCP 协议推动跨应用工作流闭环。",
+      "论据": [
+        "火山 Managed Agents 上线全托管 AaaS 服务，内置 Agent Loop 执行引擎与沙箱安全治理，公测付费用户破万、运行 Session 达千万级。",
+        "上交大开源 Agent 轨迹采集与评测框架 Roller，统一 OpenClaw、Codex 等 7 种 Harness 的运行环境与 SFT 数据导出。",
+        "剪映正式开放 MCP 接口，允许 Codex、Trae 等外部 Agent 直接调用本地多轨道草稿与混剪引擎，实现音视频自动化生产闭环。"
+      ],
+      "来源": [
+        {
+          "标题": "火山引擎亮出Managed Agents！一个API搞定Agent托管",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081103&idx=1&sn=e8fb054b654d0b4080d73bd880194be8",
+          "类型": "新闻"
+        },
+        {
+          "标题": "不用再给每个运行环境写一遍脚本！上交大开源工具把Agent采集、评分、数据导出连成了一条线",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970791&idx=4&sn=85a2ea4c0012572a4b1605dbb3d25e15",
+          "类型": "新闻"
+        },
+        {
+          "标题": "剪映开放 MCP，可以让 Astra 给你剪视频了！",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&mid=2247523975&idx=1&sn=f302102586e79de9bba09623ca0e8a33",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "OpenAI Skydive 遭开源社区 24 小时逆向破解，微信 Mac 版触发反 Agent 登出风控。",
+      "论据": [
+        "OpenAI 桌面 Agent Skydive 发布仅 24 小时，开源社区即推出 Freefall、Opensky 等替代方案，基于 ScreenCaptureKit 与本地小模型支持接入任意 LLM。",
+        "腾讯微信 Mac 版对 Skydive 的画面推流与模拟点击触发风控机制，检测到 Agent 接管桌面时强制账号登出，凸显了 OS 级 AI 与即时通讯软件的隐私风控冲突。",
+        "宇树科技将 Skydive 视觉画面与三维坐标转换结合，在无额外训练下驱动 G1 人形机器人完成 37 秒抓取可乐等物理操控，展示了 OS Agent 向物理具身延伸的潜力。"
+      ],
+      "来源": [
+        {
+          "标题": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
+          "链接": "https://www.ithome.com/1/043/225.htm",
+          "类型": "新闻"
+        },
+        {
+          "标题": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出",
+          "链接": "https://www.ithome.com/1/043/221.htm",
+          "类型": "新闻"
+        },
+        {
+          "标题": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+          "链接": "https://www.ithome.com/1/043/240.htm",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "浙大 JEPA 世界模型架构引爆开源复现，潜在空间预测赋能端侧低功耗物理感知。",
+      "论据": [
+        "浙大博士团队宣称突破 JEPA（联合嵌入预测架构）后，开源社区 48 小时内推出 open_solved_jepa 等复现项目，在 NVIDIA H200 上单步推理延迟仅 1.62ms。",
+        "该方案采用无模板中心化切空间对齐，将指令直接映射为潜在空间中的物理状态位移，解决了传统 VLM 在长时序控制中的表征混淆问题。",
+        "该架构通过在抽象潜在空间预测物理世界运行规律，摆脱了自回归大模型对海量像素与 Token 的算力消耗，为端侧低功耗物理感知提供了新路径。"
+      ],
+      "来源": [
+        {
+          "标题": "浙大博士的 JEPA 还没发，开源复现版本都有 2 个了",
+          "链接": "https://www.ithome.com/1/043/216.htm",
+          "类型": "新闻"
+        },
+        {
+          "标题": "「彻底解决JEPA」刷屏 24 小时后：流量引爆还是中国 AI 的 GPT 时刻？",
+          "链接": "https://www.leiphone.com/category/ai/zQAjSeeo6gglippn.html",
+          "类型": "新闻"
+        }
+      ]
+    }
+  ],
+  "观点与分析": [
+    {
+      "论点内容": "数字生命卡兹克：GPT-6.3 Astra 拥有像素级逆向推导能力，打码与隐私遮挡在高级视觉 VLM 面前已形同虚设",
+      "论据": [
+        "实测显示 GPT-6.3 Astra Ultra 可通过仅 13-23 分钟的持续推理，根据马赛克截图的像素边缘与上下文关联，100% 精确逆向破解出微信对话原文及股票持仓明细。",
+        "安全机构测试进一步证明，Astra 在完全遮挡手机屏幕的情况下，仅凭 MacBook 摄像头录制的人类大拇指敲击轨迹与微小运动，即可高概率推导出 4 位 PIN 码密码。",
+        "视觉大模型已具备惊人的物理世界细节还原与逆向推断能力，这对 Always-On 随身采集设备的数据脱敏、物理隐私防护与端侧加密机制提出了严峻挑战。"
+      ],
+      "来源": [
+        {
+          "标题": "GPT-6.3 Astra让打码这件事，从此再无意义。",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647689594&idx=1&sn=be1d584b199aa750ec01cd026a42d37b",
+          "类型": "观点"
+        },
+        {
+          "标题": "AI model used MacBook webcam to work out iPhone passcodes from thumb movements",
+          "链接": "https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/",
+          "类型": "观点"
+        },
+        {
+          "标题": "Can GPT-6.3 Astra really guess your phone PIN? We got some answers from the people who tested it",
+          "链接": "https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449/",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "极客公园 Hardwire：AI 硬件 PMF 正在重塑，硬件不再是终点输出者，而是全天候采集个人上下文与意图的交互入口",
+      "论据": [
+        "极客公园与 Plaud、MossCode 等创业团队研讨指出，AI 硬件用户痛点正从直接索要总结好的会议纪要转向获取完整原始转写作为个人 AI 后续处理的素材。",
+        "运动穿戴设备亦从单纯展示多维健康指标，转向通过 AI 消化沉淀数据并输出主动式训练建议；硬件的长期留存取决于能否击穿全天候无感采集属性。",
+        "硬件创业需遵循013法则（零短板、1个期望属性、3个魅力属性），在18个月硬件开发周期中必须锚定意图与原始上下文采集这一不随大模型迭代而贬值的核心资产。"
+      ],
+      "来源": [
+        {
+          "标题": "AI 硬件的「013」法则：零短板、一个期望属性、三个魅力属性",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119189&idx=1&sn=fe23a85248006d9a9348034373b814d9",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "Founder Park：Physical AI 驱动数据竞争转向，第一视角与真实物理世界传感器数据正成为最高溢价资产",
+      "论据": [
+        "拆解具身智能数据产业发现，单目 2D 基础视频数据已趋饱和，而具有触觉手套、指尖六维力矩及多目 3D 第一视角（Ego-view）的物理动作数据身价水涨船高。",
+        "行业正在从单纯拼采集时长转向拼罕见场景覆盖度与非标物理交互，头部厂商普遍采用无本体穿戴设备与硬同步架构在真实场景中高频提纯数据。",
+        "物理世界第一视角的视听觉、位姿及交互上下文，不仅是机器人训练的粮食，更是个人 AI 打造专属第二大脑与环境感知模型的稀缺基础设施。"
+      ],
+      "来源": [
+        {
+          "标题": "机器人数据，到底谁在买、谁在卖？",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA==&mid=2247518240&idx=1&sn=4feaec7086b1cd8c3ac504c1ae822e05",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "随机小分队 / Photon：Personal Agent 成为高频日常联系人，陪伴与专属记忆型 Agent 占据留存高地",
+      "论据": [
+        "Photon 2026 年度报告显示，Personal Agent 通过获得独立电话号码接入 iMessage 与 SMS，每月产生超 2.5 亿条消息，用户已像回复真实朋友一样高频互动。",
+        "与仅在工作日活跃的效率型 Agent 不同，健康陪伴与个人专属记忆 Agent 展现出最高的无休粘性，且 89% 的高频自建 Agent 仅服务于创建者本人。",
+        "证明了用户对独占性个人上下文记忆与无感常驻陪伴的强烈依赖，验证了随身穿戴硬件作为 Personal Agent 最佳载体的可行性。"
+      ],
+      "来源": [
+        {
+          "标题": "Photon年度报告：你的Personal Agent会“杀死”所有App吗？",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzI0NTAwMzU1MA==&mid=2247507238&idx=1&sn=dd57a252de3be18e148bfa0db1c8a9ff",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "晚点LatePost / 火山引擎谭待：MaaS 只是中间态，个人提效不等于组织与流程重构，Agent 需深度嵌入生活与业务流",
+      "论据": [
+        "谭待指出单纯卖模型（MaaS）黏性有限，AI 落地的核心瓶颈在于组织流程未变导致个人提效被流程卡死，云厂商与 AI 产品必须深入业务指标与场景重构。",
+        "当前 AI 基础设施（计算、数据、安全）正在围绕 Agent 的高频吞吐特征进行底层重构，单纯作为工具调用的 AI 终将被全自动化的场景流重构所取代。",
+        "对个人 AI 而言，Proactive AI 必须走出被动问答框，直接接管用户的日程、记忆提醒与任务流，实现真正的闭环接管。"
+      ],
+      "来源": [
+        {
+          "标题": "火山引擎谭待：模型带来脉冲式增长，但 MaaS 只是中间态",
+          "链接": "https://mp.weixin.qq.com/s?__biz=U3Mjk1OTQ0Ng==&mid=2247540759&idx=1&sn=fdad941192598530951122bcc262a5a1",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "智源研究院/StartLux：九成日常 AI 需求将在本地运行并与云端大脑分工",
+      "论据": [
+        "智源研究院院长王仲远指出，物理 AI 的落地受限于成本与功耗，未来趋势是云端超级大脑与本地实时响应的具身/端侧大脑协同，端侧负责日常决策并在必要时调用云端。",
+        "StartLux 联合创始人郭权玮预测，两三年内超 90% 的日常 AI 需求将在本地运行，端侧模型受限于硬件规模，但通过针对特定任务优化可显著提升智能密度并降低推理延迟。"
+      ],
+      "来源": [
+        {
+          "标题": "三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE",
+          "链接": "https://www.tmtpost.com/8235977.html",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "智识神工楚庆：机器人应归属个人并全生命周期积累记忆与交互历史",
+      "论据": [
+        "智识神工 CEO 楚庆提出 CHR（人机联合体）概念，认为 AI 本质是“新劳动者”，人类负责方向与决策，AI 负责专业执行，二者构成上下级团队关系。",
+        "楚庆强调 AI 硬件与伴侣应完全归个人所有，在全生命周期中终生相处，持续积累经验与交互历史，从而雕琢出具备独特性格与长期记忆的个人 AI 资产。"
+      ],
+      "来源": [
+        {
+          "标题": "智识神工楚庆：当AI成为“新劳动者”，人类该当领导了",
+          "链接": "https://www.tmtpost.com/8237098.html",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "前思科 CEO 钱伯斯：AI 浪潮降温后将迎来极速残酷筛选，多达一半 AI 公司将失败",
+      "论据": [
+        "钱伯斯警告，本轮 AI 热潮的发展速度约为当年互联网热潮的 5 倍，留给企业的犯错空间极小，未来 5 年内投身 AI 的企业中可能有多达一半面临倒闭。",
+        "到 2027 年，资本和市场对 AI 企业的考核重点将从宏伟愿景和试点 Demo 转向真实的生产率提升、盈利能力与自由现金流，商业化闭环将成为生死线。"
+      ],
+      "来源": [
+        {
+          "标题": "前思科 CEO 钱伯斯警告：未来五年内恐将有半数 AI 企业倒下",
+          "链接": "https://www.ithome.com/1/043/246.htm",
+          "类型": "观点"
+        }
+      ]
+    }
+  ],
+  "今天值得关注的产品": {
+    "GitHub Trending上榜项目": [
+      {
+        "排名": 1,
+        "项目名": "Roller",
+        "项目介绍": "上海交大开源的Agent轨迹采集与评测框架，支持多环境隔离与SFT数据导出。",
+        "链接": "https://github.com/SJTU-AI/Roller",
+        "Looki相关": true
+      },
+      {
+        "排名": 2,
+        "项目名": "LocalGPT",
+        "项目介绍": "支持iOS与Android的开源客户端，可无缝连接用户自建的本地私有大模型服务器。",
+        "链接": "https://github.com/yazinsai/localgpt",
+        "Looki相关": true
+      },
+      {
+        "排名": 3,
+        "项目名": "Undertone",
+        "项目介绍": "基于近超声波的开源浏览器端加密通信工具，支持无网环境下设备间离线短距传输。",
+        "链接": "https://github.com/sparkyniner/undertone",
+        "Looki相关": true
+      },
+      {
+        "排名": 4,
+        "项目名": "heygen-com/hyperframes",
+        "项目介绍": "HeyGen 开源的 AI 视频编辑器，支持通过代码或 HTML 编写生成 MP4 视频。",
+        "链接": "https://github.com/heygen-com/hyperframes",
+        "Looki相关": true
+      },
+      {
+        "排名": 5,
+        "项目名": "shanraisshan/claude-code-best-practice",
+        "项目介绍": "总结从氛围编码到 Agentic 编程的最佳实践与指南体系。",
+        "链接": "https://github.com/shanraisshan/claude-code-best-practice",
+        "Looki相关": false
+      },
+      {
+        "排名": 6,
+        "项目名": "mattpocock/skills",
+        "项目介绍": "面向工程开发者的实用技能库与 Agent 工作流配置集合。",
+        "链接": "https://github.com/mattpocock/skills",
+        "Looki相关": false
+      },
+      {
+        "排名": 7,
+        "项目名": "BitterSecurity/Decepticon",
+        "项目介绍": "面向红队安全测试的自主化网络攻防渗透与漏洞挖掘AI Agent",
+        "链接": "https://github.com/BitterSecurity/Decepticon",
+        "Looki相关": false
+      },
+      {
+        "排名": 8,
+        "项目名": "Zaneris/passenger",
+        "项目介绍": "支持MCP协议与Hot Reload的跨平台C#和.NET开源IDE",
+        "链接": "https://github.com/Zaneris/passenger",
+        "Looki相关": false
+      },
+      {
+        "排名": 9,
+        "项目名": "horizon-rust/horizon",
+        "项目介绍": "采用Rust语言高并发重写的高性能Minecraft 26.3游戏引擎",
+        "链接": "https://github.com/horizon-rust/horizon",
+        "Looki相关": false
+      },
+      {
+        "排名": 10,
+        "项目名": "jamwithai/production-agentic-rag-course",
+        "项目介绍": "专注于生产级智能体检索增强生成（Agentic RAG）系统的实战教程",
+        "链接": "https://github.com/jamwithai/production-agentic-rag-course",
+        "Looki相关": true
+      }
+    ],
+    "Product Hunt上榜产品": [
+      {
+        "排名": 1,
+        "产品名": "MailAccess",
+        "产品介绍": "嵌入Gmail的开源情报插件，阅读邮件时可自动实时检索并验证发件人真实背景。",
+        "链接": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+        "Looki相关": false
+      },
+      {
+        "排名": 2,
+        "产品名": "Wisdom Table",
+        "产品介绍": "基于大模型的多导师智慧对话台，支持模拟历史先贤共同回答用户的人生困惑。",
+        "链接": "https://wisdomtable.ai/",
+        "Looki相关": false
+      },
+      {
+        "排名": 3,
+        "产品名": "Kea by Heard Labs",
+        "产品介绍": "自动加入实时会议通话并在对话过程中同步执行工作的 AI 智能体。",
+        "链接": "https://www.producthunt.com/products/kea-by-heard-labs",
+        "Looki相关": true
+      },
+      {
+        "排名": 4,
+        "产品名": "Willow Notetaker",
+        "产品介绍": "无需在通话中邀请机器人入会即可自动记录会议要点的隐形语音助手。",
+        "链接": "https://www.producthunt.com/products/willow-voice",
+        "Looki相关": true
+      },
+      {
+        "排名": 5,
+        "产品名": "Nemotron 3.5 Decision",
+        "产品介绍": "英伟达推出的智能决策模型，旨在为 AI Agent 提供高阶决策支持。",
+        "链接": "https://www.producthunt.com/products/nvidia",
+        "Looki相关": true
+      },
+      {
+        "排名": 6,
+        "产品名": "Insta360 Toast",
+        "产品介绍": "支持随时随地远程无线更新相片的便携式彩色电子墨水屏相框。",
+        "链接": "https://www.producthunt.com/products/insta-360",
+        "Looki相关": true
+      },
+      {
+        "排名": 7,
+        "产品名": "Opendive",
+        "产品介绍": "面向 Windows 和 macOS 平台的开源桌面操控智能体项目。",
+        "链接": "https://www.producthunt.com/products/opendive-2",
+        "Looki相关": true
+      }
+    ],
+    "Kickstarter众筹产品": [
+      {
+        "排名": 1,
+        "产品名": "Scouter Clip-on AR",
+        "产品介绍": "仅重23.5克的模块化夹扣式AR眼镜，采用超透镜光学方案并支持低声耳语语音交互。",
+        "链接": "https://www.prnewswire.com/",
+        "Looki相关": true
+      },
+      {
+        "排名": 2,
+        "产品名": "TROZK T3",
+        "产品介绍": "采用磁吸模块化设计的可拆卸随身电源，支持根据出行需求自由组合容量与便携度。",
+        "链接": "https://petapixel.com/2026/12/16/modular-power-bank-lets-you-choose-between-power-and-portability/",
+        "Looki相关": false
+      }
+    ],
+    "近期融资产品": [
+      {
+        "产品名": "Havuja Solutions (Runko)",
+        "产品介绍": "专注于AR光波导与光元器件的自动化检测平台，大幅降低单芯片检测成本。",
+        "融资轮次": "种子轮",
+        "融资金额": "300万欧元",
+        "投资方": "Maki.vc, Cloudberry VC",
+        "链接": "https://www.vrtuoluo.cn/546736.html"
+      },
+      {
+        "产品名": "Cyera",
+        "产品介绍": "专注于企业级 AI Agent 行为监控与安全审计的防护平台",
+        "融资轮次": "E轮",
+        "融资金额": "10亿美元",
+        "投资方": "未透露",
+        "链接": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+      },
+      {
+        "产品名": "Mecka AI",
+        "产品介绍": "通过穿戴式触觉手套采集物理世界人体操作数据并提供给大模型训练的数据平台",
+        "融资轮次": "C轮",
+        "融资金额": "1.26亿美元",
+        "投资方": "Lightspeed Venture Partners, Intel Capital, CapitalG",
+        "链接": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html"
+      }
+    ],
+    "其他值得关注的新产品": [
+      {
+        "产品名": "Insta360 Toast",
+        "产品介绍": "重43克的3.7英寸便携墨水屏相框，支持磁吸与包挂饰品化使用。",
+        "链接": "https://www.androidauthority.com/insta360-toast-e-ink-photo-frame-3746979/"
+      },
+      {
+        "产品名": "Camp Snap CS-8 Mini",
+        "产品介绍": "主打复古质感、无屏幕且轻量化的便携随身迷你摄像机",
+        "链接": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/"
+      },
+      {
+        "产品名": "OVAL Adapt",
+        "产品介绍": "打通 Apple Health 穿戴生理数据的 AI 自适应四分区智能温控床垫",
+        "链接": "https://www.yankodesign.com/2026/12/16/warm-feet-without-a-hot-bed-oval-adapts-smart-mattress-cover/"
+      }
+    ]
+  },
+  "knowledge_updates": []
+}
