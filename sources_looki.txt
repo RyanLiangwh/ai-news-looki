@@ -43,3 +43,12 @@ https://www.yankodesign.com/feed/ # Yanko Design（全球新形态消费硬件�
 https://www.cnx-software.com/feed/ # CNX Software（低功耗端侧 SoC / NPU / 嵌入式芯片）
 https://hackaday.com/feed/ # Hackaday（开源 AI 硬件与极客穿戴原型）
 https://newatlas.com/index.rss # New Atlas（全球小众消费硬件与众筹新品）
+
+# ======== 6. Personal Agent 评测 / 泛 AI 评测方法与基准（Benchmark & Eval） ========
+https://export.arxiv.org/api/query?search_query=(ti:%22personal+agent%22+OR+ti:%22personalized+agent%22+OR+ti:%22proactive+agent%22+OR+ti:%22agent+memory%22+OR+ti:%22long-term+memory%22+OR+ti:lifelogging+OR+ti:egocentric)+AND+(all:benchmark+OR+all:evaluation+OR+all:dataset)&sortBy=submittedDate&sortOrder=descending&max_results=12 # arXiv Personal/Memory/Proactive 评测论文
+https://export.arxiv.org/api/query?search_query=(ti:benchmark+OR+ti:evaluation+OR+ti:eval)+AND+(ti:agent+OR+ti:agentic+OR+ti:memory+OR+ti:proactive)&sortBy=submittedDate&sortOrder=descending&max_results=12 # arXiv 泛 Agent 评测与基准论文
+https://metr.org/blog/rss.xml # METR Blog（长程自主 Agent 评测前沿与防作弊方法）
+https://hamel.dev/index.xml # Hamel Husain（AI/Agent 评测工程方法论）
+https://eugeneyan.com/rss/ # Eugene Yan（AI 应用评测与个性化实践）
+https://blog.getzep.com/rss/ # Zep Blog（Agent 长期记忆架构与 LongMemEval 评测）
+https://arize.com/blog/feed/ # Arize Blog（线上 Agent Trace 评测与 LLM-as-a-Judge）

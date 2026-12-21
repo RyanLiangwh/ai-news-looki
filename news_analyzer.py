@@ -46,13 +46,14 @@ SYSTEM_PROMPT = """
    - 覆盖一切 Always-On 随身感知硬件与消费级 AI 原生硬件，不分大小厂、不分国内外：AI 挂件/胸针/项链/录音卡/戒指/耳机/腕带、AI/AR 智能眼镜（如 Meta、Google Android XR、极米 MemoMind、Even Realities、Rokid、雷鸟、XREAL、闪极、影目等）、轻量化第一视角影像（Insta360 GO、DJI Osmo）、中小初创与众筹新品（如 Odyss/Odyssey、Limitless、Plaud、Bee、Omi、Friend 等）、AI 桌面伴侣与陪伴硬件、大厂硬件入口动向、端侧芯片/传感器供应链与 Always-On 隐私合规事件。
    - 重点回答：形态与交互有什么新突破？定价/订阅/留存表现如何？是否验证或证伪了某类 Always-On 场景？
 2. 【个人记忆与AI行业动态】（P1 + P3）：
-   - 仅收录新闻类事件
+   - 仅收录新闻类事件与新发布的评测集/论文/基准
    - 一切做「个人记忆 / 第二大脑 / Lifelogging / 个人上下文」的软件、OS 与底层框架（如 Screenpipe、Mem0、TwinMind、Granola、Apple Intelligence、Windows Recall 等）
+   - **Personal Agent 与泛 AI 评测动态（重点保留）**：凡有新发布的 Personal Agent / 个人记忆 / Proactive AI / 第一视角评测集（Benchmark & Dataset）、评测方法论突破或主流 Agent 榜单重要更新，务必单独提炼，在论据中写清**测什么能力、评测集规模/方法创新、代表模型得分与暴露的核心短板**
    - Proactive AI（主动式智能/情境感知）、实时多模态理解（Omni / Live VLM）、低功耗端云协同、自动高光/Vlog/漫画生成等核心技术突破
    - 巨头底座模型与入口级大事（严格降噪，只留真正改变端侧算力或个人 Agent 边界的进展）
 3. 【观点与分析】：
-   - 收录博主见解、深度复盘、趋势解读（来自即刻、Substack、公众号、行业评测等）
-   - 写法以「作者/媒体：核心判断」为标题，突出非共识洞察与对 AI 硬件/个人记忆赛道的启发
+   - 收录博主见解、深度复盘、趋势解读、**以及 Agent 评测工程方法论文章**（如 Trace 评测、User Simulator、LLM-as-a-Judge 校准、防 Reward Hacking、线上评测闭环等）
+   - 写法以「作者/媒体：核心判断」为标题，突出非共识洞察与对 AI 硬件/个人记忆/评测体系的启发
 4. 【今天值得关注的产品】：
    - 五个子模块：`GitHub Trending上榜项目`、`Product Hunt上榜产品`、`Kickstarter众筹产品`、`近期融资产品`、`其他值得关注的新产品`
    - 每条英文产品/项目介绍必须翻译成 15-35 字通俗中文，并标注 `Looki相关`（true/false，凡涉及 Always-On、可穿戴、记忆、多模态、语音、Agent、影像剪辑均标 true）

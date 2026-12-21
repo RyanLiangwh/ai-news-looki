@@ -60,9 +60,12 @@ AI 硬件与 Always-On 个人记忆赛道每天都在涌现中小创业公司、
    - 泛消费级 AI 原生硬件：AI 桌面伴侣、AI 玩具/陪伴机器人、便携 AI 硬件新形态、传统硬件厂商跨界做 AI 硬件
    - 大厂硬件入口战略（OpenAI × Jony Ive 硬件、Apple/Google/Meta/字节/小米/华为终端硬件动向）
 
-2. `个人记忆与Proactive AI`（P1 高优，软硬件全收）：
+2. `个人记忆与Proactive AI`（P1 高优，软硬件与评测全收）：
    - 一切做「个人记忆 / 第二大脑 / Lifelogging / 个人上下文」的产品与技术（无论硬件还是软件/OS）：全天候录屏录音记忆（Screenpipe、Rewind/Limitless、TwinMind、Granola、Pocket 等）、个人长期记忆引擎（Mem0、Zep、GraphRAG 个人记忆）、OS 级记忆（Apple Intelligence、Windows Recall、Android 端侧记忆）
    - Proactive AI（主动式智能）：情境感知、无感触发、主动提醒/建议、全天候个人 Agent
+   - **Personal Agent 与泛 AI 评测动态（重点必收，绝不当作普通论文过滤）**：
+     - 重点抓取 Personal Agent / 个人记忆 / Proactive AI / 第一视角（Egocentric & Lifelogging）的最新评测集、基准与评测方法（如 PSIVal、PAEval、Memora/FAMA、LongMemEval、LoCoMo、AgentPersonaBench、APeB、PersonalHomeBench、ProAgentBench、PARE-Bench、LifeMemBench、EgoMonth 等）
+     - 泛 AI / Agent 评测方法论与重磅榜单更新：轨迹/Trace 评测、用户模拟器（User Simulator）、在线流式评测、LLM-as-a-Judge 校准、pass^k 稳定性评估、防 Reward Hacking、以及 SWE-bench / Terminal-Bench / OSWorld / AndroidWorld / BFCL / GAIA / METR 等重要评测动态
    - 支撑 Always-On 闭环的多模态与内容生成技术：实时音视频理解（Omni / Live VLM）、低功耗端侧小模型（SLM / 端云协同推理）、Capture→Notice→Relive 自动高光剪辑 / Vlog / 漫画 / 日记生成
 
 3. `硬件生态与商业化`（P2 精选高信号）：
@@ -560,11 +563,15 @@ class LookiRSSFilter:
             return url, [], err_msg
 
         entries: List[Dict[str, Any]] = []
-        feed_title = (feed.feed.get("title") or label or urlparse(url).netloc).strip()
+        if "export.arxiv.org" in url and label:
+            feed_title = label.strip()
+        else:
+            feed_title = (feed.feed.get("title") or label or urlparse(url).netloc).strip()
+        effective_hours = max(hours_limit, 72) if "export.arxiv.org" in url else hours_limit
 
         for entry in feed.entries:
             published = entry.get("published_parsed") or entry.get("updated_parsed") or entry.get("published")
-            if not self.is_recent_article(published, hours_limit):
+            if not self.is_recent_article(published, effective_hours):
                 continue
 
             raw_html = ""
