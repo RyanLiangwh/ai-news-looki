@@ -178,6 +178,8 @@ def render_markdown_report(
     ])
 
     products = result.get("今天值得关注的产品") or {}
+    if not isinstance(products, dict):
+        products = {}
 
     sections = [
         ("Always-On与AI硬件动态", result.get("Always-On与AI硬件动态") or result.get("内容赛道动态") or []),
@@ -576,6 +578,8 @@ class LookiNewsAnalyzer:
 
         # 精简产品信号摘要供终审统筹「对Looki的启发」
         prod = draft.get("今天值得关注的产品") or {}
+        if not isinstance(prod, dict):
+            prod = {}
         prod_brief: Dict[str, List[str]] = {}
         for sub_key, name_field in [
             ("GitHub Trending上榜项目", "项目名"),
@@ -728,13 +732,24 @@ class LookiNewsAnalyzer:
                 ("个人记忆与AI行业动态", "mem"),
                 ("观点与分析", "op"),
             ]:
-                for item in res.get(key) or []:
+                sec_items = res.get(key)
+                if not isinstance(sec_items, list):
+                    continue
+                for item in sec_items:
+                    if not isinstance(item, dict):
+                        continue
                     thesis = item.get("论点内容", "")
                     if thesis and thesis not in seen_sets[seen_key]:
                         seen_sets[seen_key].add(thesis)
                         merged[key].append(item)
 
-            prod = res.get("今天值得关注的产品") or {}
+            raw_prod = res.get("今天值得关注的产品")
+            if isinstance(raw_prod, dict):
+                prod = raw_prod
+            elif isinstance(raw_prod, list):
+                prod = {"其他值得关注的新产品": [x for x in raw_prod if isinstance(x, dict)]}
+            else:
+                prod = {}
             for sub_key, seen_key, name_field in [
                 ("GitHub Trending上榜项目", "gh", "项目名"),
                 ("Product Hunt上榜产品", "ph", "产品名"),
@@ -742,8 +757,13 @@ class LookiNewsAnalyzer:
                 ("近期融资产品", "fund", "产品名"),
                 ("其他值得关注的新产品", "other", "产品名"),
             ]:
-                for item in prod.get(sub_key) or []:
-                    raw_name = (item.get(name_field) or item.get("产品名") or "").strip()
+                sub_items = prod.get(sub_key)
+                if not isinstance(sub_items, list):
+                    continue
+                for item in sub_items:
+                    if not isinstance(item, dict):
+                        continue
+                    raw_name = (item.get(name_field) or item.get("产品名") or item.get("项目名") or "").strip()
                     norm_name = re.sub(r"[\s\-_/]+", "", raw_name.lower())
                     url = (item.get("链接") or "").strip()
                     if (norm_name and ("n:" + norm_name) in seen_sets[seen_key]) or (
@@ -763,7 +783,9 @@ class LookiNewsAnalyzer:
                         merged["对Looki的启发"].append(item)
             elif isinstance(top_ins, str) and top_ins.strip() and top_ins.strip() not in merged["对Looki的启发"]:
                 merged["对Looki的启发"].append(top_ins.strip())
-            merged["knowledge_updates"].extend(res.get("knowledge_updates") or [])
+            ku = res.get("knowledge_updates")
+            if isinstance(ku, list):
+                merged["knowledge_updates"].extend(ku)
 
         # 重排 Top 10 排名
         for sub_key in ("GitHub Trending上榜项目", "Product Hunt上榜产品", "Kickstarter众筹产品"):
