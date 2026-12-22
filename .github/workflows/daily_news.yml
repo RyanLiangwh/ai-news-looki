@@ -1,9 +1,10 @@
 name: Looki Daily AI News
 
 on:
-  # 每天北京时间 09:47 触发（UTC 01:47），作为兜底定时；支持外部精确触发 + 当日幂等防重复
+  # 每天 UTC 19:47（北京时间 03:47）进入队列，提前抵消 GitHub Actions 免费层约 5~6 小时排队延迟，实际约 09:00~10:00 送达
+  # 支持外部 Cloudflare Worker 精确触发 + 当日幂等防重复
   schedule:
-    - cron: '47 1 * * *'
+    - cron: '47 19 * * *'
 
   repository_dispatch:
     types: [daily-news]
