@@ -1,0 +1,575 @@
+{
+  "date": "2026-12-31",
+  "对Looki的启发": [
+    "【硬件形态与外观溢价】三星谷歌Gentle Monster联名眼镜的爆火，验证了时尚解构科技笨重感带来的强大溢价。Looki L1在30g轻量化设计中，必须坚定走时尚饰品化路线，通过无感佩戴降低心理门槛，结合高频声光无感捕捉打造长效留存。",
+    "【无感交互与物理重构】巨头正集体给交互做减法（苹果简化按键、谷歌下架拍照教练），结合“单手经济”趋势，Looki L1必须坚持“盲操+情境主动感知+全双工语音”，避免争抢用户的双手与视觉焦点，在零操作摩擦下提供第二大脑代办体验。",
+    "【记忆安全与遗忘机制】MEMFORGET与MemResidue评测暴露了主流记忆Agent在隐私擦除与遗忘上的严重缺陷，叠加电子产品数据擦除新国标实施， Looki 作为 Always-On 记忆系统，必须引入选择性遗忘与端侧加密，建立透明的隐私信任防线。",
+    "【端云分工与成本优化】ModelScope Twinkle 与 Kimi Flash 等轻量模型降本，验证了“端侧选择性过滤+云端强模型索引”的必然性。 Looki 应加速端侧轻量小模型与实时打断机制的部署，将全天候上下文调优成本降低 90% 以上。"
+  ],
+  "Always-On与AI硬件动态": [
+    {
+      "论点内容": "三星联合谷歌与Gentle Monster推出的AI眼镜在韩国引发抢购热潮，部分款式发货需等待5个月。",
+      "论据": [
+        "该智能眼镜搭载高通骁龙AR1 Gen 1芯片与Gemini大模型，整机重量仅39.6克至43.9克，单次续航9小时，韩国售价65万至70万韩元。",
+        "产品上市后16款中已有4款彻底售罄，线下预订门店增至13家，爆火表现充分验证了时尚眼镜品牌外观与科技大厂AI生态结合的高溢价号召力。"
+      ],
+      "来源": [
+        {
+          "标题": "三星、谷歌联手打造的AI眼镜在韩国缺货，部分款式最长或需等待5个月",
+          "链接": "https://www.vrtuoluo.cn/546839.html",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "PICO Space Pro旗舰MR头显全渠道现货开售，通过分体式计算方案将头戴重量降至264克。",
+      "论据": [
+        "产品售价15999元，采用外置计算盒将芯片与电池剥离，搭载3nm骁龙空间计算平台与自研Luna双芯架构，配备单眼4K级Micro-OLED屏幕。",
+        "同步推出基于Seedance模型的沉浸视频生成工具Seedance Space，发售即提供超3000分钟内容，主打极客创作者与B端专业场景。"
+      ],
+      "来源": [
+        {
+          "标题": "映维网资讯：PICO Space Pro头显全渠道现货开售",
+          "链接": "https://news.nweon.com/144982",
+          "类型": "新闻"
+        },
+        {
+          "标题": "PICO Space Pro头显全渠道现货开售，16GB+256GB版本售价15999元",
+          "链接": "https://news.nweon.com/144981",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "消费电子巨头加速简化交互动线，谷歌下架AI拍照教练，苹果拟取消相机按键滑动手势。",
+      "论据": [
+        "谷歌宣布因用户采用率过低，将于2027年1月底从Pixel 10和11设备中彻底移除此前主推的Camera Coach功能。",
+        "iOS 27.4代码显示苹果正计划简化iPhone 18系列的相机控制按键，拟取消复杂的触控滑动调节、仅保留单纯的物理按压拍摄，直觉极简重新成为硬件设计核心。"
+      ],
+      "来源": [
+        {
+          "标题": "Google Is Removing the ‘Legitimately Helpful’ Camera Coach From Pixel Phones",
+          "链接": "https://petapixel.com/2026/12/30/google-is-removing-the-legitimately-helpful-camera-coach-from-pixel-phones/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "砍掉滑动留按压：iOS 27.4 暗示苹果要给 iPhone 相机控制键“做减法”",
+          "链接": "https://www.ithome.com/1/050/074.htm",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "穿戴健康系统更新遭遇算法Bug危机，三星Galaxy Watch推送后夜间HRV读数出现50%异常暴跌。",
+      "论据": [
+        "大量三星手表用户反馈在升级One UI 9 Watch系统后，在作息与身体状况无变化的情况下，夜间心率变异性（HRV）数值无故暴跌约50%。",
+        "三星官方承认存在系统级Bug并将推送后续更新修复，凸显了Always-On可穿戴设备在底层算法与固件大版本更新中的测试脆弱性。"
+      ],
+      "来源": [
+        {
+          "标题": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+          "链接": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-confirmed-bug-fix-coming/",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Galaxy Watch users report alarming drops in heart-rate stats after One UI 9 Watch update",
+          "链接": "https://www.androidauthority.com/galaxy-watch-hrv-drop-3751069/",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "1X NEO 家用机器人启动亲友交付，彻底剔除人工远程接管并转向端侧自主世界模型。",
+      "论据": [
+        "获得 OpenAI 投资的 1X NEO 机器人正式启动首批交付，售价 2 万美元或按月 499 美元订阅，预订量在 5 天内破万。",
+        "官方宣布全面移除此前备受隐私争议的专家人工远程操控模式，产品训练完全转向依赖 5 万小时真机与人类操作数据训练的自主世界模型。"
+      ],
+      "来源": [
+        {
+          "标题": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+          "链接": "https://www.ithome.com/1/050/017.htm",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "华为鸿蒙 HarmonyOS 7.0 升级，桌面深度集成 AI 快捷栏与全局语音交互入口。",
+      "论据": [
+        "华为 Mate XT 三折叠推送 HarmonyOS 7.0.0.130 升级，在桌面新增 AI 快捷栏，支持按住圆环直接进行语音交互与服务探索。",
+        "系统还新增了三分屏窗口、3D 空间壁纸及弹幕通知等功能，展现了操作系统将 AI 助手作为全局一级的无感触发入口。"
+      ],
+      "来源": [
+        {
+          "标题": "华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能",
+          "链接": "https://www.ithome.com/1/050/057.htm",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "地方性消费补贴接力延伸至智能硬件，武汉光谷针对智能眼镜与手表推出 15% 专项补贴。",
+      "论据": [
+        "在国家统一定级手机国补退潮后，武汉东湖高新区印发光谷钜惠方案，对 3C 数码及智能眼镜、耳机、手表手环按售价不超过 15% 给予补贴。",
+        "补贴政策单件最高可抵扣 500 至 1500 元，继深圳之后进一步印证了地方财政对消费级 AI 可穿戴设备与新兴硬件起量的政策倾斜。"
+      ],
+      "来源": [
+        {
+          "标题": "手机国补退出后地方接力：武汉“光谷钜惠”仍覆盖手机 3C 与智能家居，每件 15% 最高 500 元",
+          "链接": "https://www.ithome.com/1/050/032.htm",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "电子产品信息清除强制国标正式实施，压实硬件厂商与回收端的数据擦除主体责任。",
+      "论据": [
+        "强制性国家标准 GB 46864-2025 自 2027 年 1 月 1 日起实施，明确规定了设备必须彻底擦除的用户数据范围、数据覆写及块擦除等技术规范。",
+        "标准要求生产者必须在终端硬件内提供内置信息清除功能或免费工具，禁止未清除隐私数据的二次流转与出海。"
+      ],
+      "来源": [
+        {
+          "标题": "卖二手机不怕数据遭“翻新”了！电子产品信息清除技术要求强制性国家标准明年 1 月 1 日起实施",
+          "链接": "https://www.ithome.com/1/050/024.htm",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "Frore 发布第三代固态散热芯片，解热提升 33% 突破随身微型设备功耗与散热瓶颈。",
+      "论据": [
+        "Frore Systems 发布 AirJet Mini G3 固态 MEMS 散热芯片，在保持 27×41.5×2.75mm 极小体积和 7g 重量不变的前提下，解热能力从 7.5W 提升至 10W。",
+        "芯片最大功耗仅 1.2W 且背压提升至 2000 Pa，为无风扇紧凑型随身 AI 硬件和超薄设备的长时高并发推理提供了极佳的主动散热方案。"
+      ],
+      "来源": [
+        {
+          "标题": "Frore 发布 AirJet Mini G3 固态主动散热芯片，解热能力提升 1/3",
+          "链接": "https://www.ithome.com/1/050/015.htm",
+          "类型": "新闻"
+        }
+      ]
+    }
+  ],
+  "个人记忆与AI行业动态": [
+    {
+      "论点内容": "谷歌Gemini 4源码失窃案引发FBI调查，Anthropic亦透露挫败类似黑客入侵企图。",
+      "论据": [
+        "谷歌证实其独立云端测试环境遭黑客渗透，Gemini 4 Carbon与Hydrogen两款旗舰模型代码副本被拷走，目前FBI已介入调查。",
+        "Anthropic同期透露挫败了多起类似的黑客渗透攻击，虽然数据与权重未失窃，但标志着高级别网络攻防正直接威胁头部AI公司的核心资产。"
+      ],
+      "来源": [
+        {
+          "标题": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124147&idx=1&sn=f71001482bbcaad2db72a973200d625a",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "链接": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "类型": "新闻"
+        },
+        {
+          "标题": "黑客盯上的不只谷歌最强 AI 模型？曝 Anthropic 也发现并挫败类似入侵企图",
+          "链接": "https://www.ithome.com/1/050/069.htm",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "面壁智能开源MiniCPM-o 5.5全双工模型，阿里发布Qwen-Audio-4登顶TTS榜首。",
+      "论据": [
+        "MiniCPM-o 5.5总参数35B、激活仅3B，支持在iPad本地运行，借由OmniAgent-Flow框架实现可随时打断的多模态全双工流式交互。",
+        "阿里同步发布的Qwen-Audio-4在语音合成榜单登顶全球第一，展现出端侧与云端多模态音频模型的快速迭代演进。"
+      ],
+      "来源": [
+        {
+          "标题": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+          "链接": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
+          "类型": "新闻"
+        },
+        {
+          "标题": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+          "链接": "https://www.qbitai.com/2026/12/520085.html",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "ModelScope开源Twinkle框架，实现无数据标注下的个人Agent递归自改进与参数化记忆。",
+      "论据": [
+        "该框架提出无数据自由Agent自改进方法（RSI），让单个共享策略在隔离的工具环境中充当提出者与解决者，避免探索陷入知识偏好坍塌。",
+        "结合 Memory Pendant 参数化记忆模块与 Token 级路由，使开源 Qwen3 在无人工任务标注下实现了多项推理与 PersonalWAB 基准分显著提升。"
+      ],
+      "来源": [
+        {
+          "标题": "Continual Self-Improvement for Personal Agents",
+          "链接": "https://arxiv.org/abs/2612.46397v1",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "全新Agent记忆评测基准揭示严重缺陷，主流记忆系统在选择性遗忘与毒化残留上纷纷失守。",
+      "论据": [
+        "MEMFORGET基准测试显示，6款主流长期记忆Agent与全上下文模型在用户偏好撤销和隐私擦除上的目标遗忘成功率仅有2%至15%。",
+        "MemResidue测试发现，记忆载体的保留会导致第二代记忆残留率飙升12.2个百分点，证明仅调整检索预算无法解决信息泄漏与长期记忆污染问题。"
+      ],
+      "来源": [
+        {
+          "标题": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting",
+          "链接": "https://arxiv.org/abs/2612.44150v1",
+          "类型": "新闻"
+        },
+        {
+          "标题": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+          "链接": "https://arxiv.org/abs/2612.47006v1",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "OpenAI 发布前沿科研模型 GPT-Ada，具备系统级闭环寻优与芯片及内核重写能力。",
+      "论据": [
+        "OpenAI 推出 Voyager 计划及首个邀请制模型 GPT-Ada，突破单次 Token 限制，引入 Persistent mode 在外部仿真环境中实现“假设-仿真-验证”闭环。",
+        "该模型成功从零设计出吞吐量达到参考核心 5 倍的 64 位 RISC-V 处理器并启动 Linux，同时通过重写底层 GPU 内核将硬件开销从 1 亿美元降至 2800 万美元。"
+      ],
+      "来源": [
+        {
+          "标题": "OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放",
+          "链接": "http://www.geekpark.net/news/376141",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "月之暗面发布 K3.2 Flash 模型，主打百万上下文与极致高性价比对标 DeepSeek。",
+      "论据": [
+        "月之暗面推出首款 Flash 轻量模型 K3.2 Flash，原生支持 100 万 Token 上下文及图片视频输入，API 输出价格较早期模型大降 92% 至每百万 Token 8 元。",
+        "模型主打“Pro 调度 + Flash 执行”的高效 Agent 协作范式，缓存命中价格低至 0.04 元，直接在定价与性能上全面对标 DeepSeek V4.1 Flash。"
+      ],
+      "来源": [
+        {
+          "标题": "实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口",
+          "链接": "http://www.geekpark.net/news/376140",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "字节 TRAE Agent Team 实现本地化运行，支持跨设备协同与本地文件直接访问。",
+      "论据": [
+        "字节 AI 开发工具 TRAE Agent Team 升级支持纯本地运行，Agent 可直接读写本地代码与文档，无需将数据或项目上传至云端或 GitHub。",
+        "系统支持多台本地设备通过统一账号直连协同，每台设备的访问权限由用户自主控制，为个人长周期上下文与多端协同提供了安全的本地化框架。"
+      ],
+      "来源": [
+        {
+          "标题": "字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑",
+          "链接": "https://www.ithome.com/1/050/050.htm",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "蚂蚁灵波完成 60 亿元 A 轮融资，重点积累第一视角人类操作数据与具身通用大脑。",
+      "论据": [
+        "蚂蚁集团旗下具身智能企业“蚂蚁灵波”完成 60 亿元 A 轮融资，由中国电信人工智能基金、汇川产投、蓝思科技等多家机构参投，刷新行业融资金额纪录。",
+        "旗下 LingBot 系列模型已沉淀 5 万小时真机数据及 1 万小时第一视角人类操作数据，致力于打造涵盖视觉、触觉与空间感知的“一脑多机”通用具身智能架构。"
+      ],
+      "来源": [
+        {
+          "标题": "蚂蚁灵波融到60亿元，机器人大脑，能成为一门独立生意吗？",
+          "链接": "https://www.tmtpost.com/8257217.html",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "前沿模型竞合关系日趋紧绷，SpaceX 秘密蒸馏 Claude 遭 Anthropic 切断 API 访问。",
+      "论据": [
+        "报道称 SpaceX 工程师隐蔽利用 Anthropic 的 Claude 模型进行蒸馏长达一年以提升 Grok 性能，触发 Anthropic 全面切断 SpaceX 及特斯拉员工的模型访问权限。",
+        "尽管 Anthropic 每年为 SpaceX 贡献高达 34.5% 的算力租赁收入，但双方仍因底层模型蒸馏与技术产权摩擦爆发强排他性对抗。"
+      ],
+      "来源": [
+        {
+          "标题": "据媒体报道：SpaceX和特斯拉被切断了对Anthropic人工智能模型的访问...",
+          "链接": "https://wallstreetcn.com/articles/3789254",
+          "类型": "新闻"
+        },
+        {
+          "标题": "The $120.5 Billion AI Frenemy Trap",
+          "链接": "https://remunerationlabs.substack.com/p/the-1205-billion-ai-frenemy-trap",
+          "类型": "新闻"
+        }
+      ]
+    },
+    {
+      "论点内容": "博通向甲骨文提供 157 亿美元贷款采购 OpenAI 芯片，端云硬件设施垂直整合加速。",
+      "论据": [
+        "甲骨文获得由博通提供的 157 亿美元供应商融资贷款，专门用于采购由 OpenAI 与博通联合研发的 Jalapeño 定制推理芯片并回租给 OpenAI。",
+        "前沿 AI 实验室正通过自研专用 ASIC 与深度供应链融资重构云端基础设施，企图以此摆脱传统通用 GPU 的高成本束缚并掌握算力主权。"
+      ],
+      "来源": [
+        {
+          "标题": "自研芯片还不够？OpenAI硬件副总裁：不排除自建晶圆厂，实现彻底的垂直整合",
+          "链接": "https://wallstreetcn.com/articles/3789265",
+          "类型": "新闻"
+        },
+        {
+          "标题": "Broadcom Just Became Oracle's Bank To Fund OpenAI's Silicon",
+          "链接": "https://remunerationlabs.substack.com/p/broadcom-just-became-oracles-bank",
+          "类型": "新闻"
+        }
+      ]
+    }
+  ],
+  "观点与分析": [
+    {
+      "论点内容": "AING硬迹：2026 AI硬件喧嚣过后，低替换成本与闭环执行比单纯抢随身入口更具生存力。",
+      "论据": [
+        "2026年无屏眼镜与AI戒指销量陷入瓶颈，65%的用户认为智能体无法准确理解指令，单纯增加摄像头与麦克风只是补原料而非补理解。",
+        "相反低决策成本与低替换门槛的智能照明等泛家居IoT品类率先起量，说明AI硬件的关键在于端云分工下的意图到执行闭环，而非盲目堆砌穿戴形态。"
+      ],
+      "来源": [
+        {
+          "标题": "AI硬件的喧嚣之后，入场券在哪？",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzkwMDc2NTc4MA==&mid=2247500348&idx=1&sn=7671916de7fbd3abb8bdced077b0dfa6",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "Burke Holland（微软）：Vibe Coding让软件开发门槛归零，开发者对传统软件工程彻底失趣。",
+      "论据": [
+        "借助Claude Opus等Agent，任意软件只需一句话即可动态生成并即用即弃，传统SaaS应用及手写代码的乐趣被AI彻底降维打击。",
+        "当AI能够以极低成本完成全栈构建，软件本身的护城河将被瓦解，未来科技产品的壁垒将全盘转向物理硬件载体、高频情境感知与用户信任关系。"
+      ],
+      "来源": [
+        {
+          "标题": "微软首席开发者布道师称对软件彻底失去兴趣：AI 时代敲几句提示词就能做出应用",
+          "链接": "https://www.ithome.com/1/050/078.htm",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "Arlo Gilbert：Anthropic过度安全监控与账号封禁引发开源社区与开发者严重信任危机。",
+      "论据": [
+        "文章爆料Anthropic通过Umber Finch模组暗中检查用户设备、频繁封禁付费团队账号并松动零数据保留承诺，导致开发者信任彻底崩塌。",
+        "GitHub上已有超1.8万个仓库采用拒绝Claude许可，反映出大模型巨头在商业闭环、反滥用越界与开发者开源自治之间的深层撕裂。"
+      ],
+      "来源": [
+        {
+          "标题": "「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084024&idx=2&sn=0652620d8f201480522cc2fe2884a466",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "AI Reset to Zero：AI 随身硬件正面临隐私防御战，缺乏透明机制将遭遇社会红线抵抗。",
+      "论据": [
+        "行业文章回顾 2026 年 AI 随身硬件的“毛骨悚然指数”（Creepy Factor），指出持续录音录像的硬件若缺乏得体隐私控制，极易沦为被大众抵制排斥的侵入式设备。",
+        "无论是 Meta 眼镜引发的摄录争议还是多地对音频记忆的法律管制，均表明 AI 硬件在全天候采集数据时，必须提供清晰的物理提示与本地私密化计算保障。"
+      ],
+      "来源": [
+        {
+          "标题": "When Do They Get It Wrong? The Creepy Factor of AI Gadgets. Gadget AIs Unplugged, ARD #239",
+          "链接": "https://michaelparekh.substack.com/p/when-do-they-get-it-wrong-the-creepy",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "Cognition 联创 Scott Wu：Agent 爆发带来智能饱和，组织工作范式重构比模型智商更关键。",
+      "论据": [
+        "Scott Wu 指出 2026 年后核心突破不再仅仅是模型绝对智力，而是“智能饱和”后，组织与个人如何重构工作流程以彻底适配多 Agent 协同。",
+        "随着 Devin 两年内突破 13 亿美元 ARR，底层生产力工具的普及促使能通过 Agent 交付软件的人口规模爆发，Agent 正在从工具演变为独立组织节点。"
+      ],
+      "来源": [
+        {
+          "标题": "深度｜两年做到13亿美元ARR，Cognition华人联创：终有一天，AI会接替我当CEO",
+          "链接": "https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247520141&idx=1&sn=dc51107b9eb825ee57f83352879d59b7",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "微软 AI 负责人苏莱曼：递归自我改进推动超级智能于 2027 年落地，具身与物理硬件加速融合。",
+      "论据": [
+        "苏莱曼预测“递归自我改进”（RSI）将把人类移除出模型优化循环，驱动超级智能在 2027 年底前出现，且前沿模型 API 接入将普遍引入严格的 KYC 身份校验。",
+        "同时预测 2027 年全球将有超过 10 万台人形与物理 AI 机器人出货，且绝大部分在中国制造，标志着 AI 技术奇点从纯数字世界向物理实体硬件加速落地。"
+      ],
+      "来源": [
+        {
+          "标题": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
+          "链接": "https://www.ithome.com/1/050/027.htm",
+          "类型": "观点"
+        }
+      ]
+    },
+    {
+      "论点内容": "零售圈：单手经济倒逼产品物理重构，被占用手的移动场景催生无感盲操与极简交互。",
+      "论据": [
+        "零售洞察指出手机与短剧对用户双眼和单只手的持续锁定，正在倒逼零食和消费品包装进行“单手进食”的物理重构，以降低使用摩擦力。",
+        "该现象对随身 AI 硬件具有深远借鉴意义：当用户的双手与视觉精力被高频占用时，交互必须支持单手盲操、无感语音或情境式主动触发。"
+      ],
+      "来源": [
+        {
+          "标题": "单手零食崛起，消费动作正在改造货架",
+          "链接": "https://www.tmtpost.com/8257725.html",
+          "类型": "观点"
+        }
+      ]
+    }
+  ],
+  "今天值得关注的产品": {
+    "GitHub Trending上榜项目": [
+      {
+        "排名": 1,
+        "项目名": "MAGI-2",
+        "项目介绍": "4800亿参数开源前沿视频大模型，支持多模态参考与音画同步生成。",
+        "链接": "https://github.com/SandAI-org/MAGI-2",
+        "Looki相关": true
+      },
+      {
+        "排名": 2,
+        "项目名": "MiniCPM-o 5.5",
+        "项目介绍": "面壁开源全双工多模态智能体，支持端侧边看边听边干及随时打断。",
+        "链接": "https://github.com/OpenBMB/MiniCPM-o",
+        "Looki相关": true
+      },
+      {
+        "排名": 3,
+        "项目名": "TriSplat",
+        "项目介绍": "前馈式3D重建框架，0.57秒从稀疏无位姿照片直出物理引擎网格。",
+        "链接": "https://github.com/ziplab/TriSplat",
+        "Looki相关": true
+      },
+      {
+        "排名": 4,
+        "项目名": "OpenBMB/VoxCPM",
+        "项目介绍": "无 Token 化的多语言实时语音合成与高保真声音克隆开源引擎。",
+        "链接": "https://github.com/OpenBMB/VoxCPM",
+        "Looki相关": true
+      },
+      {
+        "排名": 5,
+        "项目名": "infiniflow/ragflow",
+        "项目介绍": "原生支持 Agent 的深度检索增强生成 (RAG) 引擎与个人上下文基础设施。",
+        "链接": "https://github.com/infiniflow/ragflow",
+        "Looki相关": true
+      },
+      {
+        "排名": 6,
+        "项目名": "pbakaus/impeccable",
+        "项目介绍": "面向代码 Agent 的设计规范工具，自动化审核并消除 AI 生成界面噪点。",
+        "链接": "https://github.com/pbakaus/impeccable",
+        "Looki相关": false
+      },
+      {
+        "排名": 7,
+        "项目名": "0x0funky/agent-sprite-forge",
+        "项目介绍": "基于自然语言描述自动生成 2D 游戏角色、动作及完整可玩游戏的美术 Agent。",
+        "链接": "https://github.com/0x0funky/agent-sprite-forge",
+        "Looki相关": false
+      },
+      {
+        "排名": 8,
+        "项目名": "coreyhaines31/marketingskills",
+        "项目介绍": "专为 Claude Code 和 AI Agent 打造的营销文案与增长分析技能集。",
+        "链接": "https://github.com/coreyhaines31/marketingskills",
+        "Looki相关": false
+      }
+    ],
+    "Product Hunt上榜产品": [
+      {
+        "排名": 1,
+        "产品名": "Pickle",
+        "产品介绍": "韩国周活第一的Personal AI，分配虚拟机操作网页替用户代办日常任务。",
+        "链接": "https://www.producthunt.com/",
+        "Looki相关": true
+      },
+      {
+        "排名": 2,
+        "产品名": "Gemini Notebook Sites",
+        "产品介绍": "Google一键将研究笔记与个人资料转化为动态交互式网站的部署工具。",
+        "链接": "https://notebooklm.google.com/",
+        "Looki相关": false
+      },
+      {
+        "排名": 3,
+        "产品名": "Ideogram Canvas",
+        "产品介绍": "构建可复用的图像、视频与 3D 多模态 AI 内容生成工作流画布。",
+        "链接": "https://www.producthunt.com/products/ideogram",
+        "Looki相关": true
+      },
+      {
+        "排名": 4,
+        "产品名": "YapShelf",
+        "产品介绍": "将日常散落的 AI 聊天对话无缝转化为个人第二大脑与知识库。",
+        "链接": "https://www.producthunt.com/products/yapshelf",
+        "Looki相关": true
+      },
+      {
+        "排名": 5,
+        "产品名": "TapeREC - Cassette Memo",
+        "产品介绍": "模拟复古磁带触感的 iPhone 极简随身语音速记与备忘应用。",
+        "链接": "https://www.producthunt.com/products/taperec-cassette-memo",
+        "Looki相关": true
+      },
+      {
+        "排名": 6,
+        "产品名": "CPM-o Desktop",
+        "产品介绍": "允许用户在 AI Agent 自动执行后台任务时进行全双工实时语音通话。",
+        "链接": "https://www.producthunt.com/products/minicpm-4-0",
+        "Looki相关": true
+      },
+      {
+        "排名": 7,
+        "产品名": "Wislet",
+        "产品介绍": "将实时天气状况呈现为桌面可交互 3D 动态微型小岛的应用。",
+        "链接": "https://www.producthunt.com/products/wislet",
+        "Looki相关": false
+      }
+    ],
+    "Kickstarter众筹产品": [
+      {
+        "排名": 1,
+        "产品名": "SwitchBot Art Frame 2",
+        "产品介绍": "彩色电子墨水屏艺术相框，内置AI工具可将手绘涂鸦秒变画作展示。",
+        "链接": "https://www.kickstarter.com/",
+        "Looki相关": false
+      }
+    ],
+    "近期融资产品": [
+      {
+        "产品名": "马赫心科技",
+        "产品介绍": "专注于自研车规级5nm AI芯片与域控制器开发，算力达1280TOPS。",
+        "融资轮次": "战略追加投资",
+        "融资金额": "2亿人民币",
+        "投资方": "杭州经韬关联基金",
+        "链接": "https://www.ithome.com/1/050/072.htm"
+      },
+      {
+        "产品名": "蚂蚁灵波",
+        "产品介绍": "专注于具身智能通用大脑与第一视角人类操作数据训练的前沿 AI 企业。",
+        "融资轮次": "A轮",
+        "融资金额": "60亿元人民币",
+        "投资方": "蚂蚁集团、中国电信人工智能基金、汇川产投、蓝思科技、深创投、君联资本等",
+        "链接": "https://www.tmtpost.com/8257217.html"
+      }
+    ],
+    "其他值得关注的新产品": [
+      {
+        "产品名": "CamThink EK410",
+        "产品介绍": "乐鑫ESP32-C61驱动的7.09寸彩色墨水屏物联网终端，日刷一次续航半年。",
+        "链接": "https://www.cnx-software.com/2026/12/31/camthink-ek410-a-fully-integrated-esp32-c61-based-7-09-inch-color-e-paper-display/"
+      },
+      {
+        "产品名": "飞牛 fnOS 家联 HomeLink",
+        "产品介绍": "轻量化 NAS 跨生态桥接工具，免配置将米家及多品牌智能设备接入苹果家庭 App 控制。",
+        "链接": "https://www.ithome.com/1/050/033.htm"
+      }
+    ]
+  },
+  "knowledge_updates": []
+}
