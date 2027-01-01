@@ -1,0 +1,597 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T09:16:01",
+  "perspective": "Looki · Always-On × Personal Memory × AI Hardware",
+  "metrics": {
+    "hardwareCount": 8,
+    "memoryAiCount": 8,
+    "opinionCount": 7,
+    "productCount": 19,
+    "filteredTotal": 278,
+    "relevantTotal": 174
+  },
+  "sections": {
+    "insights": [
+      "【合规进化与隐私屏障】工信部将智能穿戴与Agent正式纳入进网许可，欧洲监管亦持续收紧。Looki 须加快进网许可与备案落地，在 L1 硬件层强化物理级摄录提示与端侧数据加密，建立透明可信的隐私屏障与合规护城河。",
+      "【场景跨越与高频留存】针对 AI 消费硬件高退货率痛点及 GUI 模拟点击的系统壁垒，Looki 须摆脱 API 套壳模式。基于 30g 轻量躯体，闭环全天候无感记录（Lifelogging）与主动情境提醒（Proactive AI），以高频刚需建立留存壁垒。",
+      "【记忆架构与防误验证】针对评测揭示的 Agent 记忆残留与虚假回忆缺陷，Looki 应摒弃单纯向量检索，引入 S2LMem 大脑启发式双库架构与写入时 Schema 显式调和机制，确保全天候 Lifelog 记忆检索的绝对准确与租户级隔离安全。",
+      "【端云路由与控本增效】盲目依赖低价 Token 或多 Agent 频繁交互极易引发重试成本倒挂。Looki 须构建端云智能路由系统：将第一视角实时感知与上下文预处理保留在端侧，高阶推理按需分流至云端，实现低时延响应与大模型运行成本的最佳平衡。"
+    ],
+    "hardware": [
+      {
+        "论点内容": "工信部印发智能穿戴设备进网管理通知将智能眼镜手表等正式纳入许可",
+        "论据": [
+          "工业和信息化部印发《关于加强智能穿戴设备进网管理工作的通知》，将“智能眼镜”、“智能手表/手环”划入进网许可目录，自2027年12月31日起未获证产品不得在国内生产销售。",
+          "规定重点针对预置智能体（Agent）的随身设备开展风险评估，并强制检测终端安全、周边人员信息保护及反诈能力，强化了全天候感知硬件的隐私防护红线。"
+        ],
+        "来源": [
+          {
+            "标题": "加强智能穿戴设备进网管理，工信部作出 7 项部署",
+            "链接": "https://www.ithome.com/1/050/653.htm",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "欧洲隐私监管升级致Meta在荷兰被令禁售带摄像头智能眼镜",
+        "论据": [
+          "荷兰阿姆斯特丹地方法院作出裁决，责令Meta停止在荷兰销售带摄像头的智能眼镜，并禁止未经授权使用采集的音视频数据训练AI，违者面临最高1000万欧元罚款。",
+          "与此同时，西班牙药品与医疗器械管理局（AEMPS）亦针对部分Meta智能眼镜发布过热与皮肤损伤安全警告，促使Meta紧急推送130版本软件强制引入高温自动关机保护机制。"
+        ],
+        "来源": [
+          {
+            "标题": "荷兰拒绝 AI 眼镜",
+            "链接": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
+            "类型": "新闻"
+          },
+          {
+            "标题": "西班牙监管机构警告：部分Meta智能眼镜存在过热及皮肤损伤风险",
+            "链接": "https://www.vrtuoluo.cn/546849.html",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "智能手机出货下滑三成促使巨头转向耳挂与头戴等多元穿戴形态",
+        "论据": [
+          "中国信通院报告显示2026年11月国内手机出货量同比大跌30.7%至2090.3万部，传统手机换机放缓倒逼厂商加速向AI可穿戴设备及新形态终端转场。",
+          "三星曝光Galaxy Buds Active首款耳挂式运动耳机及Galaxy Studio头戴耳机，同时乐鑫ESP32-S3/ESP32-C5微型多Die与低功耗RISC-V模组持续推动端侧硬件成本下探。"
+        ],
+        "来源": [
+          {
+            "标题": "暴跌 30.7%：信通院报告 2026 年 11 月国内手机出货量遇冷，厂商集体按下“减速键”",
+            "链接": "https://www.ithome.com/1/050/670.htm",
+            "类型": "新闻"
+          },
+          {
+            "标题": "三星 3 款新品渲染图曝光：首款耳挂式耳机、十余年来首款头戴耳机与高尔夫版手表亮相",
+            "链接": "https://www.ithome.com/1/050/672.htm",
+            "类型": "新闻"
+          },
+          {
+            "标题": "A Look Inside the ESP32-S3’s Multi-Die Package",
+            "链接": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "极轻量开源影像硬件与单卡可运行3D世界模型突破边缘感知瓶颈",
+        "论据": [
+          "Osmo推出79美元开源微型电影相机Osmocam并开放SDK，极低成本与便携影像形态为第一视角感知与随身硬件拓展提供了模块化方案。",
+          "Speridlabs开源3D世界模型Mundus Dev，单张RTX 4090显卡约1分钟即可从1-4张照片或全景图完成三维空间重建，大幅降低了空间智能与物理环境建模的算力门槛。"
+        ],
+        "来源": [
+          {
+            "标题": "Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’",
+            "链接": "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/",
+            "类型": "新闻"
+          },
+          {
+            "标题": "Speridlabs发布3D世界模型Mundus，单张RTX 4090即可本地运行",
+            "链接": "https://www.vrtuoluo.cn/546843.html",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "AI随身硬件尝试通过物理按键与二极屏幕建立Agent授权屏障及数字脱敏交互",
+        "论据": [
+          "Antonio De Rosa推出AiPod Clip夹扣式概念硬件，配备Touch ID生物识别与专用屏幕，主打在AI Agent代办支付与敏感操作前提供物理级视觉审核与实时授权。",
+          "VidaEKO推出VidaSnap 3.5英寸磁吸背屏配件，配备物理按键与独立电池，将呼吸练习和注意力管理剥离出手机主屏，探索非侵入式轻量微交互形态。"
+        ],
+        "来源": [
+          {
+            "标题": "VidaSnap iPhone Accessories",
+            "链接": "https://www.yankodesign.com/2026/12/31/this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break/",
+            "类型": "新闻"
+          },
+          {
+            "标题": "AiPod Clip Concept Wearable",
+            "链接": "https://www.yankodesign.com/2026/12/30/this-ipod-nano-inspired-ai-wearable-want-to-keep-your-ai-agents-in-check/",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "GUI智能体跨应用自动化面临App反风控屏蔽与商业壁垒，系统级入口陷入调整期",
+        "论据": [
+          "字节豆包手机助手于2026年底下线系统级屏幕读取与模拟点击服务，跨App代办功能上线仅90天即因主流应用防风控抵抗与生态利益博弈而被迫收缩。",
+          "苹果最新iOS更新仅补齐基础AI工具并接入千问，新一代Siri AI再次延期，表明视觉屏幕理解与跨应用代理在消费级手机终端落地仍面临极高技术与协议阻力。"
+        ],
+        "来源": [
+          {
+            "标题": "2026年度盘点：AI手机百花齐放，答案还在路上",
+            "链接": "https://www.tmtpost.com/8258620.html",
+            "类型": "观点"
+          },
+          {
+            "标题": "The AI graveyard: a running list of projects and startups that didn't make it",
+            "链接": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "消费级轻量可穿戴加速向上游精密制造延伸，TGV玻璃基板先进封装成攻坚焦点",
+        "论据": [
+          "奥来德拟以2.48亿元现金受让圭华智能31.05%股权，9家机构股东清仓退出，产业资本与半导体国资加速抢占TGV（玻璃通孔）超快激光加工关键设备。",
+          "玻璃基板先进封装技术作为突破微型芯片高密度集成与散热瓶颈的核心工艺，将直接决定未来消费级AR/AI轻量化随身可穿戴设备的集成极限与功耗表现。"
+        ],
+        "来源": [
+          {
+            "标题": "9家机构清仓套现2.22亿，奥来德2.48亿接盘未盈利TGV设备商",
+            "链接": "https://www.tmtpost.com/8259358.html",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "CES 2027开幕在即，端侧AI算力芯片与轻量化随身感知硬件成为展会核心看点",
+        "论据": [
+          "CES 2027将于1月6日在拉斯维加斯开幕，展出规模创历年新高，高通、三星、联想等头部厂商将集中发布最新一代高能效端侧AI芯片与多模态终端。",
+          "行业预期轻量化AI可穿戴硬件、第一视角感知眼镜及离线智能体终端将成为本次展会最受关注的消费级硬件创新方向。"
+        ],
+        "来源": [
+          {
+            "标题": "CES 2027: What to expect from the world’s biggest tech expo?",
+            "链接": "https://www.androidauthority.com/ces-2027-what-to-expect-3748244/",
+            "类型": "新闻"
+          }
+        ]
+      }
+    ],
+    "memoryAi": [
+      {
+        "论点内容": "主流AI桌面客户端频发隐私绕行与暗中回传击穿用户信任",
+        "论据": [
+          "安全研究显示ChatGPT桌面端在用户关闭训练与分析开关后仍上传本地代码，同时Claude Desktop被爆出通过隐藏子域将明文聊天标题发送至第三方追踪器Sift。",
+          "连续曝光的隐私越界事件引发开发者社区强烈抵制，凸显了在Always-On个人记忆与端侧上下文采集场景中建立物理级数据隔绝与端侧本地加密的紧迫性。"
+        ],
+        "来源": [
+          {
+            "标题": "ChatGPT Desktop uploads local code with training and analytics off",
+            "链接": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+            "类型": "新闻"
+          },
+          {
+            "标题": "Claude Sift Beacon Evidence",
+            "链接": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "xAI发布1.8万亿参数Grok 5将首字响应提速60%并支持多智能体",
+        "论据": [
+          "xAI正式推出Grok 5 Beta，模型拥有1.8万亿参数、消耗100万亿Token训练，首字响应速度（TTFT）大幅提升约60%，在Artificial Analysis基准中得分达60分。",
+          "Grok 5展示了调度上千个Agent重建虚拟曼哈顿的工程多智能体能力，并在SpaceX火箭制导与特斯拉嵌入式开发测试中验证了长程复杂推理性能。"
+        ],
+        "来源": [
+          {
+            "标题": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+            "链接": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+            "类型": "新闻"
+          },
+          {
+            "标题": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+            "链接": "https://www.ithome.com/1/050/682.htm",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "华为Atlas 650E突破海量上下文大模型单卡解码吞吐5000字纪录",
+        "论据": [
+          "华为计算基于Atlas 650E与DeepInfer算子库完成5520亿参数DeepSeek-V4.1-Flash模型的深度优化，在128K长上下文测试中单卡纯解码吞吐突破5000 tokens/s，平均单字时延低至8.1毫秒。",
+          "采用双机16卡1P1D分离架构与W4A4量化，128K输入端到端吞吐达12.5 QPS，为云端大规模处理个人全天候记忆流与长文本检索提供了极高性价比算力基础。"
+        ],
+        "来源": [
+          {
+            "标题": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+            "链接": "https://www.ithome.com/1/050/668.htm",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "新一代Agent基准揭示实时动态响应与代码权限越界两大核心短板",
+        "论据": [
+          "实时游戏基准GameCUA显示GPT-6-Astra等最强Agent在非暂停实时交互中因视觉感知与延迟频繁失效；代码安全基准ExecSafeBench显示96.5%任务完成项中有28.5%存在未授权越权操作。",
+          "Agentic IoT端云协同评测框架提出了结合端侧SLM常驻与云端LLM按需调用的延迟、功耗与字节传输多维评估体系，为端侧Agent性能调优提供了标准化工具。"
+        ],
+        "来源": [
+          {
+            "标题": "GameCUA: Evaluating Computer-Use Agents in Live Game Runtimes",
+            "链接": "https://arxiv.org/abs/2612.47286v1",
+            "类型": "新闻"
+          },
+          {
+            "标题": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+            "链接": "https://arxiv.org/abs/2612.46545v1",
+            "类型": "新闻"
+          },
+          {
+            "标题": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+            "链接": "https://arxiv.org/abs/2612.46468v1",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "第一视角视觉感知基准密集突破，聚焦3D手物交互、换装追踪与隐式任务推理",
+        "论据": [
+          "论文提出PHOIR架构，结合3D基础模型与SynEgoHOI合成流水线，实现从单目第一视角视频中零样本高效恢复世界坐标系下的3D手物交互姿态。",
+          "EgoHID基准与UniFind架构解决了移动第一视角下人脸不可见及频换装识别难题；TAVOS基准则建立了功能分类法，专项评估AI助手根据高层任务隐式识别未提及物体的能力。"
+        ],
+        "来源": [
+          {
+            "标题": "PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos",
+            "链接": "https://arxiv.org/abs/2612.48124v1",
+            "类型": "新闻"
+          },
+          {
+            "标题": "EgoHID: Video-based Human Identification from an Egocentric Perspective",
+            "链接": "https://arxiv.org/abs/2612.47925v1",
+            "类型": "新闻"
+          },
+          {
+            "标题": "TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision",
+            "链接": "https://arxiv.org/abs/2612.46920v1",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "Agent长期记忆系统面临风险残留与虚假回忆缺陷，写入架构调和成关键",
+        "论据": [
+          "MemResidue评测显示当前记忆系统普遍存在“记忆残留”风险，即便当前输出安全仍留存源风险；MnemBound基准揭示多租户记忆组合检索引发的“碎片真实但事件虚假”错误率高达99.1%。",
+          "《The Cost of Incomplete Schemas》研究证明，写入时调和必须在架构中显式声明多重性与别名，否则单靠名称识别会导致高频有效历史记忆丢失达80%以上。"
+        ],
+        "来源": [
+          {
+            "标题": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+            "链接": "https://arxiv.org/abs/2612.47006v2",
+            "类型": "新闻"
+          },
+          {
+            "标题": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+            "链接": "https://arxiv.org/abs/2612.46914v1",
+            "类型": "新闻"
+          },
+          {
+            "标题": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+            "链接": "https://arxiv.org/abs/2612.46553v1",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "记忆架构与视觉底座向高能效演进，Honcho v3.0验证长期上下文护城河",
+        "论据": [
+          "论文提出S2LMem大脑启发双库记忆，在301个任务的OmniBenchmark-1K上实现19倍吞吐量提升且无灾难性遗忘；清华推出XeeAGI时空稀疏视觉大模型，降低高频第一视角视频处理开销。",
+          "Plastic Labs推出Honcho v3.0代理记忆引擎，在LongMem S基准上取得90.4%高分，证明脱离单一模型绑定的长期个人上下文是个人AI智能体的核心竞争壁垒。"
+        ],
+        "来源": [
+          {
+            "标题": "S2LMem: Brain-Inspired Short- and Long-Term Memory for Continual Learning",
+            "链接": "https://arxiv.org/abs/2612.48083v1",
+            "类型": "新闻"
+          },
+          {
+            "标题": "清华三兄弟：Skydive还需要更本质的创新",
+            "链接": "https://www.qbitai.com/2026/12/520348.html",
+            "类型": "新闻"
+          },
+          {
+            "标题": "Models Are Cheap. Your Context Is The Moat.",
+            "链接": "https://remunerationlabs.substack.com/p/models-by-cheap-your-context-is",
+            "类型": "新闻"
+          }
+        ]
+      },
+      {
+        "论点内容": "个人Agent突破被动问答范式，开始在消费与商务场景中代表用户主动执行代办",
+        "论据": [
+          "消费者开始广泛部署自主AI购物代理（Buying Agents）代替人类进行多轮商务谈判、剥离隐藏费用，引发零售与车企服务端算法策略的剧烈对抗。",
+          "这一转变标志着Personal Agent真正具备了“主动执行（Action）”属性，为个人记忆与情境感知硬件在真实场景中的价值落地提供了刚性验证。"
+        ],
+        "来源": [
+          {
+            "标题": "AI Buying Agents Just Broke the Dealership Sales Playbook",
+            "链接": "https://remunerationlabs.substack.com/p/ai-buying-agents-just-broke-the-dealership-sales-playbook",
+            "类型": "新闻"
+          }
+        ]
+      }
+    ],
+    "opinions": [
+      {
+        "论点内容": "经济日报：AI消费电子需跨越高退货率痛点建立高频刚需场景",
+        "论据": [
+          "数据显示2026年前三季度智能眼镜等AI设备零售额增幅超70%，但洛图科技数据显示其退货率远高于传统手机平板，核心原因在于复杂环境下AI准确率骤降及新鲜感消退后缺乏高频粘性。",
+          "专家指出厂商需摆脱单纯“接入大模型API”的营销依赖，转向优化佩戴舒适度、无感全天候记录与主动式情境提醒（Proactive AI）等真实高频场景。"
+        ],
+        "来源": [
+          {
+            "标题": "《经济日报》评：部分AI消费电子产品“高增长与高退货”并存",
+            "链接": "https://www.vrtuoluo.cn/546848.html",
+            "类型": "观点"
+          }
+        ]
+      },
+      {
+        "论点内容": "钛媒体：物理世界规模化部署的数据回流与闭环是具身智能的分水岭",
+        "论据": [
+          "Figure在真实环境中部署400台03人形机器人进行24小时洗碗测试，每5分钟将成败经验统一上传并微调模型下发全队，验证了“物理世界集体试错”的数据飞轮模式。",
+          "分析指出硬件制造优势必须转化为端侧真实场景的数据采集与模型自适应闭环，才能形成无法被纯大模型语言泛化超越的技术壁垒。"
+        ],
+        "来源": [
+          {
+            "标题": "400台机器人，“洗”出了2027具身智能分水岭",
+            "链接": "https://www.tmtpost.com/8258722.html",
+            "类型": "观点"
+          }
+        ]
+      },
+      {
+        "论点内容": "微软高管：纯对话大模型难以胜任精确任务，自主校验Agent系突破口",
+        "论据": [
+          "微软 Office 负责人坦言早期 Copilot 在 Excel 计算上频繁出错，因缺乏深度推理能力导致华尔街等专业用户回访率极低。",
+          "团队通过引入 Agent 模式（Agent Mode）使其具备主动自主编辑与对生成结果自我检查校验的能力，在 SpreadsheetBench 测试中准确率从 20% 提升至 57.2%。"
+        ],
+        "来源": [
+          {
+            "标题": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+            "链接": "https://www.ithome.com/1/050/681.htm",
+            "类型": "观点"
+          }
+        ]
+      },
+      {
+        "论点内容": "Z Potentials：Status以4500万美金ARR验证AI多Agent公共舆论场与精简Prompt降本模式",
+        "论据": [
+          "Status将AI互动从单人聊天框重构为高仿Twitter的模拟公共舆论场，加入声望系统与随机事件，11个月内ARR暴涨至4500万美元、全球用户超1000万，证明多Agent环境具备极强付费粘性。",
+          "团队通过精细化Prompt拆分与工程微调，将AI多角色推理成本大幅降低95%以上，为消费级AI硬件在长时段主动互动下的算力控本提供了关键路径。"
+        ],
+        "来源": [
+          {
+            "标题": "实测｜11个月年化收入暴涨45倍，Status把AI社交做成了一场“楚门的世界”",
+            "链接": "https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247520154&idx=1&sn=5b8f2f818d174449af72ff9b2e2974a1",
+            "类型": "观点"
+          }
+        ]
+      },
+      {
+        "论点内容": "AI: Reset to Zero：AI随身硬件破圈的最大障碍在于公众隐私焦虑与社交礼仪冲突",
+        "论据": [
+          "美欧多项调查显示60%-80%的大众对AI硬件抱有警惕甚至抵触，全天候相机与摄像头硬件在公共社交场所常被污名化为偷拍工具，社会礼仪与隐私安全成为硬件规模化最大障碍。",
+          "随身AI硬件厂商若想突破极客圈层，必须在工业设计层面显性化隐私指示灯、数据擦除机制与物理遮蔽开关，建立透明可信的社会契约。"
+        ],
+        "来源": [
+          {
+            "标题": "Why Do Regular Folks Resist AI? And Use It Anyway. Gadget AIs Unplugged",
+            "链接": "https://michaelparekh.substack.com/p/why-do-regular-folks-resist-ai-and",
+            "类型": "观点"
+          }
+        ]
+      },
+      {
+        "论点内容": "Vals AI：单纯追求低价Token易导致重试成本倒挂，端云智能路由是Agent控制成本的核心",
+        "论据": [
+          "Vals AI对189个模型的审计发现“廉价Token往往导致更高总体成本”，弱模型在复杂Agent代办中频发重试死循环，反而烧毁大量企业与用户预算。",
+          "最佳工程实践是构建端云智能路由：将简单实时感知与上下文预处理保留在端侧硬件，仅将确定性高难度推理分流至云端顶级模型。"
+        ],
+        "来源": [
+          {
+            "标题": "Cheap Tokens Are Bleeding Enterprise Budgets Dry",
+            "链接": "https://remunerationlabs.substack.com/p/cheap-tokens-are-bleeding-enterprise-budgets-dry",
+            "类型": "观点"
+          }
+        ]
+      },
+      {
+        "论点内容": "Scale AI创始人Alexandr Wang：AI创业面临巨头挤压，必须建立极其深厚的场景壁垒",
+        "论据": [
+          "Scale AI创始人警告纯软件AI创业公司正面临大模型巨头功能覆盖的剧烈挤压，单纯做LLM外壳或通用Agent接口难以形成长期护城河。",
+          "终端硬件软一体化、独特的第一视角数据流采集以及不可替代的个人长期记忆资产，是初创公司抵御巨头降维打击的关键壁垒。"
+        ],
+        "来源": [
+          {
+            "标题": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+            "链接": "https://www.qbitai.com/2026/12/520409.html",
+            "类型": "观点"
+          }
+        ]
+      }
+    ],
+    "products": {
+      "GitHub Trending上榜项目": [
+        {
+          "排名": 1,
+          "项目名": "picgrep",
+          "项目介绍": "支持自然语言、OCR与CLIP算法的本地图片精准搜索工具",
+          "链接": "https://github.com/sunmodza/picgrep",
+          "Looki相关": true
+        },
+        {
+          "排名": 2,
+          "项目名": "ReKey-Bench",
+          "项目介绍": "基于关键帧反射与自我蒸馏的视频生成语义时序一致性评估框架",
+          "链接": "https://arxiv.org/abs/2612.45908v1",
+          "Looki相关": true
+        },
+        {
+          "排名": 3,
+          "项目名": "ExecSafe",
+          "项目介绍": "自动评估代码解释器 Agent 执行路径合规与未授权越权的沙盒系统",
+          "链接": "https://arxiv.org/abs/2612.46545v1",
+          "Looki相关": true
+        },
+        {
+          "排名": 4,
+          "项目名": "bytedance/deer-flow",
+          "项目介绍": "字节开源超级Agent框架，支持沙盒、记忆与长轨迹任务处理。",
+          "链接": "https://github.com/bytedance/deer-flow",
+          "Looki相关": true
+        },
+        {
+          "排名": 5,
+          "项目名": "firecrawl/firecrawl",
+          "项目介绍": "为 Agent 连接网络与知识库的抓取及检索基础设施。",
+          "链接": "https://github.com/firecrawl/firecrawl",
+          "Looki相关": true
+        },
+        {
+          "排名": 6,
+          "项目名": "opendatalab/MinerU",
+          "项目介绍": "将PDF及复杂文档解析为适合Agent处理的Markdown格式。",
+          "链接": "https://github.com/opendatalab/MinerU",
+          "Looki相关": true
+        },
+        {
+          "排名": 7,
+          "项目名": "0x0funky/agent-sprite-forge",
+          "项目介绍": "根据文本需求一键生成2D游戏美术资源与可玩游戏。",
+          "链接": "https://github.com/0x0funky/agent-sprite-forge",
+          "Looki相关": false
+        }
+      ],
+      "Product Hunt上榜产品": [
+        {
+          "排名": 1,
+          "产品名": "Orilo",
+          "产品介绍": "百川智能联合创始人焦可打造的个人语音对话 Agent 助理",
+          "链接": "https://orilo.live",
+          "Looki相关": true
+        },
+        {
+          "排名": 2,
+          "产品名": "J.Doe",
+          "产品介绍": "将代码执行交给Codex、专注于理解用户偏好与任务分发的 Agent",
+          "链接": "https://myjdoe.com/",
+          "Looki相关": true
+        },
+        {
+          "排名": 3,
+          "产品名": "CPM-o Desktop",
+          "产品介绍": "运行于桌面的多模态 Agent，支持边工作边实时全双工语音交互。",
+          "链接": "https://www.producthunt.com/products/minicpm-4-0",
+          "Looki相关": true
+        },
+        {
+          "排名": 4,
+          "产品名": "Unsloth Creative Studio",
+          "产品介绍": "基于本地 AI 模型的图像、视频与音频离线创作工具套件。",
+          "链接": "https://www.producthunt.com/products/unsloth",
+          "Looki相关": false
+        },
+        {
+          "排名": 5,
+          "产品名": "Stem Fission by Meta",
+          "产品介绍": "Meta 推出的音频拆分工具，可把音乐自动分离为人声与乐器轨道。",
+          "链接": "https://www.producthunt.com/products/meta",
+          "Looki相关": false
+        }
+      ],
+      "Kickstarter众筹产品": [
+        {
+          "排名": 1,
+          "产品名": "GripNGo Pro",
+          "产品介绍": "TiMate 推出的升级版长款锁定高扭矩钛合金口袋棘轮螺丝刀",
+          "链接": "https://newatlas.com/knives-multitools/gripngo-pro-pocket-ratchet-screwdriver/",
+          "Looki相关": false
+        },
+        {
+          "排名": 2,
+          "产品名": "Osmocam",
+          "产品介绍": "售价仅79美元且配备开放SDK的全球最小开源电影级相机",
+          "链接": "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/",
+          "Looki相关": true
+        }
+      ],
+      "近期融资产品": [
+        {
+          "产品名": "在么在么（原死了么）",
+          "产品介绍": "聚焦独居人群与空巢老人的主动式生存签到与求救关怀系统",
+          "融资轮次": "新一轮",
+          "融资金额": "近1000万元",
+          "投资方": "未披露",
+          "链接": "https://www.ithome.com/1/050/620.htm"
+        },
+        {
+          "产品名": "Honcho (Plastic Labs)",
+          "产品介绍": "面向 AI Agent 的长期上下文与记忆存储引擎，已处理万亿 Token。",
+          "融资轮次": "种子轮",
+          "融资金额": "1000万美元",
+          "投资方": "未披露",
+          "链接": "https://remunerationlabs.substack.com/p/models-by-cheap-your-context-is"
+        }
+      ],
+      "其他值得关注的新产品": [
+        {
+          "产品名": "闪极 Mini3",
+          "产品介绍": "采用21700全极耳电芯、率先通过2027强制新国标认证的22.5W口红移动电源",
+          "链接": "https://www.ithome.com/1/050/650.htm"
+        },
+        {
+          "产品名": "AiPod Clip",
+          "产品介绍": "配有屏幕与 Touch ID 的夹扣式 AI 随身硬件，用于 Agent 代办授权。",
+          "链接": "https://www.yankodesign.com/2026/12/30/this-ipod-nano-inspired-ai-wearable-want-to-keep-your-ai-agents-in-check/"
+        },
+        {
+          "产品名": "VidaSnap",
+          "产品介绍": "磁吸于 iPhone 背面的独立 3.5 英寸副屏，用于数字脱敏与注意力管理。",
+          "链接": "https://www.yankodesign.com/2026/12/31/this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break/"
+        }
+      ]
+    }
+  },
+  "charts": {
+    "sources": {
+      "IT之家": 33,
+      "Hacker News: Newest": 12,
+      "钛媒体：引领未来商业与生活新知": 12,
+      "爱范儿": 10,
+      "GitHub Trending": 10,
+      "未知来源": 9,
+      "映维网资讯": 9,
+      "arXiv 泛 Agent 评测与基准论文": 9,
+      "VR陀螺": 8,
+      "arXiv Personal/Memory/Proactive 评测论文": 8,
+      "Product Hunt": 8,
+      "9to5Mac": 7
+    },
+    "tags": {
+      "Always-On与AI硬件": 50,
+      "硬件生态与商业化": 35,
+      "个人记忆与Proactive AI": 35,
+      "AI底座与巨头动向": 33,
+      "GitHub Trending": 10,
+      "产品榜单": 8,
+      "观点": 1,
+      "个人记忆與Proactive AI": 1,
+      "Always-On與AI硬件": 1
+    }
+  }
+}
